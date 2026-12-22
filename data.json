@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-22 19:32:06 HKT",
+  "updated_at": "2026-12-22 19:47:48 HKT",
   "screener_data": [
     {
       "symbol": "SPY",
-      "price": 727.51,
-      "change": -3.97,
-      "change_pct": -0.54,
-      "dist_20ma": 9.07,
+      "price": 727.43,
+      "change": -4.05,
+      "change_pct": -0.55,
+      "dist_20ma": 8.99,
       "macro_bsl": 738.91,
       "macro_ssl": 685.53,
       "macro_eq": 712.22,
@@ -27,10 +27,10 @@
     },
     {
       "symbol": "QQQ",
-      "price": 667.96,
-      "change": -10.03,
-      "change_pct": -1.48,
-      "dist_20ma": 16.32,
+      "price": 667.8,
+      "change": -10.19,
+      "change_pct": -1.5,
+      "dist_20ma": 16.16,
       "macro_bsl": 681.6,
       "macro_ssl": 606.68,
       "macro_eq": 644.14,
@@ -40,7 +40,7 @@
       "entry_top": 670.27,
       "sl": 680.32,
       "tp": 612.75,
-      "rrr": 4.5,
+      "rrr": 4.4,
       "smc_id": "SMC_QQQ_667",
       "confluence": false,
       "smc_text": "4H 需求區 (OB)",
@@ -51,20 +51,20 @@
     },
     {
       "symbol": "DIA",
-      "price": 496.44,
-      "change": -0.94,
-      "change_pct": -0.19,
-      "dist_20ma": -1.58,
+      "price": 496.46,
+      "change": -0.92,
+      "change_pct": -0.18,
+      "dist_20ma": -1.56,
       "macro_bsl": 512.99,
       "macro_ssl": 474.51,
       "macro_eq": 493.75,
-      "pd_percent": 56,
+      "pd_percent": 57,
       "direction": "short",
       "entry_bot": 495.15,
       "entry_top": 498.28,
       "sl": 505.75,
       "tp": 479.26,
-      "rrr": 1.8,
+      "rrr": 1.9,
       "smc_id": "SMC_DIA_496",
       "confluence": false,
       "smc_text": "4H 需求區 (OB)",
@@ -75,20 +75,20 @@
     },
     {
       "symbol": "IWM",
-      "price": 265.8,
-      "change": -1.79,
-      "change_pct": -0.67,
-      "dist_20ma": -2.0,
+      "price": 265.6,
+      "change": -1.99,
+      "change_pct": -0.74,
+      "dist_20ma": -2.19,
       "macro_bsl": 277.13,
       "macro_ssl": 255.45,
       "macro_eq": 266.29,
-      "pd_percent": 47,
+      "pd_percent": 46,
       "direction": "long",
       "entry_bot": 264.78,
       "entry_top": 267.21,
       "sl": 260.81,
       "tp": 274.36,
-      "rrr": 1.7,
+      "rrr": 1.8,
       "smc_id": "SMC_IWM_265",
       "confluence": true,
       "smc_text": "SS級 共振",
@@ -99,10 +99,10 @@
     },
     {
       "symbol": "VOO",
-      "price": 668.93,
-      "change": -3.57,
-      "change_pct": -0.53,
-      "dist_20ma": 8.42,
+      "price": 668.87,
+      "change": -3.63,
+      "change_pct": -0.54,
+      "dist_20ma": 8.36,
       "macro_bsl": 679.36,
       "macro_ssl": 630.21,
       "macro_eq": 654.79,
@@ -123,10 +123,10 @@
     },
     {
       "symbol": "QQQM",
-      "price": 275.04,
-      "change": -4.17,
-      "change_pct": -1.49,
-      "dist_20ma": 6.73,
+      "price": 274.98,
+      "change": -4.23,
+      "change_pct": -1.51,
+      "dist_20ma": 6.67,
       "macro_bsl": 280.65,
       "macro_ssl": 249.82,
       "macro_eq": 265.24,
@@ -136,8 +136,8 @@
       "entry_top": 275.96,
       "sl": 280.1,
       "tp": 252.32,
-      "rrr": 4.5,
-      "smc_id": "SMC_QQQM_275",
+      "rrr": 4.4,
+      "smc_id": "SMC_QQQM_274",
       "confluence": false,
       "smc_text": "4H 需求區 (OB)",
       "smc_class": "border-green-500 text-green-400 bg-green-900/20",
@@ -171,10 +171,10 @@
     },
     {
       "symbol": "SMH",
-      "price": 443.76,
-      "change": -22.17,
-      "change_pct": -4.76,
-      "dist_20ma": 4.86,
+      "price": 443.53,
+      "change": -22.4,
+      "change_pct": -4.81,
+      "dist_20ma": 4.64,
       "macro_bsl": 472.68,
       "macro_ssl": 392.84,
       "macro_eq": 432.76,
@@ -184,7 +184,7 @@
       "entry_top": 445.25,
       "sl": 451.93,
       "tp": 396.77,
-      "rrr": 5.8,
+      "rrr": 5.6,
       "smc_id": "SMC_SMH_443",
       "confluence": false,
       "smc_text": "4H 需求區 (OB)",
@@ -195,44 +195,44 @@
     },
     {
       "symbol": "SOXL",
-      "price": 38.03,
-      "change": -6.21,
-      "change_pct": -14.04,
-      "dist_20ma": 0.52,
+      "price": 37.91,
+      "change": -6.33,
+      "change_pct": -14.31,
+      "dist_20ma": 0.41,
       "macro_bsl": 48.67,
       "macro_ssl": 24.61,
       "macro_eq": 36.64,
       "pd_percent": 55,
       "direction": "short",
-      "entry_bot": 41.17,
-      "entry_top": 45.1,
-      "sl": 45.78,
+      "entry_bot": 35.81,
+      "entry_top": 38.23,
+      "sl": 38.8,
       "tp": 24.86,
-      "rrr": 1.7,
-      "smc_id": "SMC_SOXL_38",
+      "rrr": 14.7,
+      "smc_id": "SMC_SOXL_37",
       "confluence": false,
-      "smc_text": "日線 FVG",
-      "smc_class": "border-blue-500 text-blue-400 bg-blue-900/20",
-      "trade_status": "🔴 觀察中",
-      "status_color": "text-gray-400",
-      "inv_text": "等待價格進入戰略區間。"
+      "smc_text": "4H 需求區 (OB)",
+      "smc_class": "border-green-500 text-green-400 bg-green-900/20",
+      "trade_status": "🟢 可執行",
+      "status_color": "text-green-400 font-bold",
+      "inv_text": "區間 $35.81 - $38.23，嚴格防守 $38.8。"
     },
     {
       "symbol": "XLK",
-      "price": 164.52,
-      "change": -4.07,
-      "change_pct": -2.41,
-      "dist_20ma": 4.29,
+      "price": 164.4,
+      "change": -4.19,
+      "change_pct": -2.49,
+      "dist_20ma": 4.18,
       "macro_bsl": 169.67,
       "macro_ssl": 148.16,
       "macro_eq": 158.91,
-      "pd_percent": 76,
+      "pd_percent": 75,
       "direction": "short",
       "entry_bot": 163.16,
       "entry_top": 165.02,
       "sl": 167.5,
       "tp": 149.64,
-      "rrr": 5.0,
+      "rrr": 4.8,
       "smc_id": "SMC_XLK_164",
       "confluence": false,
       "smc_text": "4H 需求區 (OB)",
@@ -243,20 +243,20 @@
     },
     {
       "symbol": "XLF",
-      "price": 55.06,
-      "change": 0.11,
-      "change_pct": 0.2,
-      "dist_20ma": -0.26,
+      "price": 55.08,
+      "change": 0.13,
+      "change_pct": 0.24,
+      "dist_20ma": -0.24,
       "macro_bsl": 57.34,
       "macro_ssl": 52.29,
       "macro_eq": 54.81,
-      "pd_percent": 54,
+      "pd_percent": 55,
       "direction": "short",
       "entry_bot": 54.99,
       "entry_top": 55.28,
       "sl": 56.11,
       "tp": 52.81,
-      "rrr": 2.1,
+      "rrr": 2.2,
       "smc_id": "SMC_XLF_55",
       "confluence": false,
       "smc_text": "4H 需求區 (OB)",
@@ -267,34 +267,34 @@
     },
     {
       "symbol": "XLE",
-      "price": 61.47,
-      "change": 0.92,
-      "change_pct": 1.52,
-      "dist_20ma": 0.86,
+      "price": 61.51,
+      "change": 0.96,
+      "change_pct": 1.59,
+      "dist_20ma": 0.9,
       "macro_bsl": 63.81,
       "macro_ssl": 56.33,
       "macro_eq": 60.07,
-      "pd_percent": 68,
+      "pd_percent": 69,
       "direction": "short",
-      "entry_bot": 61.13,
-      "entry_top": 61.76,
-      "sl": 62.69,
+      "entry_bot": 56.47,
+      "entry_top": 58.04,
+      "sl": 58.91,
       "tp": 56.89,
-      "rrr": 3.8,
+      "rrr": 1.8,
       "smc_id": "SMC_XLE_61",
       "confluence": false,
-      "smc_text": "4H 需求區 (OB)",
-      "smc_class": "border-green-500 text-green-400 bg-green-900/20",
-      "trade_status": "🟢 可執行",
-      "status_color": "text-green-400 font-bold",
-      "inv_text": "區間 $61.13 - $61.76，嚴格防守 $62.69。"
+      "smc_text": "日線 FVG",
+      "smc_class": "border-blue-500 text-blue-400 bg-blue-900/20",
+      "trade_status": "🔴 觀察中",
+      "status_color": "text-gray-400",
+      "inv_text": "等待價格進入戰略區間。"
     },
     {
       "symbol": "SPCX",
-      "price": 150.39,
-      "change": -1.38,
-      "change_pct": -0.91,
-      "dist_20ma": 9.88,
+      "price": 150.55,
+      "change": -1.22,
+      "change_pct": -0.8,
+      "dist_20ma": 10.03,
       "macro_bsl": 156.97,
       "macro_ssl": 112.93,
       "macro_eq": 134.95,
@@ -304,7 +304,7 @@
       "entry_top": 152.6,
       "sl": 154.89,
       "tp": 114.06,
-      "rrr": 8.1,
+      "rrr": 8.4,
       "smc_id": "SMC_SPCX_150",
       "confluence": false,
       "smc_text": "4H 需求區 (OB)",
@@ -315,20 +315,20 @@
     },
     {
       "symbol": "DRAM",
-      "price": 40.23,
-      "change": -1.83,
-      "change_pct": -4.35,
-      "dist_20ma": -0.28,
+      "price": 40.13,
+      "change": -1.93,
+      "change_pct": -4.59,
+      "dist_20ma": -0.38,
       "macro_bsl": 44.9,
       "macro_ssl": 31.92,
       "macro_eq": 38.41,
-      "pd_percent": 64,
+      "pd_percent": 63,
       "direction": "short",
       "entry_bot": 41.22,
       "entry_top": 42.17,
       "sl": 42.8,
       "tp": 32.24,
-      "rrr": 3.1,
+      "rrr": 3.0,
       "smc_id": "SMC_DRAM_40",
       "confluence": false,
       "smc_text": "日線 FVG",
@@ -339,14 +339,14 @@
     },
     {
       "symbol": "AAPL",
-      "price": 341.64,
-      "change": -0.37,
-      "change_pct": -0.11,
-      "dist_20ma": -2.86,
+      "price": 341.76,
+      "change": -0.25,
+      "change_pct": -0.07,
+      "dist_20ma": -2.74,
       "macro_bsl": 359.5,
       "macro_ssl": 323.2,
       "macro_eq": 341.35,
-      "pd_percent": 50,
+      "pd_percent": 51,
       "direction": "short",
       "entry_bot": 340.72,
       "entry_top": 345.6,
@@ -363,10 +363,10 @@
     },
     {
       "symbol": "MSFT",
-      "price": 457.6,
-      "change": -1.16,
-      "change_pct": -0.25,
-      "dist_20ma": -1.93,
+      "price": 457.55,
+      "change": -1.21,
+      "change_pct": -0.26,
+      "dist_20ma": -1.97,
       "macro_bsl": 501.82,
       "macro_ssl": 418.67,
       "macro_eq": 460.25,
@@ -387,10 +387,10 @@
     },
     {
       "symbol": "NVDA",
-      "price": 135.46,
-      "change": -5.98,
-      "change_pct": -4.23,
-      "dist_20ma": -3.19,
+      "price": 135.35,
+      "change": -6.09,
+      "change_pct": -4.31,
+      "dist_20ma": -3.29,
       "macro_bsl": 159.72,
       "macro_ssl": 118.25,
       "macro_eq": 138.99,
@@ -400,7 +400,7 @@
       "entry_top": 145.93,
       "sl": 138.09,
       "tp": 158.12,
-      "rrr": 8.6,
+      "rrr": 8.3,
       "smc_id": "SMC_NVDA_135",
       "confluence": false,
       "smc_text": "日線 FVG",
@@ -411,14 +411,14 @@
     },
     {
       "symbol": "TSLA",
-      "price": 392.27,
-      "change": 0.73,
-      "change_pct": 0.19,
-      "dist_20ma": 7.9,
+      "price": 392.26,
+      "change": 0.72,
+      "change_pct": 0.18,
+      "dist_20ma": 7.89,
       "macro_bsl": 430.5,
       "macro_ssl": 343.6,
       "macro_eq": 387.05,
-      "pd_percent": 56,
+      "pd_percent": 55,
       "direction": "short",
       "entry_bot": 391.31,
       "entry_top": 406.2,
@@ -435,21 +435,21 @@
     },
     {
       "symbol": "AMZN",
-      "price": 271.8,
-      "change": 2.18,
-      "change_pct": 0.81,
-      "dist_20ma": 14.7,
+      "price": 272.18,
+      "change": 2.56,
+      "change_pct": 0.95,
+      "dist_20ma": 15.06,
       "macro_bsl": 272.33,
       "macro_ssl": 235.96,
       "macro_eq": 254.14,
-      "pd_percent": 98,
+      "pd_percent": 99,
       "direction": "short",
       "entry_bot": 250.82,
       "entry_top": 259.52,
       "sl": 263.41,
       "tp": 238.32,
-      "rrr": 4.0,
-      "smc_id": "SMC_AMZN_271",
+      "rrr": 3.9,
+      "smc_id": "SMC_AMZN_272",
       "confluence": false,
       "smc_text": "日線 FVG",
       "smc_class": "border-blue-500 text-blue-400 bg-blue-900/20",
@@ -459,21 +459,21 @@
     },
     {
       "symbol": "META",
-      "price": 732.23,
-      "change": 9.74,
-      "change_pct": 1.35,
-      "dist_20ma": 73.83,
+      "price": 733.17,
+      "change": 10.68,
+      "change_pct": 1.48,
+      "dist_20ma": 74.72,
       "macro_bsl": 735.88,
       "macro_ssl": 567.32,
       "macro_eq": 651.6,
-      "pd_percent": 97,
+      "pd_percent": 98,
       "direction": "short",
       "entry_bot": 721.45,
       "entry_top": 735.88,
       "sl": 746.92,
       "tp": 572.99,
-      "rrr": 10.8,
-      "smc_id": "SMC_META_732",
+      "rrr": 11.6,
+      "smc_id": "SMC_META_733",
       "confluence": false,
       "smc_text": "4H 需求區 (OB)",
       "smc_class": "border-green-500 text-green-400 bg-green-900/20",
@@ -483,14 +483,14 @@
     },
     {
       "symbol": "GOOG",
-      "price": 285.84,
-      "change": -0.03,
-      "change_pct": -0.01,
-      "dist_20ma": 8.35,
+      "price": 285.64,
+      "change": -0.23,
+      "change_pct": -0.08,
+      "dist_20ma": 8.16,
       "macro_bsl": 297.92,
       "macro_ssl": 255.82,
       "macro_eq": 276.87,
-      "pd_percent": 71,
+      "pd_percent": 70,
       "direction": "short",
       "entry_bot": 284.36,
       "entry_top": 292.66,
@@ -507,20 +507,20 @@
     },
     {
       "symbol": "GOOGL",
-      "price": 289.74,
-      "change": -0.42,
-      "change_pct": -0.14,
-      "dist_20ma": 8.62,
+      "price": 289.51,
+      "change": -0.65,
+      "change_pct": -0.22,
+      "dist_20ma": 8.4,
       "macro_bsl": 301.45,
       "macro_ssl": 259.0,
       "macro_eq": 280.23,
-      "pd_percent": 72,
+      "pd_percent": 71,
       "direction": "short",
       "entry_bot": 288.48,
       "entry_top": 296.69,
       "sl": 301.14,
       "tp": 261.59,
-      "rrr": 2.5,
+      "rrr": 2.4,
       "smc_id": "SMC_GOOGL_289",
       "confluence": false,
       "smc_text": "4H 需求區 (OB)",
@@ -531,21 +531,21 @@
     },
     {
       "symbol": "AMD",
-      "price": 474.4,
-      "change": -30.54,
-      "change_pct": -6.05,
-      "dist_20ma": 28.1,
+      "price": 472.04,
+      "change": -32.9,
+      "change_pct": -6.52,
+      "dist_20ma": 25.86,
       "macro_bsl": 515.64,
       "macro_ssl": 370.4,
       "macro_eq": 443.02,
-      "pd_percent": 71,
+      "pd_percent": 69,
       "direction": "short",
       "entry_bot": 463.02,
       "entry_top": 479.75,
       "sl": 486.95,
       "tp": 374.1,
-      "rrr": 8.0,
-      "smc_id": "SMC_AMD_474",
+      "rrr": 6.6,
+      "smc_id": "SMC_AMD_472",
       "confluence": false,
       "smc_text": "4H 需求區 (OB)",
       "smc_class": "border-green-500 text-green-400 bg-green-900/20",
@@ -555,10 +555,10 @@
     },
     {
       "symbol": "TSM",
-      "price": 346.16,
-      "change": -11.88,
-      "change_pct": -3.32,
-      "dist_20ma": -1.19,
+      "price": 345.93,
+      "change": -12.11,
+      "change_pct": -3.38,
+      "dist_20ma": -1.41,
       "macro_bsl": 380.68,
       "macro_ssl": 317.3,
       "macro_eq": 348.99,
@@ -568,8 +568,8 @@
       "entry_top": 363.14,
       "sl": 348.53,
       "tp": 376.87,
-      "rrr": 13.0,
-      "smc_id": "SMC_TSM_346",
+      "rrr": 11.9,
+      "smc_id": "SMC_TSM_345",
       "confluence": false,
       "smc_text": "日線 FVG",
       "smc_class": "border-blue-500 text-blue-400 bg-blue-900/20",
@@ -579,10 +579,10 @@
     },
     {
       "symbol": "AVGO",
-      "price": 388.06,
-      "change": -11.73,
-      "change_pct": -2.93,
-      "dist_20ma": 47.57,
+      "price": 388.23,
+      "change": -11.56,
+      "change_pct": -2.89,
+      "dist_20ma": 47.73,
       "macro_bsl": 403.0,
       "macro_ssl": 277.49,
       "macro_eq": 340.25,
@@ -603,10 +603,10 @@
     },
     {
       "symbol": "ASML",
-      "price": 1347.44,
-      "change": -61.12,
-      "change_pct": -4.34,
-      "dist_20ma": 17.0,
+      "price": 1348.19,
+      "change": -60.37,
+      "change_pct": -4.29,
+      "dist_20ma": 17.71,
       "macro_bsl": 1441.13,
       "macro_ssl": 1235.1,
       "macro_eq": 1338.12,
@@ -617,7 +617,7 @@
       "sl": 1444.28,
       "tp": 1247.45,
       "rrr": 1.0,
-      "smc_id": "SMC_ASML_1347",
+      "smc_id": "SMC_ASML_1348",
       "confluence": false,
       "smc_text": "日線 FVG",
       "smc_class": "border-blue-500 text-blue-400 bg-blue-900/20",
@@ -627,20 +627,20 @@
     },
     {
       "symbol": "QCOM",
-      "price": 161.29,
-      "change": -3.86,
-      "change_pct": -2.34,
-      "dist_20ma": -0.83,
+      "price": 161.81,
+      "change": -3.34,
+      "change_pct": -2.02,
+      "dist_20ma": -0.33,
       "macro_bsl": 180.46,
       "macro_ssl": 145.82,
       "macro_eq": 163.14,
-      "pd_percent": 44,
+      "pd_percent": 46,
       "direction": "long",
       "entry_bot": 162.11,
       "entry_top": 166.73,
       "sl": 159.68,
       "tp": 178.66,
-      "rrr": 10.8,
+      "rrr": 7.9,
       "smc_id": "SMC_QCOM_161",
       "confluence": false,
       "smc_text": "日線 FVG",
@@ -651,10 +651,10 @@
     },
     {
       "symbol": "TXN",
-      "price": 290.08,
-      "change": -8.95,
-      "change_pct": -2.99,
-      "dist_20ma": 9.77,
+      "price": 290.23,
+      "change": -8.8,
+      "change_pct": -2.94,
+      "dist_20ma": 9.91,
       "macro_bsl": 300.34,
       "macro_ssl": 244.81,
       "macro_eq": 272.57,
@@ -675,10 +675,10 @@
     },
     {
       "symbol": "INTC",
-      "price": 56.71,
-      "change": -2.49,
-      "change_pct": -4.21,
-      "dist_20ma": -0.14,
+      "price": 56.69,
+      "change": -2.51,
+      "change_pct": -4.24,
+      "dist_20ma": -0.16,
       "macro_bsl": 63.92,
       "macro_ssl": 49.16,
       "macro_eq": 56.54,
@@ -699,21 +699,21 @@
     },
     {
       "symbol": "MU",
-      "price": 772.91,
-      "change": -27.09,
-      "change_pct": -3.39,
-      "dist_20ma": 43.89,
+      "price": 769.69,
+      "change": -30.31,
+      "change_pct": -3.79,
+      "dist_20ma": 40.83,
       "macro_bsl": 877.0,
       "macro_ssl": 548.13,
       "macro_eq": 712.57,
-      "pd_percent": 68,
+      "pd_percent": 67,
       "direction": "short",
       "entry_bot": 781.66,
       "entry_top": 807.77,
       "sl": 819.89,
       "tp": 553.61,
-      "rrr": 4.7,
-      "smc_id": "SMC_MU_772",
+      "rrr": 4.3,
+      "smc_id": "SMC_MU_769",
       "confluence": false,
       "smc_text": "日線 FVG",
       "smc_class": "border-blue-500 text-blue-400 bg-blue-900/20",
@@ -723,21 +723,21 @@
     },
     {
       "symbol": "SNDK",
-      "price": 86.43,
-      "change": -5.42,
-      "change_pct": -5.9,
-      "dist_20ma": -2.91,
+      "price": 85.97,
+      "change": -5.88,
+      "change_pct": -6.4,
+      "dist_20ma": -3.34,
       "macro_bsl": 106.48,
       "macro_ssl": 67.02,
       "macro_eq": 86.75,
-      "pd_percent": 49,
+      "pd_percent": 48,
       "direction": "long",
       "entry_bot": 82.11,
       "entry_top": 89.78,
       "sl": 80.88,
       "tp": 105.42,
-      "rrr": 3.4,
-      "smc_id": "SMC_SNDK_86",
+      "rrr": 3.8,
+      "smc_id": "SMC_SNDK_85",
       "confluence": true,
       "smc_text": "SS級 共振",
       "smc_class": "border-yellow-300 text-yellow-300 bg-yellow-900/30",
@@ -747,10 +747,10 @@
     },
     {
       "symbol": "ARM",
-      "price": 187.76,
-      "change": -9.44,
-      "change_pct": -4.79,
-      "dist_20ma": 18.28,
+      "price": 187.49,
+      "change": -9.71,
+      "change_pct": -4.92,
+      "dist_20ma": 18.02,
       "macro_bsl": 199.69,
       "macro_ssl": 143.55,
       "macro_eq": 171.62,
@@ -771,10 +771,10 @@
     },
     {
       "symbol": "SMCI",
-      "price": 25.89,
-      "change": -0.56,
-      "change_pct": -2.12,
-      "dist_20ma": 2.01,
+      "price": 25.91,
+      "change": -0.54,
+      "change_pct": -2.04,
+      "dist_20ma": 2.03,
       "macro_bsl": 26.77,
       "macro_ssl": 20.76,
       "macro_eq": 23.77,
@@ -795,21 +795,21 @@
     },
     {
       "symbol": "WDC",
-      "price": 350.35,
-      "change": -16.1,
-      "change_pct": -4.39,
-      "dist_20ma": 29.54,
+      "price": 349.34,
+      "change": -17.11,
+      "change_pct": -4.67,
+      "dist_20ma": 28.58,
       "macro_bsl": 383.55,
       "macro_ssl": 244.64,
       "macro_eq": 314.1,
-      "pd_percent": 76,
+      "pd_percent": 75,
       "direction": "short",
       "entry_bot": 340.61,
       "entry_top": 353.38,
       "sl": 358.68,
       "tp": 247.09,
-      "rrr": 12.4,
-      "smc_id": "SMC_WDC_350",
+      "rrr": 10.9,
+      "smc_id": "SMC_WDC_349",
       "confluence": false,
       "smc_text": "4H 需求區 (OB)",
       "smc_class": "border-green-500 text-green-400 bg-green-900/20",
@@ -819,10 +819,10 @@
     },
     {
       "symbol": "LITE",
-      "price": 630.1,
-      "change": -58.68,
-      "change_pct": -8.52,
-      "dist_20ma": 44.75,
+      "price": 628.95,
+      "change": -59.83,
+      "change_pct": -8.69,
+      "dist_20ma": 43.66,
       "macro_bsl": 705.3,
       "macro_ssl": 430.24,
       "macro_eq": 567.77,
@@ -832,8 +832,8 @@
       "entry_top": 646.19,
       "sl": 655.88,
       "tp": 434.54,
-      "rrr": 7.6,
-      "smc_id": "SMC_LITE_630",
+      "rrr": 7.2,
+      "smc_id": "SMC_LITE_628",
       "confluence": false,
       "smc_text": "4H 需求區 (OB)",
       "smc_class": "border-green-500 text-green-400 bg-green-900/20",
@@ -843,10 +843,10 @@
     },
     {
       "symbol": "AAOI",
-      "price": 31.94,
-      "change": -2.46,
-      "change_pct": -7.15,
-      "dist_20ma": -5.17,
+      "price": 31.87,
+      "change": -2.53,
+      "change_pct": -7.35,
+      "dist_20ma": -5.24,
       "macro_bsl": 45.96,
       "macro_ssl": 30.06,
       "macro_eq": 38.01,
@@ -856,7 +856,7 @@
       "entry_top": 32.28,
       "sl": 30.17,
       "tp": 45.5,
-      "rrr": 7.7,
+      "rrr": 8.0,
       "smc_id": "SMC_AAOI_31",
       "confluence": true,
       "smc_text": "SS級 共振",
@@ -891,14 +891,14 @@
     },
     {
       "symbol": "PLTR",
-      "price": 205.32,
-      "change": -1.72,
-      "change_pct": -0.83,
-      "dist_20ma": 22.88,
+      "price": 205.02,
+      "change": -2.02,
+      "change_pct": -0.98,
+      "dist_20ma": 22.6,
       "macro_bsl": 210.97,
       "macro_ssl": 151.51,
       "macro_eq": 181.24,
-      "pd_percent": 90,
+      "pd_percent": 89,
       "direction": "short",
       "entry_bot": 175.5,
       "entry_top": 182.41,
@@ -915,10 +915,10 @@
     },
     {
       "symbol": "SNOW",
-      "price": 292.89,
-      "change": -4.03,
-      "change_pct": -1.36,
-      "dist_20ma": 7.41,
+      "price": 292.64,
+      "change": -4.28,
+      "change_pct": -1.44,
+      "dist_20ma": 7.17,
       "macro_bsl": 310.24,
       "macro_ssl": 251.08,
       "macro_eq": 280.66,
@@ -928,7 +928,7 @@
       "entry_top": 295.66,
       "sl": 300.09,
       "tp": 253.59,
-      "rrr": 5.5,
+      "rrr": 5.2,
       "smc_id": "SMC_SNOW_292",
       "confluence": false,
       "smc_text": "4H 需求區 (OB)",
@@ -939,10 +939,10 @@
     },
     {
       "symbol": "APP",
-      "price": 494.95,
-      "change": -1.21,
-      "change_pct": -0.24,
-      "dist_20ma": 65.02,
+      "price": 495.19,
+      "change": -0.97,
+      "change_pct": -0.2,
+      "dist_20ma": 65.25,
       "macro_bsl": 503.66,
       "macro_ssl": 355.01,
       "macro_eq": 429.34,
@@ -952,8 +952,8 @@
       "entry_top": 503.66,
       "sl": 511.21,
       "tp": 358.56,
-      "rrr": 8.4,
-      "smc_id": "SMC_APP_494",
+      "rrr": 8.5,
+      "smc_id": "SMC_APP_495",
       "confluence": false,
       "smc_text": "4H 需求區 (OB)",
       "smc_class": "border-green-500 text-green-400 bg-green-900/20",
@@ -963,10 +963,10 @@
     },
     {
       "symbol": "CRM",
-      "price": 154.18,
-      "change": -1.17,
-      "change_pct": -0.75,
-      "dist_20ma": -21.08,
+      "price": 154.34,
+      "change": -1.01,
+      "change_pct": -0.65,
+      "dist_20ma": -20.93,
       "macro_bsl": 199.83,
       "macro_ssl": 152.72,
       "macro_eq": 176.28,
@@ -976,7 +976,7 @@
       "entry_top": 156.44,
       "sl": 150.43,
       "tp": 197.83,
-      "rrr": 11.6,
+      "rrr": 11.1,
       "smc_id": "SMC_CRM_154",
       "confluence": true,
       "smc_text": "SS級 共振",
@@ -987,10 +987,10 @@
     },
     {
       "symbol": "ADBE",
-      "price": 204.4,
-      "change": 1.79,
-      "change_pct": 0.88,
-      "dist_20ma": -9.74,
+      "price": 204.56,
+      "change": 1.95,
+      "change_pct": 0.96,
+      "dist_20ma": -9.59,
       "macro_bsl": 237.0,
       "macro_ssl": 194.89,
       "macro_eq": 215.94,
@@ -1000,7 +1000,7 @@
       "entry_top": 207.5,
       "sl": 200.76,
       "tp": 234.63,
-      "rrr": 8.3,
+      "rrr": 7.9,
       "smc_id": "SMC_ADBE_204",
       "confluence": true,
       "smc_text": "SS級 共振",
@@ -1011,10 +1011,10 @@
     },
     {
       "symbol": "NOW",
-      "price": 77.89,
-      "change": -0.7,
-      "change_pct": -0.89,
-      "dist_20ma": -5.89,
+      "price": 77.84,
+      "change": -0.75,
+      "change_pct": -0.95,
+      "dist_20ma": -5.94,
       "macro_bsl": 94.57,
       "macro_ssl": 74.24,
       "macro_eq": 84.41,
@@ -1024,7 +1024,7 @@
       "entry_top": 78.7,
       "sl": 76.35,
       "tp": 93.62,
-      "rrr": 10.2,
+      "rrr": 10.6,
       "smc_id": "SMC_NOW_77",
       "confluence": true,
       "smc_text": "SS級 共振",
@@ -1035,10 +1035,10 @@
     },
     {
       "symbol": "CRWD",
-      "price": 253.26,
-      "change": -2.86,
-      "change_pct": -1.12,
-      "dist_20ma": 13.33,
+      "price": 253.17,
+      "change": -2.95,
+      "change_pct": -1.15,
+      "dist_20ma": 13.24,
       "macro_bsl": 278.37,
       "macro_ssl": 194.7,
       "macro_eq": 236.53,
@@ -1048,7 +1048,7 @@
       "entry_top": 256.88,
       "sl": 260.73,
       "tp": 196.65,
-      "rrr": 7.6,
+      "rrr": 7.5,
       "smc_id": "SMC_CRWD_253",
       "confluence": false,
       "smc_text": "4H 需求區 (OB)",
@@ -1059,21 +1059,21 @@
     },
     {
       "symbol": "PANW",
-      "price": 492.46,
-      "change": -0.8,
-      "change_pct": -0.16,
-      "dist_20ma": 55.67,
+      "price": 491.84,
+      "change": -1.42,
+      "change_pct": -0.29,
+      "dist_20ma": 55.08,
       "macro_bsl": 503.5,
       "macro_ssl": 337.23,
       "macro_eq": 420.37,
-      "pd_percent": 93,
+      "pd_percent": 92,
       "direction": "short",
       "entry_bot": 479.29,
       "entry_top": 501.66,
       "sl": 509.18,
       "tp": 340.6,
-      "rrr": 9.1,
-      "smc_id": "SMC_PANW_492",
+      "rrr": 8.7,
+      "smc_id": "SMC_PANW_491",
       "confluence": false,
       "smc_text": "4H 需求區 (OB)",
       "smc_class": "border-green-500 text-green-400 bg-green-900/20",
@@ -1083,20 +1083,20 @@
     },
     {
       "symbol": "NFLX",
-      "price": 63.28,
-      "change": 0.21,
-      "change_pct": 0.33,
-      "dist_20ma": 2.98,
+      "price": 63.34,
+      "change": 0.27,
+      "change_pct": 0.43,
+      "dist_20ma": 3.04,
       "macro_bsl": 64.24,
       "macro_ssl": 57.03,
       "macro_eq": 60.63,
-      "pd_percent": 86,
+      "pd_percent": 87,
       "direction": "short",
       "entry_bot": 62.91,
       "entry_top": 64.24,
       "sl": 65.2,
       "tp": 57.6,
-      "rrr": 3.0,
+      "rrr": 3.1,
       "smc_id": "SMC_NFLX_63",
       "confluence": false,
       "smc_text": "4H 需求區 (OB)",
@@ -1107,10 +1107,10 @@
     },
     {
       "symbol": "UBER",
-      "price": 61.09,
-      "change": 0.67,
-      "change_pct": 1.11,
-      "dist_20ma": -1.44,
+      "price": 61.12,
+      "change": 0.7,
+      "change_pct": 1.16,
+      "dist_20ma": -1.41,
       "macro_bsl": 67.76,
       "macro_ssl": 56.13,
       "macro_eq": 61.95,
@@ -1120,7 +1120,7 @@
       "entry_top": 60.75,
       "sl": 56.68,
       "tp": 67.08,
-      "rrr": 1.4,
+      "rrr": 1.3,
       "smc_id": "SMC_UBER_61",
       "confluence": true,
       "smc_text": "SS級 共振",
@@ -1131,10 +1131,10 @@
     },
     {
       "symbol": "COIN",
-      "price": 93.97,
-      "change": -2.86,
-      "change_pct": -2.95,
-      "dist_20ma": -4.78,
+      "price": 94.04,
+      "change": -2.79,
+      "change_pct": -2.88,
+      "dist_20ma": -4.72,
       "macro_bsl": 113.62,
       "macro_ssl": 84.7,
       "macro_eq": 99.16,
@@ -1144,8 +1144,8 @@
       "entry_top": 97.31,
       "sl": 91.31,
       "tp": 112.48,
-      "rrr": 7.0,
-      "smc_id": "SMC_COIN_93",
+      "rrr": 6.8,
+      "smc_id": "SMC_COIN_94",
       "confluence": true,
       "smc_text": "SS級 共振",
       "smc_class": "border-yellow-300 text-yellow-300 bg-yellow-900/30",
@@ -1155,10 +1155,10 @@
     },
     {
       "symbol": "MSTR",
-      "price": 58.33,
-      "change": 0.35,
-      "change_pct": 0.6,
-      "dist_20ma": -9.23,
+      "price": 58.31,
+      "change": 0.33,
+      "change_pct": 0.57,
+      "dist_20ma": -9.25,
       "macro_bsl": 87.41,
       "macro_ssl": 51.65,
       "macro_eq": 69.53,
@@ -1168,7 +1168,7 @@
       "entry_top": 60.25,
       "sl": 56.66,
       "tp": 86.54,
-      "rrr": 16.9,
+      "rrr": 17.1,
       "smc_id": "SMC_MSTR_58",
       "confluence": true,
       "smc_text": "SS級 共振",
@@ -1179,10 +1179,10 @@
     },
     {
       "symbol": "MARA",
-      "price": 4.44,
-      "change": -0.13,
-      "change_pct": -2.84,
-      "dist_20ma": -0.67,
+      "price": 4.43,
+      "change": -0.14,
+      "change_pct": -3.06,
+      "dist_20ma": -0.68,
       "macro_bsl": 6.56,
       "macro_ssl": 4.04,
       "macro_eq": 5.3,
@@ -1203,20 +1203,20 @@
     },
     {
       "symbol": "RIOT",
-      "price": 17.1,
-      "change": -0.45,
-      "change_pct": -2.56,
-      "dist_20ma": -0.74,
+      "price": 17.19,
+      "change": -0.36,
+      "change_pct": -2.05,
+      "dist_20ma": -0.65,
       "macro_bsl": 21.07,
       "macro_ssl": 14.89,
       "macro_eq": 17.98,
-      "pd_percent": 35,
+      "pd_percent": 37,
       "direction": "long",
       "entry_bot": 17.36,
       "entry_top": 18.32,
       "sl": 17.1,
       "tp": 20.86,
-      "rrr": 7.5,
+      "rrr": 7.3,
       "smc_id": "SMC_RIOT_17",
       "confluence": false,
       "smc_text": "日線 FVG",
@@ -1227,10 +1227,10 @@
     },
     {
       "symbol": "HOOD",
-      "price": 74.65,
-      "change": -0.4,
-      "change_pct": -0.53,
-      "dist_20ma": 4.65,
+      "price": 74.66,
+      "change": -0.39,
+      "change_pct": -0.52,
+      "dist_20ma": 4.66,
       "macro_bsl": 75.87,
       "macro_ssl": 61.26,
       "macro_eq": 68.56,
@@ -1251,14 +1251,14 @@
     },
     {
       "symbol": "PYPL",
-      "price": 55.12,
-      "change": -0.3,
-      "change_pct": -0.54,
-      "dist_20ma": -1.31,
+      "price": 55.21,
+      "change": -0.21,
+      "change_pct": -0.38,
+      "dist_20ma": -1.22,
       "macro_bsl": 60.5,
       "macro_ssl": 52.36,
       "macro_eq": 56.43,
-      "pd_percent": 33,
+      "pd_percent": 35,
       "direction": "long",
       "entry_bot": 53.01,
       "entry_top": 54.99,
@@ -1299,10 +1299,10 @@
     },
     {
       "symbol": "FUTU",
-      "price": 90.98,
-      "change": -0.04,
-      "change_pct": -0.04,
-      "dist_20ma": 0.8,
+      "price": 90.94,
+      "change": -0.08,
+      "change_pct": -0.09,
+      "dist_20ma": 0.76,
       "macro_bsl": 94.95,
       "macro_ssl": 83.07,
       "macro_eq": 89.01,
@@ -1312,7 +1312,7 @@
       "entry_top": 92.56,
       "sl": 93.95,
       "tp": 83.9,
-      "rrr": 2.4,
+      "rrr": 2.3,
       "smc_id": "SMC_FUTU_90",
       "confluence": false,
       "smc_text": "4H 需求區 (OB)",
@@ -1323,10 +1323,10 @@
     },
     {
       "symbol": "V",
-      "price": 436.78,
-      "change": 4.08,
+      "price": 436.76,
+      "change": 4.06,
       "change_pct": 0.94,
-      "dist_20ma": 8.0,
+      "dist_20ma": 7.98,
       "macro_bsl": 441.49,
       "macro_ssl": 407.4,
       "macro_eq": 424.44,
@@ -1336,7 +1336,7 @@
       "entry_top": 428.99,
       "sl": 435.42,
       "tp": 411.47,
-      "rrr": 18.6,
+      "rrr": 18.9,
       "smc_id": "SMC_V_436",
       "confluence": false,
       "smc_text": "日線 FVG",
@@ -1347,14 +1347,14 @@
     },
     {
       "symbol": "JPM",
-      "price": 307.32,
-      "change": 1.39,
-      "change_pct": 0.45,
-      "dist_20ma": -3.03,
+      "price": 307.46,
+      "change": 1.53,
+      "change_pct": 0.5,
+      "dist_20ma": -2.9,
       "macro_bsl": 329.91,
       "macro_ssl": 288.09,
       "macro_eq": 309.0,
-      "pd_percent": 45,
+      "pd_percent": 46,
       "direction": "long",
       "entry_bot": 289.28,
       "entry_top": 293.98,
@@ -1371,34 +1371,34 @@
     },
     {
       "symbol": "GS",
-      "price": 811.33,
-      "change": -9.37,
-      "change_pct": -1.14,
-      "dist_20ma": 1.03,
+      "price": 811.95,
+      "change": -8.75,
+      "change_pct": -1.07,
+      "dist_20ma": 1.62,
       "macro_bsl": 859.2,
       "macro_ssl": 768.19,
       "macro_eq": 813.7,
-      "pd_percent": 47,
+      "pd_percent": 48,
       "direction": "long",
-      "entry_bot": 803.68,
-      "entry_top": 814.49,
-      "sl": 791.62,
+      "entry_bot": 817.22,
+      "entry_top": 826.35,
+      "sl": 804.96,
       "tp": 850.61,
-      "rrr": 2.0,
+      "rrr": 5.5,
       "smc_id": "SMC_GS_811",
-      "confluence": true,
-      "smc_text": "SS級 共振",
-      "smc_class": "border-yellow-300 text-yellow-300 bg-yellow-900/30",
-      "trade_status": "🟢 可執行",
-      "status_color": "text-green-400 font-bold",
-      "inv_text": "區間 $803.68 - $814.49，嚴格防守 $791.62。"
+      "confluence": false,
+      "smc_text": "日線 FVG",
+      "smc_class": "border-blue-500 text-blue-400 bg-blue-900/20",
+      "trade_status": "🔴 觀察中",
+      "status_color": "text-gray-400",
+      "inv_text": "等待價格進入戰略區間。"
     },
     {
       "symbol": "BAC",
-      "price": 46.4,
-      "change": -0.5,
-      "change_pct": -1.07,
-      "dist_20ma": -0.27,
+      "price": 46.42,
+      "change": -0.48,
+      "change_pct": -1.02,
+      "dist_20ma": -0.25,
       "macro_bsl": 49.02,
       "macro_ssl": 43.55,
       "macro_eq": 46.28,
@@ -1408,7 +1408,7 @@
       "entry_top": 47.17,
       "sl": 47.88,
       "tp": 43.99,
-      "rrr": 1.6,
+      "rrr": 1.7,
       "smc_id": "SMC_BAC_46",
       "confluence": false,
       "smc_text": "4H 需求區 (OB)",
@@ -1419,21 +1419,21 @@
     },
     {
       "symbol": "RKLB",
-      "price": 57.13,
-      "change": -3.99,
-      "change_pct": -6.53,
-      "dist_20ma": 1.34,
+      "price": 56.91,
+      "change": -4.21,
+      "change_pct": -6.89,
+      "dist_20ma": 1.13,
       "macro_bsl": 65.17,
       "macro_ssl": 42.12,
       "macro_eq": 53.64,
-      "pd_percent": 65,
+      "pd_percent": 64,
       "direction": "short",
       "entry_bot": 56.06,
       "entry_top": 60.6,
       "sl": 61.51,
       "tp": 42.54,
-      "rrr": 3.3,
-      "smc_id": "SMC_RKLB_57",
+      "rrr": 3.1,
+      "smc_id": "SMC_RKLB_56",
       "confluence": false,
       "smc_text": "4H 需求區 (OB)",
       "smc_class": "border-green-500 text-green-400 bg-green-900/20",
@@ -1443,10 +1443,10 @@
     },
     {
       "symbol": "XOM",
-      "price": 158.8,
-      "change": 2.9,
-      "change_pct": 1.86,
-      "dist_20ma": 1.18,
+      "price": 158.88,
+      "change": 2.98,
+      "change_pct": 1.91,
+      "dist_20ma": 1.25,
       "macro_bsl": 166.03,
       "macro_ssl": 145.68,
       "macro_eq": 155.86,
@@ -1467,10 +1467,10 @@
     },
     {
       "symbol": "BE",
-      "price": 204.85,
-      "change": -5.87,
-      "change_pct": -2.79,
-      "dist_20ma": 10.76,
+      "price": 204.32,
+      "change": -6.4,
+      "change_pct": -3.04,
+      "dist_20ma": 10.26,
       "macro_bsl": 234.15,
       "macro_ssl": 136.88,
       "macro_eq": 185.51,
@@ -1480,7 +1480,7 @@
       "entry_top": 218.2,
       "sl": 221.47,
       "tp": 138.25,
-      "rrr": 4.0,
+      "rrr": 3.9,
       "smc_id": "SMC_BE_204",
       "confluence": false,
       "smc_text": "日線 FVG",
@@ -1491,10 +1491,10 @@
     },
     {
       "symbol": "VST",
-      "price": 147.61,
-      "change": -1.29,
-      "change_pct": -0.87,
-      "dist_20ma": 15.96,
+      "price": 147.68,
+      "change": -1.22,
+      "change_pct": -0.82,
+      "dist_20ma": 16.03,
       "macro_bsl": 150.01,
       "macro_ssl": 115.51,
       "macro_eq": 132.76,
@@ -1504,7 +1504,7 @@
       "entry_top": 133.01,
       "sl": 135.01,
       "tp": 116.67,
-      "rrr": 2.5,
+      "rrr": 2.4,
       "smc_id": "SMC_VST_147",
       "confluence": false,
       "smc_text": "日線 FVG",
@@ -1539,14 +1539,14 @@
     },
     {
       "symbol": "ONDS",
-      "price": 4.82,
-      "change": -0.33,
-      "change_pct": -6.41,
-      "dist_20ma": 0.64,
+      "price": 4.79,
+      "change": -0.36,
+      "change_pct": -6.99,
+      "dist_20ma": 0.61,
       "macro_bsl": 5.4,
       "macro_ssl": 3.48,
       "macro_eq": 4.44,
-      "pd_percent": 69,
+      "pd_percent": 68,
       "direction": "short",
       "entry_bot": 4.72,
       "entry_top": 5.12,
@@ -1563,20 +1563,20 @@
     },
     {
       "symbol": "NBIS",
-      "price": 93.55,
-      "change": -5.82,
-      "change_pct": -5.86,
-      "dist_20ma": -1.71,
+      "price": 93.27,
+      "change": -6.1,
+      "change_pct": -6.14,
+      "dist_20ma": -1.98,
       "macro_bsl": 116.93,
       "macro_ssl": 75.6,
       "macro_eq": 96.27,
-      "pd_percent": 43,
+      "pd_percent": 42,
       "direction": "long",
       "entry_bot": 91.68,
       "entry_top": 96.74,
       "sl": 90.3,
       "tp": 115.76,
-      "rrr": 6.8,
+      "rrr": 7.6,
       "smc_id": "SMC_NBIS_93",
       "confluence": true,
       "smc_text": "SS級 共振",
@@ -1587,20 +1587,20 @@
     },
     {
       "symbol": "WMT",
-      "price": 122.12,
-      "change": 0.46,
-      "change_pct": 0.38,
-      "dist_20ma": -3.19,
+      "price": 122.29,
+      "change": 0.63,
+      "change_pct": 0.52,
+      "dist_20ma": -3.03,
       "macro_bsl": 132.92,
       "macro_ssl": 118.28,
       "macro_eq": 125.6,
-      "pd_percent": 26,
+      "pd_percent": 27,
       "direction": "long",
       "entry_bot": 121.72,
       "entry_top": 123.72,
       "sl": 119.89,
       "tp": 131.59,
-      "rrr": 4.2,
+      "rrr": 3.9,
       "smc_id": "SMC_WMT_122",
       "confluence": true,
       "smc_text": "SS級 共振",
@@ -1611,21 +1611,21 @@
     },
     {
       "symbol": "COST",
-      "price": 1042.27,
-      "change": 11.71,
-      "change_pct": 1.14,
-      "dist_20ma": -22.64,
+      "price": 1043.56,
+      "change": 13.0,
+      "change_pct": 1.26,
+      "dist_20ma": -21.41,
       "macro_bsl": 1118.45,
       "macro_ssl": 997.06,
       "macro_eq": 1057.76,
-      "pd_percent": 37,
+      "pd_percent": 38,
       "direction": "long",
       "entry_bot": 1038.97,
       "entry_top": 1049.51,
       "sl": 1023.39,
       "tp": 1107.27,
-      "rrr": 3.4,
-      "smc_id": "SMC_COST_1042",
+      "rrr": 3.2,
+      "smc_id": "SMC_COST_1043",
       "confluence": true,
       "smc_text": "SS級 共振",
       "smc_class": "border-yellow-300 text-yellow-300 bg-yellow-900/30",
@@ -1635,20 +1635,20 @@
     },
     {
       "symbol": "PG",
-      "price": 174.28,
-      "change": 1.22,
-      "change_pct": 0.7,
-      "dist_20ma": 0.43,
+      "price": 174.13,
+      "change": 1.07,
+      "change_pct": 0.62,
+      "dist_20ma": 0.29,
       "macro_bsl": 178.24,
       "macro_ssl": 169.69,
       "macro_eq": 173.97,
-      "pd_percent": 53,
+      "pd_percent": 51,
       "direction": "short",
       "entry_bot": 173.58,
       "entry_top": 175.0,
       "sl": 177.62,
       "tp": 171.39,
-      "rrr": 0.9,
+      "rrr": 0.8,
       "smc_id": "SMC_PG_174",
       "confluence": false,
       "smc_text": "4H 需求區 (OB)",
@@ -1659,10 +1659,10 @@
     },
     {
       "symbol": "KO",
-      "price": 93.17,
-      "change": 0.39,
-      "change_pct": 0.42,
-      "dist_20ma": -1.65,
+      "price": 93.18,
+      "change": 0.4,
+      "change_pct": 0.43,
+      "dist_20ma": -1.64,
       "macro_bsl": 98.23,
       "macro_ssl": 91.69,
       "macro_eq": 94.96,
@@ -1683,20 +1683,20 @@
     },
     {
       "symbol": "PEP",
-      "price": 138.24,
-      "change": 1.41,
-      "change_pct": 1.03,
-      "dist_20ma": -0.04,
+      "price": 138.61,
+      "change": 1.78,
+      "change_pct": 1.3,
+      "dist_20ma": 0.31,
       "macro_bsl": 143.88,
       "macro_ssl": 132.44,
       "macro_eq": 138.16,
-      "pd_percent": 50,
+      "pd_percent": 53,
       "direction": "short",
       "entry_bot": 137.82,
       "entry_top": 139.25,
       "sl": 141.34,
       "tp": 133.76,
-      "rrr": 1.4,
+      "rrr": 1.8,
       "smc_id": "SMC_PEP_138",
       "confluence": false,
       "smc_text": "4H 需求區 (OB)",
@@ -1707,65 +1707,65 @@
     },
     {
       "symbol": "DIS",
-      "price": 131.85,
-      "change": 1.12,
-      "change_pct": 0.86,
-      "dist_20ma": 2.81,
+      "price": 131.9,
+      "change": 1.17,
+      "change_pct": 0.89,
+      "dist_20ma": 2.86,
       "macro_bsl": 133.35,
       "macro_ssl": 118.29,
       "macro_eq": 125.82,
       "pd_percent": 90,
       "direction": "short",
-      "entry_bot": 131.31,
-      "entry_top": 132.45,
-      "sl": 134.44,
+      "entry_bot": 123.59,
+      "entry_top": 126.75,
+      "sl": 128.65,
       "tp": 119.47,
-      "rrr": 4.8,
+      "rrr": 3.8,
       "smc_id": "SMC_DIS_131",
       "confluence": false,
-      "smc_text": "4H 需求區 (OB)",
-      "smc_class": "border-green-500 text-green-400 bg-green-900/20",
-      "trade_status": "🟢 可執行",
-      "status_color": "text-green-400 font-bold",
-      "inv_text": "區間 $131.31 - $132.45，嚴格防守 $134.44。"
+      "smc_text": "日線 FVG",
+      "smc_class": "border-blue-500 text-blue-400 bg-blue-900/20",
+      "trade_status": "🔴 觀察中",
+      "status_color": "text-gray-400",
+      "inv_text": "等待價格進入戰略區間。"
     }
   ],
   "watchlist_data": [
     {
       "symbol": "SPY",
-      "price": 727.51,
-      "change": -3.97,
-      "change_pct": -0.54
+      "price": 727.43,
+      "change": -4.05,
+      "change_pct": -0.55
     },
     {
       "symbol": "QQQ",
-      "price": 667.96,
-      "change": -10.03,
-      "change_pct": -1.48
+      "price": 667.8,
+      "change": -10.19,
+      "change_pct": -1.5
     },
     {
       "symbol": "DIA",
-      "price": 496.44,
-      "change": -0.94,
-      "change_pct": -0.19
+      "price": 496.46,
+      "change": -0.92,
+      "change_pct": -0.18
     },
     {
       "symbol": "IWM",
-      "price": 265.8,
-      "change": -1.79,
-      "change_pct": -0.67
+      "price": 265.6,
+      "change": -1.99,
+      "change_pct": -0.74
     },
     {
       "symbol": "VOO",
-      "price": 668.93,
-      "change": -3.57,
-      "change_pct": -0.53
+      "price": 668.87,
+      "change": -3.63,
+      "change_pct": -0.54
     },
     {
       "symbol": "QQQM",
-      "price": 275.04,
-      "change": -4.17,
-      "change_pct": -1.49
+      "price": 274.98,
+      "change": -4.23,
+      "change_pct": -1.51
     },
     {
       "symbol": "SPYM",
@@ -1775,177 +1775,177 @@
     },
     {
       "symbol": "SMH",
-      "price": 443.76,
-      "change": -22.17,
-      "change_pct": -4.76
+      "price": 443.53,
+      "change": -22.4,
+      "change_pct": -4.81
     },
     {
       "symbol": "SOXL",
-      "price": 38.03,
-      "change": -6.21,
-      "change_pct": -14.04
+      "price": 37.91,
+      "change": -6.33,
+      "change_pct": -14.31
     },
     {
       "symbol": "XLK",
-      "price": 164.52,
-      "change": -4.07,
-      "change_pct": -2.41
+      "price": 164.4,
+      "change": -4.19,
+      "change_pct": -2.49
     },
     {
       "symbol": "XLF",
-      "price": 55.06,
-      "change": 0.11,
-      "change_pct": 0.2
+      "price": 55.08,
+      "change": 0.13,
+      "change_pct": 0.24
     },
     {
       "symbol": "XLE",
-      "price": 61.47,
-      "change": 0.92,
-      "change_pct": 1.52
+      "price": 61.51,
+      "change": 0.96,
+      "change_pct": 1.59
     },
     {
       "symbol": "SPCX",
-      "price": 150.39,
-      "change": -1.38,
-      "change_pct": -0.91
+      "price": 150.55,
+      "change": -1.22,
+      "change_pct": -0.8
     },
     {
       "symbol": "DRAM",
-      "price": 40.23,
-      "change": -1.83,
-      "change_pct": -4.35
+      "price": 40.13,
+      "change": -1.93,
+      "change_pct": -4.59
     },
     {
       "symbol": "AAPL",
-      "price": 341.64,
-      "change": -0.37,
-      "change_pct": -0.11
+      "price": 341.76,
+      "change": -0.25,
+      "change_pct": -0.07
     },
     {
       "symbol": "MSFT",
-      "price": 457.6,
-      "change": -1.16,
-      "change_pct": -0.25
+      "price": 457.55,
+      "change": -1.21,
+      "change_pct": -0.26
     },
     {
       "symbol": "NVDA",
-      "price": 135.46,
-      "change": -5.98,
-      "change_pct": -4.23
+      "price": 135.35,
+      "change": -6.09,
+      "change_pct": -4.31
     },
     {
       "symbol": "TSLA",
-      "price": 392.27,
-      "change": 0.73,
-      "change_pct": 0.19
+      "price": 392.26,
+      "change": 0.72,
+      "change_pct": 0.18
     },
     {
       "symbol": "AMZN",
-      "price": 271.8,
-      "change": 2.18,
-      "change_pct": 0.81
+      "price": 272.18,
+      "change": 2.56,
+      "change_pct": 0.95
     },
     {
       "symbol": "META",
-      "price": 732.23,
-      "change": 9.74,
-      "change_pct": 1.35
+      "price": 733.17,
+      "change": 10.68,
+      "change_pct": 1.48
     },
     {
       "symbol": "GOOG",
-      "price": 285.84,
-      "change": -0.03,
-      "change_pct": -0.01
+      "price": 285.64,
+      "change": -0.23,
+      "change_pct": -0.08
     },
     {
       "symbol": "GOOGL",
-      "price": 289.74,
-      "change": -0.42,
-      "change_pct": -0.14
+      "price": 289.51,
+      "change": -0.65,
+      "change_pct": -0.22
     },
     {
       "symbol": "AMD",
-      "price": 474.4,
-      "change": -30.54,
-      "change_pct": -6.05
+      "price": 472.04,
+      "change": -32.9,
+      "change_pct": -6.52
     },
     {
       "symbol": "TSM",
-      "price": 346.16,
-      "change": -11.88,
-      "change_pct": -3.32
+      "price": 345.93,
+      "change": -12.11,
+      "change_pct": -3.38
     },
     {
       "symbol": "AVGO",
-      "price": 388.06,
-      "change": -11.73,
-      "change_pct": -2.93
+      "price": 388.23,
+      "change": -11.56,
+      "change_pct": -2.89
     },
     {
       "symbol": "ASML",
-      "price": 1347.44,
-      "change": -61.12,
-      "change_pct": -4.34
+      "price": 1348.19,
+      "change": -60.37,
+      "change_pct": -4.29
     },
     {
       "symbol": "QCOM",
-      "price": 161.29,
-      "change": -3.86,
-      "change_pct": -2.34
+      "price": 161.81,
+      "change": -3.34,
+      "change_pct": -2.02
     },
     {
       "symbol": "TXN",
-      "price": 290.08,
-      "change": -8.95,
-      "change_pct": -2.99
+      "price": 290.23,
+      "change": -8.8,
+      "change_pct": -2.94
     },
     {
       "symbol": "INTC",
-      "price": 56.71,
-      "change": -2.49,
-      "change_pct": -4.21
+      "price": 56.69,
+      "change": -2.51,
+      "change_pct": -4.24
     },
     {
       "symbol": "MU",
-      "price": 772.91,
-      "change": -27.09,
-      "change_pct": -3.39
+      "price": 769.69,
+      "change": -30.31,
+      "change_pct": -3.79
     },
     {
       "symbol": "SNDK",
-      "price": 86.43,
-      "change": -5.42,
-      "change_pct": -5.9
+      "price": 85.97,
+      "change": -5.88,
+      "change_pct": -6.4
     },
     {
       "symbol": "ARM",
-      "price": 187.76,
-      "change": -9.44,
-      "change_pct": -4.79
+      "price": 187.49,
+      "change": -9.71,
+      "change_pct": -4.92
     },
     {
       "symbol": "SMCI",
-      "price": 25.89,
-      "change": -0.56,
-      "change_pct": -2.12
+      "price": 25.91,
+      "change": -0.54,
+      "change_pct": -2.04
     },
     {
       "symbol": "WDC",
-      "price": 350.35,
-      "change": -16.1,
-      "change_pct": -4.39
+      "price": 349.34,
+      "change": -17.11,
+      "change_pct": -4.67
     },
     {
       "symbol": "LITE",
-      "price": 630.1,
-      "change": -58.68,
-      "change_pct": -8.52
+      "price": 628.95,
+      "change": -59.83,
+      "change_pct": -8.69
     },
     {
       "symbol": "AAOI",
-      "price": 31.94,
-      "change": -2.46,
-      "change_pct": -7.15
+      "price": 31.87,
+      "change": -2.53,
+      "change_pct": -7.35
     },
     {
       "symbol": "POET",
@@ -1955,99 +1955,99 @@
     },
     {
       "symbol": "PLTR",
-      "price": 205.32,
-      "change": -1.72,
-      "change_pct": -0.83
+      "price": 205.02,
+      "change": -2.02,
+      "change_pct": -0.98
     },
     {
       "symbol": "SNOW",
-      "price": 292.89,
-      "change": -4.03,
-      "change_pct": -1.36
+      "price": 292.64,
+      "change": -4.28,
+      "change_pct": -1.44
     },
     {
       "symbol": "APP",
-      "price": 494.95,
-      "change": -1.21,
-      "change_pct": -0.24
+      "price": 495.19,
+      "change": -0.97,
+      "change_pct": -0.2
     },
     {
       "symbol": "CRM",
-      "price": 154.18,
-      "change": -1.17,
-      "change_pct": -0.75
+      "price": 154.34,
+      "change": -1.01,
+      "change_pct": -0.65
     },
     {
       "symbol": "ADBE",
-      "price": 204.4,
-      "change": 1.79,
-      "change_pct": 0.88
+      "price": 204.56,
+      "change": 1.95,
+      "change_pct": 0.96
     },
     {
       "symbol": "NOW",
-      "price": 77.89,
-      "change": -0.7,
-      "change_pct": -0.89
+      "price": 77.84,
+      "change": -0.75,
+      "change_pct": -0.95
     },
     {
       "symbol": "CRWD",
-      "price": 253.26,
-      "change": -2.86,
-      "change_pct": -1.12
+      "price": 253.17,
+      "change": -2.95,
+      "change_pct": -1.15
     },
     {
       "symbol": "PANW",
-      "price": 492.46,
-      "change": -0.8,
-      "change_pct": -0.16
+      "price": 491.84,
+      "change": -1.42,
+      "change_pct": -0.29
     },
     {
       "symbol": "NFLX",
-      "price": 63.28,
-      "change": 0.21,
-      "change_pct": 0.33
+      "price": 63.34,
+      "change": 0.27,
+      "change_pct": 0.43
     },
     {
       "symbol": "UBER",
-      "price": 61.09,
-      "change": 0.67,
-      "change_pct": 1.11
+      "price": 61.12,
+      "change": 0.7,
+      "change_pct": 1.16
     },
     {
       "symbol": "COIN",
-      "price": 93.97,
-      "change": -2.86,
-      "change_pct": -2.95
+      "price": 94.04,
+      "change": -2.79,
+      "change_pct": -2.88
     },
     {
       "symbol": "MSTR",
-      "price": 58.33,
-      "change": 0.35,
-      "change_pct": 0.6
+      "price": 58.31,
+      "change": 0.33,
+      "change_pct": 0.57
     },
     {
       "symbol": "MARA",
-      "price": 4.44,
-      "change": -0.13,
-      "change_pct": -2.84
+      "price": 4.43,
+      "change": -0.14,
+      "change_pct": -3.06
     },
     {
       "symbol": "RIOT",
-      "price": 17.1,
-      "change": -0.45,
-      "change_pct": -2.56
+      "price": 17.19,
+      "change": -0.36,
+      "change_pct": -2.05
     },
     {
       "symbol": "HOOD",
-      "price": 74.65,
-      "change": -0.4,
-      "change_pct": -0.53
+      "price": 74.66,
+      "change": -0.39,
+      "change_pct": -0.52
     },
     {
       "symbol": "PYPL",
-      "price": 55.12,
-      "change": -0.3,
-      "change_pct": -0.54
+      "price": 55.21,
+      "change": -0.21,
+      "change_pct": -0.38
     },
     {
       "symbol": "SOFI",
@@ -2057,57 +2057,57 @@
     },
     {
       "symbol": "FUTU",
-      "price": 90.98,
-      "change": -0.04,
-      "change_pct": -0.04
+      "price": 90.94,
+      "change": -0.08,
+      "change_pct": -0.09
     },
     {
       "symbol": "V",
-      "price": 436.78,
-      "change": 4.08,
+      "price": 436.76,
+      "change": 4.06,
       "change_pct": 0.94
     },
     {
       "symbol": "JPM",
-      "price": 307.32,
-      "change": 1.39,
-      "change_pct": 0.45
+      "price": 307.46,
+      "change": 1.53,
+      "change_pct": 0.5
     },
     {
       "symbol": "GS",
-      "price": 811.33,
-      "change": -9.37,
-      "change_pct": -1.14
-    },
-    {
-      "symbol": "BAC",
-      "price": 46.4,
-      "change": -0.5,
+      "price": 811.95,
+      "change": -8.75,
       "change_pct": -1.07
     },
     {
+      "symbol": "BAC",
+      "price": 46.42,
+      "change": -0.48,
+      "change_pct": -1.02
+    },
+    {
       "symbol": "RKLB",
-      "price": 57.13,
-      "change": -3.99,
-      "change_pct": -6.53
+      "price": 56.91,
+      "change": -4.21,
+      "change_pct": -6.89
     },
     {
       "symbol": "XOM",
-      "price": 158.8,
-      "change": 2.9,
-      "change_pct": 1.86
+      "price": 158.88,
+      "change": 2.98,
+      "change_pct": 1.91
     },
     {
       "symbol": "BE",
-      "price": 204.85,
-      "change": -5.87,
-      "change_pct": -2.79
+      "price": 204.32,
+      "change": -6.4,
+      "change_pct": -3.04
     },
     {
       "symbol": "VST",
-      "price": 147.61,
-      "change": -1.29,
-      "change_pct": -0.87
+      "price": 147.68,
+      "change": -1.22,
+      "change_pct": -0.82
     },
     {
       "symbol": "NOK",
@@ -2117,61 +2117,61 @@
     },
     {
       "symbol": "ONDS",
-      "price": 4.82,
-      "change": -0.33,
-      "change_pct": -6.41
+      "price": 4.79,
+      "change": -0.36,
+      "change_pct": -6.99
     },
     {
       "symbol": "NBIS",
-      "price": 93.55,
-      "change": -5.82,
-      "change_pct": -5.86
+      "price": 93.27,
+      "change": -6.1,
+      "change_pct": -6.14
     },
     {
       "symbol": "WMT",
-      "price": 122.12,
-      "change": 0.46,
-      "change_pct": 0.38
+      "price": 122.29,
+      "change": 0.63,
+      "change_pct": 0.52
     },
     {
       "symbol": "COST",
-      "price": 1042.27,
-      "change": 11.71,
-      "change_pct": 1.14
+      "price": 1043.56,
+      "change": 13.0,
+      "change_pct": 1.26
     },
     {
       "symbol": "PG",
-      "price": 174.28,
-      "change": 1.22,
-      "change_pct": 0.7
+      "price": 174.13,
+      "change": 1.07,
+      "change_pct": 0.62
     },
     {
       "symbol": "KO",
-      "price": 93.17,
-      "change": 0.39,
-      "change_pct": 0.42
+      "price": 93.18,
+      "change": 0.4,
+      "change_pct": 0.43
     },
     {
       "symbol": "PEP",
-      "price": 138.24,
-      "change": 1.41,
-      "change_pct": 1.03
+      "price": 138.61,
+      "change": 1.78,
+      "change_pct": 1.3
     },
     {
       "symbol": "DIS",
-      "price": 131.85,
-      "change": 1.12,
-      "change_pct": 0.86
+      "price": 131.9,
+      "change": 1.17,
+      "change_pct": 0.89
     }
   ],
   "stocks": {
     "SPY": {
       "summary": {
         "symbol": "SPY",
-        "price": 727.51,
-        "change": -3.97,
-        "change_pct": -0.54,
-        "dist_20ma": 9.07,
+        "price": 727.43,
+        "change": -4.05,
+        "change_pct": -0.55,
+        "dist_20ma": 8.99,
         "macro_bsl": 738.91,
         "macro_ssl": 685.53,
         "macro_eq": 712.22,
@@ -2609,7 +2609,7 @@
           "open": 728.9,
           "high": 728.94,
           "low": 724.55,
-          "close": 727.51
+          "close": 727.43
         }
       ],
       "kline_1h": [
@@ -3444,14 +3444,14 @@
           "open": 727.17,
           "high": 728.62,
           "low": 727.0,
-          "close": 727.18
+          "close": 727.17
         },
         {
           "time": 1797967800,
           "open": 727.18,
-          "high": 727.51,
+          "high": 727.81,
           "low": 727.13,
-          "close": 727.51
+          "close": 727.43
         }
       ],
       "kline_15m": [
@@ -4321,14 +4321,21 @@
           "open": 727.58,
           "high": 727.68,
           "low": 727.1,
-          "close": 727.18
+          "close": 727.17
         },
         {
           "time": 1797967800,
           "open": 727.18,
-          "high": 727.51,
+          "high": 727.81,
           "low": 727.13,
-          "close": 727.51
+          "close": 727.64
+        },
+        {
+          "time": 1797968700,
+          "open": 727.61,
+          "high": 727.73,
+          "low": 727.35,
+          "close": 727.43
         }
       ],
       "kline_4h": [
@@ -5023,12 +5030,12 @@
           "open": 727.17,
           "high": 728.62,
           "low": 727.0,
-          "close": 727.18
+          "close": 727.17
         },
         {
           "time": 1797967800,
           "open": 727.18,
-          "high": 727.43,
+          "high": 727.81,
           "low": 727.13,
           "close": 727.43
         }
@@ -5037,10 +5044,10 @@
     "QQQ": {
       "summary": {
         "symbol": "QQQ",
-        "price": 667.96,
-        "change": -10.03,
-        "change_pct": -1.48,
-        "dist_20ma": 16.32,
+        "price": 667.8,
+        "change": -10.19,
+        "change_pct": -1.5,
+        "dist_20ma": 16.16,
         "macro_bsl": 681.6,
         "macro_ssl": 606.68,
         "macro_eq": 644.14,
@@ -5050,7 +5057,7 @@
         "entry_top": 670.27,
         "sl": 680.32,
         "tp": 612.75,
-        "rrr": 4.5,
+        "rrr": 4.4,
         "smc_id": "SMC_QQQ_667",
         "confluence": false,
         "smc_text": "4H 需求區 (OB)",
@@ -5478,7 +5485,7 @@
           "open": 670.19,
           "high": 670.27,
           "low": 663.36,
-          "close": 667.96
+          "close": 667.8
         }
       ],
       "kline_1h": [
@@ -6318,9 +6325,9 @@
         {
           "time": 1797967800,
           "open": 667.49,
-          "high": 667.96,
+          "high": 668.5,
           "low": 667.42,
-          "close": 667.96
+          "close": 667.8
         }
       ],
       "kline_15m": [
@@ -7195,9 +7202,16 @@
         {
           "time": 1797967800,
           "open": 667.49,
-          "high": 667.96,
+          "high": 668.47,
           "low": 667.42,
-          "close": 667.96
+          "close": 668.26
+        },
+        {
+          "time": 1797968700,
+          "open": 668.22,
+          "high": 668.5,
+          "low": 667.63,
+          "close": 667.8
         }
       ],
       "kline_4h": [
@@ -7897,29 +7911,29 @@
         {
           "time": 1797967800,
           "open": 667.49,
-          "high": 667.74,
+          "high": 668.5,
           "low": 667.42,
-          "close": 667.73
+          "close": 667.8
         }
       ]
     },
     "DIA": {
       "summary": {
         "symbol": "DIA",
-        "price": 496.44,
-        "change": -0.94,
-        "change_pct": -0.19,
-        "dist_20ma": -1.58,
+        "price": 496.46,
+        "change": -0.92,
+        "change_pct": -0.18,
+        "dist_20ma": -1.56,
         "macro_bsl": 512.99,
         "macro_ssl": 474.51,
         "macro_eq": 493.75,
-        "pd_percent": 56,
+        "pd_percent": 57,
         "direction": "short",
         "entry_bot": 495.15,
         "entry_top": 498.28,
         "sl": 505.75,
         "tp": 479.26,
-        "rrr": 1.8,
+        "rrr": 1.9,
         "smc_id": "SMC_DIA_496",
         "confluence": false,
         "smc_text": "4H 需求區 (OB)",
@@ -8347,7 +8361,7 @@
           "open": 497.93,
           "high": 498.28,
           "low": 495.15,
-          "close": 496.44
+          "close": 496.46
         }
       ],
       "kline_1h": [
@@ -9181,15 +9195,15 @@
           "time": 1797964200,
           "open": 496.59,
           "high": 497.5,
-          "low": 496.24,
+          "low": 496.21,
           "close": 496.24
         },
         {
           "time": 1797967800,
-          "open": 496.2,
-          "high": 496.44,
+          "open": 496.24,
+          "high": 496.57,
           "low": 496.2,
-          "close": 496.44
+          "close": 496.46
         }
       ],
       "kline_15m": [
@@ -10058,15 +10072,22 @@
           "time": 1797966900,
           "open": 496.47,
           "high": 496.51,
-          "low": 496.24,
+          "low": 496.21,
           "close": 496.24
         },
         {
           "time": 1797967800,
-          "open": 496.2,
-          "high": 496.44,
+          "open": 496.24,
+          "high": 496.57,
           "low": 496.2,
-          "close": 496.44
+          "close": 496.51
+        },
+        {
+          "time": 1797968700,
+          "open": 496.5,
+          "high": 496.53,
+          "low": 496.44,
+          "close": 496.46
         }
       ],
       "kline_4h": [
@@ -10760,35 +10781,35 @@
           "time": 1797964200,
           "open": 496.59,
           "high": 497.5,
-          "low": 496.24,
+          "low": 496.21,
           "close": 496.24
         },
         {
           "time": 1797967800,
-          "open": 496.2,
-          "high": 496.44,
+          "open": 496.24,
+          "high": 496.57,
           "low": 496.2,
-          "close": 496.44
+          "close": 496.46
         }
       ]
     },
     "IWM": {
       "summary": {
         "symbol": "IWM",
-        "price": 265.8,
-        "change": -1.79,
-        "change_pct": -0.67,
-        "dist_20ma": -2.0,
+        "price": 265.6,
+        "change": -1.99,
+        "change_pct": -0.74,
+        "dist_20ma": -2.19,
         "macro_bsl": 277.13,
         "macro_ssl": 255.45,
         "macro_eq": 266.29,
-        "pd_percent": 47,
+        "pd_percent": 46,
         "direction": "long",
         "entry_bot": 264.78,
         "entry_top": 267.21,
         "sl": 260.81,
         "tp": 274.36,
-        "rrr": 1.7,
+        "rrr": 1.8,
         "smc_id": "SMC_IWM_265",
         "confluence": true,
         "smc_text": "SS級 共振",
@@ -11216,7 +11237,7 @@
           "open": 266.96,
           "high": 267.21,
           "low": 264.78,
-          "close": 265.8
+          "close": 265.6
         }
       ],
       "kline_1h": [
@@ -12056,9 +12077,9 @@
         {
           "time": 1797967800,
           "open": 265.73,
-          "high": 265.79,
-          "low": 265.73,
-          "close": 265.79
+          "high": 265.81,
+          "low": 265.58,
+          "close": 265.6
         }
       ],
       "kline_15m": [
@@ -12933,9 +12954,16 @@
         {
           "time": 1797967800,
           "open": 265.73,
-          "high": 265.79,
-          "low": 265.73,
-          "close": 265.79
+          "high": 265.81,
+          "low": 265.6,
+          "close": 265.61
+        },
+        {
+          "time": 1797968700,
+          "open": 265.61,
+          "high": 265.67,
+          "low": 265.58,
+          "close": 265.6
         }
       ],
       "kline_4h": [
@@ -13635,19 +13663,19 @@
         {
           "time": 1797967800,
           "open": 265.73,
-          "high": 265.79,
-          "low": 265.73,
-          "close": 265.79
+          "high": 265.81,
+          "low": 265.58,
+          "close": 265.6
         }
       ]
     },
     "VOO": {
       "summary": {
         "symbol": "VOO",
-        "price": 668.93,
-        "change": -3.57,
-        "change_pct": -0.53,
-        "dist_20ma": 8.42,
+        "price": 668.87,
+        "change": -3.63,
+        "change_pct": -0.54,
+        "dist_20ma": 8.36,
         "macro_bsl": 679.36,
         "macro_ssl": 630.21,
         "macro_eq": 654.79,
@@ -14085,7 +14113,7 @@
           "open": 670.16,
           "high": 670.32,
           "low": 666.19,
-          "close": 668.93
+          "close": 668.87
         }
       ],
       "kline_1h": [
@@ -14920,14 +14948,14 @@
           "open": 668.59,
           "high": 669.91,
           "low": 668.43,
-          "close": 668.6
+          "close": 668.58
         },
         {
           "time": 1797967800,
-          "open": 668.6,
-          "high": 668.93,
+          "open": 668.82,
+          "high": 669.2,
           "low": 668.55,
-          "close": 668.93
+          "close": 668.87
         }
       ],
       "kline_15m": [
@@ -15795,16 +15823,23 @@
         {
           "time": 1797966900,
           "open": 668.96,
-          "high": 669.03,
+          "high": 669.05,
           "low": 668.55,
-          "close": 668.6
+          "close": 668.58
         },
         {
           "time": 1797967800,
-          "open": 668.6,
-          "high": 668.92,
+          "open": 668.82,
+          "high": 669.2,
           "low": 668.55,
-          "close": 668.92
+          "close": 669.04
+        },
+        {
+          "time": 1797968700,
+          "open": 668.97,
+          "high": 669.1,
+          "low": 668.75,
+          "close": 668.87
         }
       ],
       "kline_4h": [
@@ -16499,24 +16534,24 @@
           "open": 668.59,
           "high": 669.91,
           "low": 668.43,
-          "close": 668.6
+          "close": 668.58
         },
         {
           "time": 1797967800,
-          "open": 668.6,
-          "high": 668.93,
+          "open": 668.82,
+          "high": 669.2,
           "low": 668.55,
-          "close": 668.93
+          "close": 668.87
         }
       ]
     },
     "QQQM": {
       "summary": {
         "symbol": "QQQM",
-        "price": 275.04,
-        "change": -4.17,
-        "change_pct": -1.49,
-        "dist_20ma": 6.73,
+        "price": 274.98,
+        "change": -4.23,
+        "change_pct": -1.51,
+        "dist_20ma": 6.67,
         "macro_bsl": 280.65,
         "macro_ssl": 249.82,
         "macro_eq": 265.24,
@@ -16526,8 +16561,8 @@
         "entry_top": 275.96,
         "sl": 280.1,
         "tp": 252.32,
-        "rrr": 4.5,
-        "smc_id": "SMC_QQQM_275",
+        "rrr": 4.4,
+        "smc_id": "SMC_QQQM_274",
         "confluence": false,
         "smc_text": "4H 需求區 (OB)",
         "smc_class": "border-green-500 text-green-400 bg-green-900/20",
@@ -16954,7 +16989,7 @@
           "open": 275.96,
           "high": 275.96,
           "low": 273.14,
-          "close": 275.04
+          "close": 274.98
         }
       ],
       "kline_1h": [
@@ -17794,9 +17829,9 @@
         {
           "time": 1797967800,
           "open": 274.84,
-          "high": 275.04,
+          "high": 275.25,
           "low": 274.82,
-          "close": 275.04
+          "close": 274.98
         }
       ],
       "kline_15m": [
@@ -18671,9 +18706,16 @@
         {
           "time": 1797967800,
           "open": 274.84,
-          "high": 275.04,
+          "high": 275.25,
           "low": 274.82,
-          "close": 275.04
+          "close": 275.17
+        },
+        {
+          "time": 1797968700,
+          "open": 275.14,
+          "high": 275.24,
+          "low": 274.92,
+          "close": 274.98
         }
       ],
       "kline_4h": [
@@ -19373,9 +19415,9 @@
         {
           "time": 1797967800,
           "open": 274.84,
-          "high": 275.04,
+          "high": 275.25,
           "low": 274.82,
-          "close": 275.04
+          "close": 274.98
         }
       ]
     },
@@ -20662,8 +20704,8 @@
         },
         {
           "time": 1797967800,
-          "open": 85.55,
-          "high": 85.58,
+          "open": 85.54,
+          "high": 85.62,
           "low": 85.54,
           "close": 85.58
         }
@@ -21539,9 +21581,16 @@
         },
         {
           "time": 1797967800,
-          "open": 85.55,
-          "high": 85.58,
+          "open": 85.54,
+          "high": 85.62,
           "low": 85.54,
+          "close": 85.6
+        },
+        {
+          "time": 1797968700,
+          "open": 85.6,
+          "high": 85.61,
+          "low": 85.56,
           "close": 85.58
         }
       ],
@@ -22241,8 +22290,8 @@
         },
         {
           "time": 1797967800,
-          "open": 85.55,
-          "high": 85.58,
+          "open": 85.54,
+          "high": 85.62,
           "low": 85.54,
           "close": 85.58
         }
@@ -22251,10 +22300,10 @@
     "SMH": {
       "summary": {
         "symbol": "SMH",
-        "price": 443.76,
-        "change": -22.17,
-        "change_pct": -4.76,
-        "dist_20ma": 4.86,
+        "price": 443.53,
+        "change": -22.4,
+        "change_pct": -4.81,
+        "dist_20ma": 4.64,
         "macro_bsl": 472.68,
         "macro_ssl": 392.84,
         "macro_eq": 432.76,
@@ -22264,7 +22313,7 @@
         "entry_top": 445.25,
         "sl": 451.93,
         "tp": 396.77,
-        "rrr": 5.8,
+        "rrr": 5.6,
         "smc_id": "SMC_SMH_443",
         "confluence": false,
         "smc_text": "4H 需求區 (OB)",
@@ -22692,7 +22741,7 @@
           "open": 444.52,
           "high": 445.25,
           "low": 437.59,
-          "close": 443.76
+          "close": 443.53
         }
       ],
       "kline_1h": [
@@ -23532,9 +23581,9 @@
         {
           "time": 1797967800,
           "open": 443.24,
-          "high": 443.76,
+          "high": 444.4,
           "low": 443.11,
-          "close": 443.76
+          "close": 443.53
         }
       ],
       "kline_15m": [
@@ -24409,9 +24458,16 @@
         {
           "time": 1797967800,
           "open": 443.24,
-          "high": 443.76,
+          "high": 444.4,
           "low": 443.11,
-          "close": 443.76
+          "close": 444.14
+        },
+        {
+          "time": 1797968700,
+          "open": 444.12,
+          "high": 444.26,
+          "low": 443.26,
+          "close": 443.53
         }
       ],
       "kline_4h": [
@@ -25111,36 +25167,36 @@
         {
           "time": 1797967800,
           "open": 443.24,
-          "high": 443.76,
+          "high": 444.4,
           "low": 443.11,
-          "close": 443.76
+          "close": 443.52
         }
       ]
     },
     "SOXL": {
       "summary": {
         "symbol": "SOXL",
-        "price": 38.03,
-        "change": -6.21,
-        "change_pct": -14.04,
-        "dist_20ma": 0.52,
+        "price": 37.91,
+        "change": -6.33,
+        "change_pct": -14.31,
+        "dist_20ma": 0.41,
         "macro_bsl": 48.67,
         "macro_ssl": 24.61,
         "macro_eq": 36.64,
         "pd_percent": 55,
         "direction": "short",
-        "entry_bot": 41.17,
-        "entry_top": 45.1,
-        "sl": 45.78,
+        "entry_bot": 35.81,
+        "entry_top": 38.23,
+        "sl": 38.8,
         "tp": 24.86,
-        "rrr": 1.7,
-        "smc_id": "SMC_SOXL_38",
+        "rrr": 14.7,
+        "smc_id": "SMC_SOXL_37",
         "confluence": false,
-        "smc_text": "日線 FVG",
-        "smc_class": "border-blue-500 text-blue-400 bg-blue-900/20",
-        "trade_status": "🔴 觀察中",
-        "status_color": "text-gray-400",
-        "inv_text": "等待價格進入戰略區間。"
+        "smc_text": "4H 需求區 (OB)",
+        "smc_class": "border-green-500 text-green-400 bg-green-900/20",
+        "trade_status": "🟢 可執行",
+        "status_color": "text-green-400 font-bold",
+        "inv_text": "區間 $35.81 - $38.23，嚴格防守 $38.8。"
       },
       "kline": [
         {
@@ -25559,9 +25615,9 @@
         {
           "time": "2026-12-22",
           "open": 37.95,
-          "high": 38.12,
+          "high": 38.23,
           "low": 35.81,
-          "close": 38.03
+          "close": 37.91
         }
       ],
       "kline_1h": [
@@ -26401,9 +26457,9 @@
         {
           "time": 1797967800,
           "open": 37.88,
-          "high": 38.03,
-          "low": 37.83,
-          "close": 38.03
+          "high": 38.23,
+          "low": 37.81,
+          "close": 37.91
         }
       ],
       "kline_15m": [
@@ -27278,9 +27334,16 @@
         {
           "time": 1797967800,
           "open": 37.88,
-          "high": 38.03,
+          "high": 38.23,
           "low": 37.83,
-          "close": 38.03
+          "close": 38.1
+        },
+        {
+          "time": 1797968700,
+          "open": 38.09,
+          "high": 38.15,
+          "low": 37.81,
+          "close": 37.91
         }
       ],
       "kline_4h": [
@@ -27980,29 +28043,29 @@
         {
           "time": 1797967800,
           "open": 37.88,
-          "high": 38.03,
-          "low": 37.83,
-          "close": 38.03
+          "high": 38.23,
+          "low": 37.81,
+          "close": 37.91
         }
       ]
     },
     "XLK": {
       "summary": {
         "symbol": "XLK",
-        "price": 164.52,
-        "change": -4.07,
-        "change_pct": -2.41,
-        "dist_20ma": 4.29,
+        "price": 164.4,
+        "change": -4.19,
+        "change_pct": -2.49,
+        "dist_20ma": 4.18,
         "macro_bsl": 169.67,
         "macro_ssl": 148.16,
         "macro_eq": 158.91,
-        "pd_percent": 76,
+        "pd_percent": 75,
         "direction": "short",
         "entry_bot": 163.16,
         "entry_top": 165.02,
         "sl": 167.5,
         "tp": 149.64,
-        "rrr": 5.0,
+        "rrr": 4.8,
         "smc_id": "SMC_XLK_164",
         "confluence": false,
         "smc_text": "4H 需求區 (OB)",
@@ -28430,7 +28493,7 @@
           "open": 164.99,
           "high": 165.02,
           "low": 163.16,
-          "close": 164.52
+          "close": 164.4
         }
       ],
       "kline_1h": [
@@ -29270,9 +29333,9 @@
         {
           "time": 1797967800,
           "open": 164.38,
-          "high": 164.52,
-          "low": 164.36,
-          "close": 164.52
+          "high": 164.64,
+          "low": 164.34,
+          "close": 164.4
         }
       ],
       "kline_15m": [
@@ -30147,9 +30210,16 @@
         {
           "time": 1797967800,
           "open": 164.38,
-          "high": 164.52,
+          "high": 164.64,
           "low": 164.36,
-          "close": 164.52
+          "close": 164.54
+        },
+        {
+          "time": 1797968700,
+          "open": 164.52,
+          "high": 164.59,
+          "low": 164.34,
+          "close": 164.4
         }
       ],
       "kline_4h": [
@@ -30849,29 +30919,29 @@
         {
           "time": 1797967800,
           "open": 164.38,
-          "high": 164.52,
-          "low": 164.36,
-          "close": 164.52
+          "high": 164.64,
+          "low": 164.34,
+          "close": 164.4
         }
       ]
     },
     "XLF": {
       "summary": {
         "symbol": "XLF",
-        "price": 55.06,
-        "change": 0.11,
-        "change_pct": 0.2,
-        "dist_20ma": -0.26,
+        "price": 55.08,
+        "change": 0.13,
+        "change_pct": 0.24,
+        "dist_20ma": -0.24,
         "macro_bsl": 57.34,
         "macro_ssl": 52.29,
         "macro_eq": 54.81,
-        "pd_percent": 54,
+        "pd_percent": 55,
         "direction": "short",
         "entry_bot": 54.99,
         "entry_top": 55.28,
         "sl": 56.11,
         "tp": 52.81,
-        "rrr": 2.1,
+        "rrr": 2.2,
         "smc_id": "SMC_XLF_55",
         "confluence": false,
         "smc_text": "4H 需求區 (OB)",
@@ -31299,7 +31369,7 @@
           "open": 55.22,
           "high": 55.28,
           "low": 54.99,
-          "close": 55.06
+          "close": 55.08
         }
       ],
       "kline_1h": [
@@ -32138,10 +32208,10 @@
         },
         {
           "time": 1797967800,
-          "open": 55.05,
-          "high": 55.06,
+          "open": 55.04,
+          "high": 55.09,
           "low": 55.04,
-          "close": 55.06
+          "close": 55.08
         }
       ],
       "kline_15m": [
@@ -33015,10 +33085,17 @@
         },
         {
           "time": 1797967800,
-          "open": 55.05,
-          "high": 55.06,
+          "open": 55.04,
+          "high": 55.09,
           "low": 55.04,
-          "close": 55.06
+          "close": 55.08
+        },
+        {
+          "time": 1797968700,
+          "open": 55.08,
+          "high": 55.08,
+          "low": 55.07,
+          "close": 55.08
         }
       ],
       "kline_4h": [
@@ -33717,37 +33794,37 @@
         },
         {
           "time": 1797967800,
-          "open": 55.05,
-          "high": 55.06,
+          "open": 55.04,
+          "high": 55.09,
           "low": 55.04,
-          "close": 55.06
+          "close": 55.08
         }
       ]
     },
     "XLE": {
       "summary": {
         "symbol": "XLE",
-        "price": 61.47,
-        "change": 0.92,
-        "change_pct": 1.52,
-        "dist_20ma": 0.86,
+        "price": 61.51,
+        "change": 0.96,
+        "change_pct": 1.59,
+        "dist_20ma": 0.9,
         "macro_bsl": 63.81,
         "macro_ssl": 56.33,
         "macro_eq": 60.07,
-        "pd_percent": 68,
+        "pd_percent": 69,
         "direction": "short",
-        "entry_bot": 61.13,
-        "entry_top": 61.76,
-        "sl": 62.69,
+        "entry_bot": 56.47,
+        "entry_top": 58.04,
+        "sl": 58.91,
         "tp": 56.89,
-        "rrr": 3.8,
+        "rrr": 1.8,
         "smc_id": "SMC_XLE_61",
         "confluence": false,
-        "smc_text": "4H 需求區 (OB)",
-        "smc_class": "border-green-500 text-green-400 bg-green-900/20",
-        "trade_status": "🟢 可執行",
-        "status_color": "text-green-400 font-bold",
-        "inv_text": "區間 $61.13 - $61.76，嚴格防守 $62.69。"
+        "smc_text": "日線 FVG",
+        "smc_class": "border-blue-500 text-blue-400 bg-blue-900/20",
+        "trade_status": "🔴 觀察中",
+        "status_color": "text-gray-400",
+        "inv_text": "等待價格進入戰略區間。"
       },
       "kline": [
         {
@@ -34168,7 +34245,7 @@
           "open": 61.47,
           "high": 61.76,
           "low": 61.13,
-          "close": 61.47
+          "close": 61.51
         }
       ],
       "kline_1h": [
@@ -35008,9 +35085,9 @@
         {
           "time": 1797967800,
           "open": 61.46,
-          "high": 61.47,
+          "high": 61.52,
           "low": 61.46,
-          "close": 61.47
+          "close": 61.51
         }
       ],
       "kline_15m": [
@@ -35885,9 +35962,16 @@
         {
           "time": 1797967800,
           "open": 61.46,
-          "high": 61.47,
+          "high": 61.52,
           "low": 61.46,
-          "close": 61.47
+          "close": 61.49
+        },
+        {
+          "time": 1797968700,
+          "open": 61.49,
+          "high": 61.51,
+          "low": 61.48,
+          "close": 61.51
         }
       ],
       "kline_4h": [
@@ -36587,19 +36671,19 @@
         {
           "time": 1797967800,
           "open": 61.46,
-          "high": 61.47,
+          "high": 61.52,
           "low": 61.46,
-          "close": 61.47
+          "close": 61.51
         }
       ]
     },
     "SPCX": {
       "summary": {
         "symbol": "SPCX",
-        "price": 150.39,
-        "change": -1.38,
-        "change_pct": -0.91,
-        "dist_20ma": 9.88,
+        "price": 150.55,
+        "change": -1.22,
+        "change_pct": -0.8,
+        "dist_20ma": 10.03,
         "macro_bsl": 156.97,
         "macro_ssl": 112.93,
         "macro_eq": 134.95,
@@ -36609,7 +36693,7 @@
         "entry_top": 152.6,
         "sl": 154.89,
         "tp": 114.06,
-        "rrr": 8.1,
+        "rrr": 8.4,
         "smc_id": "SMC_SPCX_150",
         "confluence": false,
         "smc_text": "4H 需求區 (OB)",
@@ -37037,7 +37121,7 @@
           "open": 151.04,
           "high": 152.6,
           "low": 146.95,
-          "close": 150.39
+          "close": 150.55
         }
       ],
       "kline_1h": [
@@ -37877,9 +37961,9 @@
         {
           "time": 1797967800,
           "open": 150.16,
-          "high": 150.39,
+          "high": 152.09,
           "low": 150.14,
-          "close": 150.39
+          "close": 150.55
         }
       ],
       "kline_15m": [
@@ -38754,9 +38838,16 @@
         {
           "time": 1797967800,
           "open": 150.16,
-          "high": 150.39,
+          "high": 151.54,
           "low": 150.14,
-          "close": 150.39
+          "close": 151.4
+        },
+        {
+          "time": 1797968700,
+          "open": 151.39,
+          "high": 152.09,
+          "low": 150.27,
+          "close": 150.55
         }
       ],
       "kline_4h": [
@@ -39456,29 +39547,29 @@
         {
           "time": 1797967800,
           "open": 150.16,
-          "high": 150.38,
+          "high": 152.09,
           "low": 150.14,
-          "close": 150.38
+          "close": 150.55
         }
       ]
     },
     "DRAM": {
       "summary": {
         "symbol": "DRAM",
-        "price": 40.23,
-        "change": -1.83,
-        "change_pct": -4.35,
-        "dist_20ma": -0.28,
+        "price": 40.13,
+        "change": -1.93,
+        "change_pct": -4.59,
+        "dist_20ma": -0.38,
         "macro_bsl": 44.9,
         "macro_ssl": 31.92,
         "macro_eq": 38.41,
-        "pd_percent": 64,
+        "pd_percent": 63,
         "direction": "short",
         "entry_bot": 41.22,
         "entry_top": 42.17,
         "sl": 42.8,
         "tp": 32.24,
-        "rrr": 3.1,
+        "rrr": 3.0,
         "smc_id": "SMC_DRAM_40",
         "confluence": false,
         "smc_text": "日線 FVG",
@@ -39906,7 +39997,7 @@
           "open": 39.82,
           "high": 40.26,
           "low": 39.45,
-          "close": 40.23
+          "close": 40.13
         }
       ],
       "kline_1h": [
@@ -40746,9 +40837,9 @@
         {
           "time": 1797967800,
           "open": 40.15,
-          "high": 40.23,
-          "low": 40.15,
-          "close": 40.23
+          "high": 40.24,
+          "low": 40.11,
+          "close": 40.13
         }
       ],
       "kline_15m": [
@@ -41623,9 +41714,16 @@
         {
           "time": 1797967800,
           "open": 40.15,
-          "high": 40.23,
+          "high": 40.24,
           "low": 40.15,
-          "close": 40.23
+          "close": 40.19
+        },
+        {
+          "time": 1797968700,
+          "open": 40.19,
+          "high": 40.21,
+          "low": 40.11,
+          "close": 40.13
         }
       ],
       "kline_4h": [
@@ -42325,23 +42423,23 @@
         {
           "time": 1797967800,
           "open": 40.15,
-          "high": 40.23,
-          "low": 40.15,
-          "close": 40.23
+          "high": 40.24,
+          "low": 40.11,
+          "close": 40.13
         }
       ]
     },
     "AAPL": {
       "summary": {
         "symbol": "AAPL",
-        "price": 341.64,
-        "change": -0.37,
-        "change_pct": -0.11,
-        "dist_20ma": -2.86,
+        "price": 341.76,
+        "change": -0.25,
+        "change_pct": -0.07,
+        "dist_20ma": -2.74,
         "macro_bsl": 359.5,
         "macro_ssl": 323.2,
         "macro_eq": 341.35,
-        "pd_percent": 50,
+        "pd_percent": 51,
         "direction": "short",
         "entry_bot": 340.72,
         "entry_top": 345.6,
@@ -42775,7 +42873,7 @@
           "open": 345.02,
           "high": 345.6,
           "low": 340.72,
-          "close": 341.64
+          "close": 341.76
         }
       ],
       "kline_1h": [
@@ -43615,9 +43713,9 @@
         {
           "time": 1797967800,
           "open": 341.42,
-          "high": 341.65,
+          "high": 341.99,
           "low": 341.42,
-          "close": 341.65
+          "close": 341.76
         }
       ],
       "kline_15m": [
@@ -44492,9 +44590,16 @@
         {
           "time": 1797967800,
           "open": 341.42,
-          "high": 341.65,
+          "high": 341.99,
           "low": 341.42,
-          "close": 341.65
+          "close": 341.87
+        },
+        {
+          "time": 1797968700,
+          "open": 341.83,
+          "high": 341.9,
+          "low": 341.67,
+          "close": 341.76
         }
       ],
       "kline_4h": [
@@ -45194,19 +45299,19 @@
         {
           "time": 1797967800,
           "open": 341.42,
-          "high": 341.64,
+          "high": 341.99,
           "low": 341.42,
-          "close": 341.64
+          "close": 341.76
         }
       ]
     },
     "MSFT": {
       "summary": {
         "symbol": "MSFT",
-        "price": 457.6,
-        "change": -1.16,
-        "change_pct": -0.25,
-        "dist_20ma": -1.93,
+        "price": 457.55,
+        "change": -1.21,
+        "change_pct": -0.26,
+        "dist_20ma": -1.97,
         "macro_bsl": 501.82,
         "macro_ssl": 418.67,
         "macro_eq": 460.25,
@@ -45644,7 +45749,7 @@
           "open": 460.49,
           "high": 462.65,
           "low": 455.35,
-          "close": 457.6
+          "close": 457.55
         }
       ],
       "kline_1h": [
@@ -46484,9 +46589,9 @@
         {
           "time": 1797967800,
           "open": 457.4,
-          "high": 457.6,
+          "high": 457.94,
           "low": 457.26,
-          "close": 457.6
+          "close": 457.53
         }
       ],
       "kline_15m": [
@@ -47361,9 +47466,16 @@
         {
           "time": 1797967800,
           "open": 457.4,
-          "high": 457.6,
+          "high": 457.94,
           "low": 457.26,
-          "close": 457.6
+          "close": 457.59
+        },
+        {
+          "time": 1797968700,
+          "open": 457.58,
+          "high": 457.64,
+          "low": 457.32,
+          "close": 457.55
         }
       ],
       "kline_4h": [
@@ -48063,19 +48175,19 @@
         {
           "time": 1797967800,
           "open": 457.4,
-          "high": 457.6,
+          "high": 457.94,
           "low": 457.26,
-          "close": 457.6
+          "close": 457.53
         }
       ]
     },
     "NVDA": {
       "summary": {
         "symbol": "NVDA",
-        "price": 135.46,
-        "change": -5.98,
-        "change_pct": -4.23,
-        "dist_20ma": -3.19,
+        "price": 135.35,
+        "change": -6.09,
+        "change_pct": -4.31,
+        "dist_20ma": -3.29,
         "macro_bsl": 159.72,
         "macro_ssl": 118.25,
         "macro_eq": 138.99,
@@ -48085,7 +48197,7 @@
         "entry_top": 145.93,
         "sl": 138.09,
         "tp": 158.12,
-        "rrr": 8.6,
+        "rrr": 8.3,
         "smc_id": "SMC_NVDA_135",
         "confluence": false,
         "smc_text": "日線 FVG",
@@ -48513,7 +48625,7 @@
           "open": 134.91,
           "high": 136.45,
           "low": 133.89,
-          "close": 135.46
+          "close": 135.35
         }
       ],
       "kline_1h": [
@@ -49353,9 +49465,9 @@
         {
           "time": 1797967800,
           "open": 135.36,
-          "high": 135.46,
-          "low": 135.34,
-          "close": 135.46
+          "high": 135.6,
+          "low": 135.22,
+          "close": 135.35
         }
       ],
       "kline_15m": [
@@ -50230,9 +50342,16 @@
         {
           "time": 1797967800,
           "open": 135.36,
-          "high": 135.46,
-          "low": 135.34,
-          "close": 135.46
+          "high": 135.6,
+          "low": 135.27,
+          "close": 135.52
+        },
+        {
+          "time": 1797968700,
+          "open": 135.51,
+          "high": 135.55,
+          "low": 135.22,
+          "close": 135.35
         }
       ],
       "kline_4h": [
@@ -50932,23 +51051,23 @@
         {
           "time": 1797967800,
           "open": 135.36,
-          "high": 135.46,
-          "low": 135.34,
-          "close": 135.46
+          "high": 135.6,
+          "low": 135.22,
+          "close": 135.35
         }
       ]
     },
     "TSLA": {
       "summary": {
         "symbol": "TSLA",
-        "price": 392.27,
-        "change": 0.73,
-        "change_pct": 0.19,
-        "dist_20ma": 7.9,
+        "price": 392.26,
+        "change": 0.72,
+        "change_pct": 0.18,
+        "dist_20ma": 7.89,
         "macro_bsl": 430.5,
         "macro_ssl": 343.6,
         "macro_eq": 387.05,
-        "pd_percent": 56,
+        "pd_percent": 55,
         "direction": "short",
         "entry_bot": 391.31,
         "entry_top": 406.2,
@@ -51380,9 +51499,9 @@
         {
           "time": "2026-12-22",
           "open": 387.3,
-          "high": 392.84,
+          "high": 393.13,
           "low": 382.68,
-          "close": 392.27
+          "close": 392.26
         }
       ],
       "kline_1h": [
@@ -52222,9 +52341,9 @@
         {
           "time": 1797967800,
           "open": 391.91,
-          "high": 392.27,
+          "high": 393.13,
           "low": 391.79,
-          "close": 392.27
+          "close": 392.18
         }
       ],
       "kline_15m": [
@@ -53099,9 +53218,16 @@
         {
           "time": 1797967800,
           "open": 391.91,
-          "high": 392.27,
+          "high": 393.13,
           "low": 391.79,
-          "close": 392.27
+          "close": 392.4
+        },
+        {
+          "time": 1797968700,
+          "open": 392.4,
+          "high": 392.6,
+          "low": 392.11,
+          "close": 392.26
         }
       ],
       "kline_4h": [
@@ -53801,30 +53927,30 @@
         {
           "time": 1797967800,
           "open": 391.91,
-          "high": 392.27,
+          "high": 393.13,
           "low": 391.79,
-          "close": 392.27
+          "close": 392.18
         }
       ]
     },
     "AMZN": {
       "summary": {
         "symbol": "AMZN",
-        "price": 271.8,
-        "change": 2.18,
-        "change_pct": 0.81,
-        "dist_20ma": 14.7,
+        "price": 272.18,
+        "change": 2.56,
+        "change_pct": 0.95,
+        "dist_20ma": 15.06,
         "macro_bsl": 272.33,
         "macro_ssl": 235.96,
         "macro_eq": 254.14,
-        "pd_percent": 98,
+        "pd_percent": 99,
         "direction": "short",
         "entry_bot": 250.82,
         "entry_top": 259.52,
         "sl": 263.41,
         "tp": 238.32,
-        "rrr": 4.0,
-        "smc_id": "SMC_AMZN_271",
+        "rrr": 3.9,
+        "smc_id": "SMC_AMZN_272",
         "confluence": false,
         "smc_text": "日線 FVG",
         "smc_class": "border-blue-500 text-blue-400 bg-blue-900/20",
@@ -54251,7 +54377,7 @@
           "open": 270.61,
           "high": 272.33,
           "low": 269.88,
-          "close": 271.8
+          "close": 272.18
         }
       ],
       "kline_1h": [
@@ -55091,9 +55217,9 @@
         {
           "time": 1797967800,
           "open": 271.61,
-          "high": 271.8,
+          "high": 272.28,
           "low": 271.59,
-          "close": 271.8
+          "close": 272.18
         }
       ],
       "kline_15m": [
@@ -55968,9 +56094,16 @@
         {
           "time": 1797967800,
           "open": 271.61,
-          "high": 271.8,
+          "high": 272.28,
           "low": 271.59,
-          "close": 271.8
+          "close": 272.22
+        },
+        {
+          "time": 1797968700,
+          "open": 272.21,
+          "high": 272.25,
+          "low": 272.08,
+          "close": 272.18
         }
       ],
       "kline_4h": [
@@ -56670,30 +56803,30 @@
         {
           "time": 1797967800,
           "open": 271.61,
-          "high": 271.8,
+          "high": 272.28,
           "low": 271.59,
-          "close": 271.8
+          "close": 272.18
         }
       ]
     },
     "META": {
       "summary": {
         "symbol": "META",
-        "price": 732.23,
-        "change": 9.74,
-        "change_pct": 1.35,
-        "dist_20ma": 73.83,
+        "price": 733.17,
+        "change": 10.68,
+        "change_pct": 1.48,
+        "dist_20ma": 74.72,
         "macro_bsl": 735.88,
         "macro_ssl": 567.32,
         "macro_eq": 651.6,
-        "pd_percent": 97,
+        "pd_percent": 98,
         "direction": "short",
         "entry_bot": 721.45,
         "entry_top": 735.88,
         "sl": 746.92,
         "tp": 572.99,
-        "rrr": 10.8,
-        "smc_id": "SMC_META_732",
+        "rrr": 11.6,
+        "smc_id": "SMC_META_733",
         "confluence": false,
         "smc_text": "4H 需求區 (OB)",
         "smc_class": "border-green-500 text-green-400 bg-green-900/20",
@@ -57120,7 +57253,7 @@
           "open": 730.04,
           "high": 735.86,
           "low": 725.08,
-          "close": 732.23
+          "close": 733.17
         }
       ],
       "kline_1h": [
@@ -57960,9 +58093,9 @@
         {
           "time": 1797967800,
           "open": 732.16,
-          "high": 732.31,
+          "high": 734.17,
           "low": 731.8,
-          "close": 732.23
+          "close": 733.25
         }
       ],
       "kline_15m": [
@@ -58837,9 +58970,16 @@
         {
           "time": 1797967800,
           "open": 732.16,
-          "high": 732.31,
+          "high": 734.17,
           "low": 731.8,
-          "close": 732.23
+          "close": 732.99
+        },
+        {
+          "time": 1797968700,
+          "open": 732.99,
+          "high": 733.62,
+          "low": 732.83,
+          "close": 733.25
         }
       ],
       "kline_4h": [
@@ -59539,23 +59679,23 @@
         {
           "time": 1797967800,
           "open": 732.16,
-          "high": 732.31,
+          "high": 734.17,
           "low": 731.8,
-          "close": 732.23
+          "close": 733.25
         }
       ]
     },
     "GOOG": {
       "summary": {
         "symbol": "GOOG",
-        "price": 285.84,
-        "change": -0.03,
-        "change_pct": -0.01,
-        "dist_20ma": 8.35,
+        "price": 285.64,
+        "change": -0.23,
+        "change_pct": -0.08,
+        "dist_20ma": 8.16,
         "macro_bsl": 297.92,
         "macro_ssl": 255.82,
         "macro_eq": 276.87,
-        "pd_percent": 71,
+        "pd_percent": 70,
         "direction": "short",
         "entry_bot": 284.36,
         "entry_top": 292.66,
@@ -59989,7 +60129,7 @@
           "open": 283.57,
           "high": 286.25,
           "low": 282.56,
-          "close": 285.84
+          "close": 285.64
         }
       ],
       "kline_1h": [
@@ -60829,9 +60969,9 @@
         {
           "time": 1797967800,
           "open": 285.67,
-          "high": 285.85,
-          "low": 285.61,
-          "close": 285.85
+          "high": 286.07,
+          "low": 285.48,
+          "close": 285.64
         }
       ],
       "kline_15m": [
@@ -61706,9 +61846,16 @@
         {
           "time": 1797967800,
           "open": 285.67,
-          "high": 285.85,
-          "low": 285.61,
-          "close": 285.85
+          "high": 286.07,
+          "low": 285.59,
+          "close": 285.65
+        },
+        {
+          "time": 1797968700,
+          "open": 285.63,
+          "high": 285.64,
+          "low": 285.48,
+          "close": 285.64
         }
       ],
       "kline_4h": [
@@ -62408,29 +62555,29 @@
         {
           "time": 1797967800,
           "open": 285.67,
-          "high": 285.85,
-          "low": 285.61,
-          "close": 285.85
+          "high": 286.07,
+          "low": 285.48,
+          "close": 285.64
         }
       ]
     },
     "GOOGL": {
       "summary": {
         "symbol": "GOOGL",
-        "price": 289.74,
-        "change": -0.42,
-        "change_pct": -0.14,
-        "dist_20ma": 8.62,
+        "price": 289.51,
+        "change": -0.65,
+        "change_pct": -0.22,
+        "dist_20ma": 8.4,
         "macro_bsl": 301.45,
         "macro_ssl": 259.0,
         "macro_eq": 280.23,
-        "pd_percent": 72,
+        "pd_percent": 71,
         "direction": "short",
         "entry_bot": 288.48,
         "entry_top": 296.69,
         "sl": 301.14,
         "tp": 261.59,
-        "rrr": 2.5,
+        "rrr": 2.4,
         "smc_id": "SMC_GOOGL_289",
         "confluence": false,
         "smc_text": "4H 需求區 (OB)",
@@ -62858,7 +63005,7 @@
           "open": 287.64,
           "high": 290.17,
           "low": 286.72,
-          "close": 289.74
+          "close": 289.51
         }
       ],
       "kline_1h": [
@@ -63698,9 +63845,9 @@
         {
           "time": 1797967800,
           "open": 289.54,
-          "high": 289.74,
-          "low": 289.49,
-          "close": 289.74
+          "high": 289.92,
+          "low": 289.35,
+          "close": 289.51
         }
       ],
       "kline_15m": [
@@ -64575,9 +64722,16 @@
         {
           "time": 1797967800,
           "open": 289.54,
-          "high": 289.74,
-          "low": 289.49,
-          "close": 289.74
+          "high": 289.92,
+          "low": 289.46,
+          "close": 289.5
+        },
+        {
+          "time": 1797968700,
+          "open": 289.44,
+          "high": 289.51,
+          "low": 289.35,
+          "close": 289.51
         }
       ],
       "kline_4h": [
@@ -65277,30 +65431,30 @@
         {
           "time": 1797967800,
           "open": 289.54,
-          "high": 289.74,
-          "low": 289.49,
-          "close": 289.74
+          "high": 289.92,
+          "low": 289.35,
+          "close": 289.52
         }
       ]
     },
     "AMD": {
       "summary": {
         "symbol": "AMD",
-        "price": 474.4,
-        "change": -30.54,
-        "change_pct": -6.05,
-        "dist_20ma": 28.1,
+        "price": 472.04,
+        "change": -32.9,
+        "change_pct": -6.52,
+        "dist_20ma": 25.86,
         "macro_bsl": 515.64,
         "macro_ssl": 370.4,
         "macro_eq": 443.02,
-        "pd_percent": 71,
+        "pd_percent": 69,
         "direction": "short",
         "entry_bot": 463.02,
         "entry_top": 479.75,
         "sl": 486.95,
         "tp": 374.1,
-        "rrr": 8.0,
-        "smc_id": "SMC_AMD_474",
+        "rrr": 6.6,
+        "smc_id": "SMC_AMD_472",
         "confluence": false,
         "smc_text": "4H 需求區 (OB)",
         "smc_class": "border-green-500 text-green-400 bg-green-900/20",
@@ -65727,7 +65881,7 @@
           "open": 479.3,
           "high": 479.75,
           "low": 463.02,
-          "close": 474.4
+          "close": 472.04
         }
       ],
       "kline_1h": [
@@ -66567,9 +66721,9 @@
         {
           "time": 1797967800,
           "open": 473.74,
-          "high": 474.4,
-          "low": 473.56,
-          "close": 474.4
+          "high": 474.59,
+          "low": 471.45,
+          "close": 472.04
         }
       ],
       "kline_15m": [
@@ -67444,9 +67598,16 @@
         {
           "time": 1797967800,
           "open": 473.74,
-          "high": 474.4,
-          "low": 473.56,
-          "close": 474.4
+          "high": 474.59,
+          "low": 473.01,
+          "close": 473.32
+        },
+        {
+          "time": 1797968700,
+          "open": 473.33,
+          "high": 473.36,
+          "low": 471.45,
+          "close": 472.04
         }
       ],
       "kline_4h": [
@@ -68146,19 +68307,19 @@
         {
           "time": 1797967800,
           "open": 473.74,
-          "high": 474.4,
-          "low": 473.56,
-          "close": 474.4
+          "high": 474.59,
+          "low": 471.45,
+          "close": 472.04
         }
       ]
     },
     "TSM": {
       "summary": {
         "symbol": "TSM",
-        "price": 346.16,
-        "change": -11.88,
-        "change_pct": -3.32,
-        "dist_20ma": -1.19,
+        "price": 345.93,
+        "change": -12.11,
+        "change_pct": -3.38,
+        "dist_20ma": -1.41,
         "macro_bsl": 380.68,
         "macro_ssl": 317.3,
         "macro_eq": 348.99,
@@ -68168,8 +68329,8 @@
         "entry_top": 363.14,
         "sl": 348.53,
         "tp": 376.87,
-        "rrr": 13.0,
-        "smc_id": "SMC_TSM_346",
+        "rrr": 11.9,
+        "smc_id": "SMC_TSM_345",
         "confluence": false,
         "smc_text": "日線 FVG",
         "smc_class": "border-blue-500 text-blue-400 bg-blue-900/20",
@@ -68594,9 +68755,9 @@
         {
           "time": "2026-12-22",
           "open": 342.89,
-          "high": 346.19,
+          "high": 346.43,
           "low": 341.33,
-          "close": 346.16
+          "close": 345.93
         }
       ],
       "kline_1h": [
@@ -69436,9 +69597,9 @@
         {
           "time": 1797967800,
           "open": 345.77,
-          "high": 346.16,
+          "high": 346.43,
           "low": 345.74,
-          "close": 346.16
+          "close": 345.93
         }
       ],
       "kline_15m": [
@@ -70313,9 +70474,16 @@
         {
           "time": 1797967800,
           "open": 345.77,
-          "high": 346.16,
+          "high": 346.43,
           "low": 345.74,
-          "close": 346.16
+          "close": 346.24
+        },
+        {
+          "time": 1797968700,
+          "open": 346.23,
+          "high": 346.27,
+          "low": 345.77,
+          "close": 345.93
         }
       ],
       "kline_4h": [
@@ -71015,19 +71183,19 @@
         {
           "time": 1797967800,
           "open": 345.77,
-          "high": 346.16,
+          "high": 346.43,
           "low": 345.74,
-          "close": 346.16
+          "close": 345.93
         }
       ]
     },
     "AVGO": {
       "summary": {
         "symbol": "AVGO",
-        "price": 388.06,
-        "change": -11.73,
-        "change_pct": -2.93,
-        "dist_20ma": 47.57,
+        "price": 388.23,
+        "change": -11.56,
+        "change_pct": -2.89,
+        "dist_20ma": 47.73,
         "macro_bsl": 403.0,
         "macro_ssl": 277.49,
         "macro_eq": 340.25,
@@ -71463,9 +71631,9 @@
         {
           "time": "2026-12-22",
           "open": 384.85,
-          "high": 388.1,
+          "high": 388.43,
           "low": 378.66,
-          "close": 388.06
+          "close": 388.23
         }
       ],
       "kline_1h": [
@@ -72305,9 +72473,9 @@
         {
           "time": 1797967800,
           "open": 387.6,
-          "high": 388.06,
+          "high": 388.43,
           "low": 387.41,
-          "close": 388.06
+          "close": 388.23
         }
       ],
       "kline_15m": [
@@ -73182,9 +73350,16 @@
         {
           "time": 1797967800,
           "open": 387.6,
-          "high": 388.06,
+          "high": 388.43,
           "low": 387.41,
-          "close": 388.06
+          "close": 388.29
+        },
+        {
+          "time": 1797968700,
+          "open": 388.29,
+          "high": 388.41,
+          "low": 387.64,
+          "close": 388.23
         }
       ],
       "kline_4h": [
@@ -73884,19 +74059,19 @@
         {
           "time": 1797967800,
           "open": 387.6,
-          "high": 388.06,
+          "high": 388.43,
           "low": 387.41,
-          "close": 388.06
+          "close": 388.23
         }
       ]
     },
     "ASML": {
       "summary": {
         "symbol": "ASML",
-        "price": 1347.44,
-        "change": -61.12,
-        "change_pct": -4.34,
-        "dist_20ma": 17.0,
+        "price": 1348.19,
+        "change": -60.37,
+        "change_pct": -4.29,
+        "dist_20ma": 17.71,
         "macro_bsl": 1441.13,
         "macro_ssl": 1235.1,
         "macro_eq": 1338.12,
@@ -73907,7 +74082,7 @@
         "sl": 1444.28,
         "tp": 1247.45,
         "rrr": 1.0,
-        "smc_id": "SMC_ASML_1347",
+        "smc_id": "SMC_ASML_1348",
         "confluence": false,
         "smc_text": "日線 FVG",
         "smc_class": "border-blue-500 text-blue-400 bg-blue-900/20",
@@ -74332,9 +74507,9 @@
         {
           "time": "2026-12-22",
           "open": 1345.1,
-          "high": 1348.0,
+          "high": 1349.49,
           "low": 1330.5,
-          "close": 1347.44
+          "close": 1348.19
         }
       ],
       "kline_1h": [
@@ -75174,9 +75349,9 @@
         {
           "time": 1797967800,
           "open": 1346.3,
-          "high": 1347.44,
+          "high": 1349.49,
           "low": 1346.11,
-          "close": 1347.44
+          "close": 1348.19
         }
       ],
       "kline_15m": [
@@ -76051,9 +76226,16 @@
         {
           "time": 1797967800,
           "open": 1346.3,
-          "high": 1347.44,
+          "high": 1349.49,
           "low": 1346.11,
-          "close": 1347.44
+          "close": 1348.83
+        },
+        {
+          "time": 1797968700,
+          "open": 1348.84,
+          "high": 1349.26,
+          "low": 1347.0,
+          "close": 1348.19
         }
       ],
       "kline_4h": [
@@ -76753,29 +76935,29 @@
         {
           "time": 1797967800,
           "open": 1346.3,
-          "high": 1347.44,
+          "high": 1349.49,
           "low": 1346.11,
-          "close": 1347.44
+          "close": 1348.19
         }
       ]
     },
     "QCOM": {
       "summary": {
         "symbol": "QCOM",
-        "price": 161.29,
-        "change": -3.86,
-        "change_pct": -2.34,
-        "dist_20ma": -0.83,
+        "price": 161.81,
+        "change": -3.34,
+        "change_pct": -2.02,
+        "dist_20ma": -0.33,
         "macro_bsl": 180.46,
         "macro_ssl": 145.82,
         "macro_eq": 163.14,
-        "pd_percent": 44,
+        "pd_percent": 46,
         "direction": "long",
         "entry_bot": 162.11,
         "entry_top": 166.73,
         "sl": 159.68,
         "tp": 178.66,
-        "rrr": 10.8,
+        "rrr": 7.9,
         "smc_id": "SMC_QCOM_161",
         "confluence": false,
         "smc_text": "日線 FVG",
@@ -77201,9 +77383,9 @@
         {
           "time": "2026-12-22",
           "open": 161.2,
-          "high": 161.52,
+          "high": 161.88,
           "low": 157.71,
-          "close": 161.29
+          "close": 161.81
         }
       ],
       "kline_1h": [
@@ -78043,9 +78225,9 @@
         {
           "time": 1797967800,
           "open": 161.19,
-          "high": 161.29,
+          "high": 161.88,
           "low": 161.15,
-          "close": 161.29
+          "close": 161.81
         }
       ],
       "kline_15m": [
@@ -78920,9 +79102,16 @@
         {
           "time": 1797967800,
           "open": 161.19,
-          "high": 161.29,
+          "high": 161.88,
           "low": 161.15,
-          "close": 161.29
+          "close": 161.86
+        },
+        {
+          "time": 1797968700,
+          "open": 161.81,
+          "high": 161.87,
+          "low": 161.63,
+          "close": 161.81
         }
       ],
       "kline_4h": [
@@ -79622,19 +79811,19 @@
         {
           "time": 1797967800,
           "open": 161.19,
-          "high": 161.29,
+          "high": 161.88,
           "low": 161.15,
-          "close": 161.29
+          "close": 161.81
         }
       ]
     },
     "TXN": {
       "summary": {
         "symbol": "TXN",
-        "price": 290.08,
-        "change": -8.95,
-        "change_pct": -2.99,
-        "dist_20ma": 9.77,
+        "price": 290.23,
+        "change": -8.8,
+        "change_pct": -2.94,
+        "dist_20ma": 9.91,
         "macro_bsl": 300.34,
         "macro_ssl": 244.81,
         "macro_eq": 272.57,
@@ -80072,7 +80261,7 @@
           "open": 289.89,
           "high": 291.0,
           "low": 283.85,
-          "close": 290.08
+          "close": 290.23
         }
       ],
       "kline_1h": [
@@ -80912,9 +81101,9 @@
         {
           "time": 1797967800,
           "open": 289.85,
-          "high": 290.08,
+          "high": 290.71,
           "low": 289.75,
-          "close": 290.08
+          "close": 290.23
         }
       ],
       "kline_15m": [
@@ -81789,9 +81978,16 @@
         {
           "time": 1797967800,
           "open": 289.85,
-          "high": 290.08,
+          "high": 290.71,
           "low": 289.75,
-          "close": 290.08
+          "close": 290.47
+        },
+        {
+          "time": 1797968700,
+          "open": 290.45,
+          "high": 290.58,
+          "low": 290.07,
+          "close": 290.23
         }
       ],
       "kline_4h": [
@@ -82491,19 +82687,19 @@
         {
           "time": 1797967800,
           "open": 289.85,
-          "high": 290.08,
+          "high": 290.71,
           "low": 289.75,
-          "close": 290.08
+          "close": 290.23
         }
       ]
     },
     "INTC": {
       "summary": {
         "symbol": "INTC",
-        "price": 56.71,
-        "change": -2.49,
-        "change_pct": -4.21,
-        "dist_20ma": -0.14,
+        "price": 56.69,
+        "change": -2.51,
+        "change_pct": -4.24,
+        "dist_20ma": -0.16,
         "macro_bsl": 63.92,
         "macro_ssl": 49.16,
         "macro_eq": 56.54,
@@ -82941,7 +83137,7 @@
           "open": 57.31,
           "high": 57.31,
           "low": 55.44,
-          "close": 56.71
+          "close": 56.69
         }
       ],
       "kline_1h": [
@@ -83781,9 +83977,9 @@
         {
           "time": 1797967800,
           "open": 56.69,
-          "high": 56.71,
+          "high": 56.88,
           "low": 56.62,
-          "close": 56.71
+          "close": 56.69
         }
       ],
       "kline_15m": [
@@ -84658,9 +84854,16 @@
         {
           "time": 1797967800,
           "open": 56.69,
-          "high": 56.71,
+          "high": 56.86,
           "low": 56.62,
-          "close": 56.71
+          "close": 56.85
+        },
+        {
+          "time": 1797968700,
+          "open": 56.84,
+          "high": 56.88,
+          "low": 56.69,
+          "close": 56.69
         }
       ],
       "kline_4h": [
@@ -85360,30 +85563,30 @@
         {
           "time": 1797967800,
           "open": 56.69,
-          "high": 56.71,
+          "high": 56.88,
           "low": 56.62,
-          "close": 56.71
+          "close": 56.69
         }
       ]
     },
     "MU": {
       "summary": {
         "symbol": "MU",
-        "price": 772.91,
-        "change": -27.09,
-        "change_pct": -3.39,
-        "dist_20ma": 43.89,
+        "price": 769.69,
+        "change": -30.31,
+        "change_pct": -3.79,
+        "dist_20ma": 40.83,
         "macro_bsl": 877.0,
         "macro_ssl": 548.13,
         "macro_eq": 712.57,
-        "pd_percent": 68,
+        "pd_percent": 67,
         "direction": "short",
         "entry_bot": 781.66,
         "entry_top": 807.77,
         "sl": 819.89,
         "tp": 553.61,
-        "rrr": 4.7,
-        "smc_id": "SMC_MU_772",
+        "rrr": 4.3,
+        "smc_id": "SMC_MU_769",
         "confluence": false,
         "smc_text": "日線 FVG",
         "smc_class": "border-blue-500 text-blue-400 bg-blue-900/20",
@@ -85810,7 +86013,7 @@
           "open": 758.13,
           "high": 776.68,
           "low": 747.85,
-          "close": 772.91
+          "close": 769.69
         }
       ],
       "kline_1h": [
@@ -86650,9 +86853,9 @@
         {
           "time": 1797967800,
           "open": 771.35,
-          "high": 772.91,
-          "low": 770.96,
-          "close": 772.91
+          "high": 773.73,
+          "low": 769.11,
+          "close": 769.69
         }
       ],
       "kline_15m": [
@@ -87527,9 +87730,16 @@
         {
           "time": 1797967800,
           "open": 771.35,
-          "high": 772.91,
+          "high": 773.73,
           "low": 770.96,
-          "close": 772.91
+          "close": 771.93
+        },
+        {
+          "time": 1797968700,
+          "open": 771.83,
+          "high": 772.51,
+          "low": 769.11,
+          "close": 769.69
         }
       ],
       "kline_4h": [
@@ -88229,30 +88439,30 @@
         {
           "time": 1797967800,
           "open": 771.35,
-          "high": 772.91,
-          "low": 770.96,
-          "close": 772.91
+          "high": 773.73,
+          "low": 769.11,
+          "close": 769.69
         }
       ]
     },
     "SNDK": {
       "summary": {
         "symbol": "SNDK",
-        "price": 86.43,
-        "change": -5.42,
-        "change_pct": -5.9,
-        "dist_20ma": -2.91,
+        "price": 85.97,
+        "change": -5.88,
+        "change_pct": -6.4,
+        "dist_20ma": -3.34,
         "macro_bsl": 106.48,
         "macro_ssl": 67.02,
         "macro_eq": 86.75,
-        "pd_percent": 49,
+        "pd_percent": 48,
         "direction": "long",
         "entry_bot": 82.11,
         "entry_top": 89.78,
         "sl": 80.88,
         "tp": 105.42,
-        "rrr": 3.4,
-        "smc_id": "SMC_SNDK_86",
+        "rrr": 3.8,
+        "smc_id": "SMC_SNDK_85",
         "confluence": true,
         "smc_text": "SS級 共振",
         "smc_class": "border-yellow-300 text-yellow-300 bg-yellow-900/30",
@@ -88679,7 +88889,7 @@
           "open": 85.25,
           "high": 86.62,
           "low": 83.67,
-          "close": 86.43
+          "close": 85.97
         }
       ],
       "kline_1h": [
@@ -89519,9 +89729,9 @@
         {
           "time": 1797967800,
           "open": 86.18,
-          "high": 86.43,
-          "low": 86.18,
-          "close": 86.43
+          "high": 86.47,
+          "low": 85.84,
+          "close": 85.99
         }
       ],
       "kline_15m": [
@@ -90396,9 +90606,16 @@
         {
           "time": 1797967800,
           "open": 86.18,
-          "high": 86.43,
-          "low": 86.18,
-          "close": 86.43
+          "high": 86.47,
+          "low": 86.13,
+          "close": 86.18
+        },
+        {
+          "time": 1797968700,
+          "open": 86.18,
+          "high": 86.18,
+          "low": 85.84,
+          "close": 85.99
         }
       ],
       "kline_4h": [
@@ -91098,19 +91315,19 @@
         {
           "time": 1797967800,
           "open": 86.18,
-          "high": 86.43,
-          "low": 86.18,
-          "close": 86.43
+          "high": 86.47,
+          "low": 85.84,
+          "close": 85.99
         }
       ]
     },
     "ARM": {
       "summary": {
         "symbol": "ARM",
-        "price": 187.76,
-        "change": -9.44,
-        "change_pct": -4.79,
-        "dist_20ma": 18.28,
+        "price": 187.49,
+        "change": -9.71,
+        "change_pct": -4.92,
+        "dist_20ma": 18.02,
         "macro_bsl": 199.69,
         "macro_ssl": 143.55,
         "macro_eq": 171.62,
@@ -91546,9 +91763,9 @@
         {
           "time": "2026-12-22",
           "open": 186.43,
-          "high": 188.07,
+          "high": 188.23,
           "low": 182.11,
-          "close": 187.76
+          "close": 187.49
         }
       ],
       "kline_1h": [
@@ -92388,9 +92605,9 @@
         {
           "time": 1797967800,
           "open": 187.59,
-          "high": 187.76,
-          "low": 187.51,
-          "close": 187.76
+          "high": 188.23,
+          "low": 187.41,
+          "close": 187.49
         }
       ],
       "kline_15m": [
@@ -93265,9 +93482,16 @@
         {
           "time": 1797967800,
           "open": 187.59,
-          "high": 187.76,
+          "high": 188.0,
           "low": 187.51,
-          "close": 187.76
+          "close": 187.94
+        },
+        {
+          "time": 1797968700,
+          "open": 187.93,
+          "high": 188.23,
+          "low": 187.41,
+          "close": 187.49
         }
       ],
       "kline_4h": [
@@ -93967,19 +94191,19 @@
         {
           "time": 1797967800,
           "open": 187.59,
-          "high": 187.76,
-          "low": 187.51,
-          "close": 187.76
+          "high": 188.23,
+          "low": 187.41,
+          "close": 187.49
         }
       ]
     },
     "SMCI": {
       "summary": {
         "symbol": "SMCI",
-        "price": 25.89,
-        "change": -0.56,
-        "change_pct": -2.12,
-        "dist_20ma": 2.01,
+        "price": 25.91,
+        "change": -0.54,
+        "change_pct": -2.04,
+        "dist_20ma": 2.03,
         "macro_bsl": 26.77,
         "macro_ssl": 20.76,
         "macro_eq": 23.77,
@@ -94417,7 +94641,7 @@
           "open": 25.46,
           "high": 26.11,
           "low": 25.21,
-          "close": 25.89
+          "close": 25.91
         }
       ],
       "kline_1h": [
@@ -95257,9 +95481,9 @@
         {
           "time": 1797967800,
           "open": 25.89,
-          "high": 25.9,
+          "high": 25.97,
           "low": 25.88,
-          "close": 25.89
+          "close": 25.91
         }
       ],
       "kline_15m": [
@@ -96134,9 +96358,16 @@
         {
           "time": 1797967800,
           "open": 25.89,
-          "high": 25.9,
+          "high": 25.97,
           "low": 25.88,
-          "close": 25.89
+          "close": 25.93
+        },
+        {
+          "time": 1797968700,
+          "open": 25.94,
+          "high": 25.96,
+          "low": 25.89,
+          "close": 25.91
         }
       ],
       "kline_4h": [
@@ -96836,30 +97067,30 @@
         {
           "time": 1797967800,
           "open": 25.89,
-          "high": 25.9,
+          "high": 25.97,
           "low": 25.88,
-          "close": 25.89
+          "close": 25.91
         }
       ]
     },
     "WDC": {
       "summary": {
         "symbol": "WDC",
-        "price": 350.35,
-        "change": -16.1,
-        "change_pct": -4.39,
-        "dist_20ma": 29.54,
+        "price": 349.34,
+        "change": -17.11,
+        "change_pct": -4.67,
+        "dist_20ma": 28.58,
         "macro_bsl": 383.55,
         "macro_ssl": 244.64,
         "macro_eq": 314.1,
-        "pd_percent": 76,
+        "pd_percent": 75,
         "direction": "short",
         "entry_bot": 340.61,
         "entry_top": 353.38,
         "sl": 358.68,
         "tp": 247.09,
-        "rrr": 12.4,
-        "smc_id": "SMC_WDC_350",
+        "rrr": 10.9,
+        "smc_id": "SMC_WDC_349",
         "confluence": false,
         "smc_text": "4H 需求區 (OB)",
         "smc_class": "border-green-500 text-green-400 bg-green-900/20",
@@ -97286,7 +97517,7 @@
           "open": 351.42,
           "high": 353.38,
           "low": 340.61,
-          "close": 350.35
+          "close": 349.34
         }
       ],
       "kline_1h": [
@@ -98126,9 +98357,9 @@
         {
           "time": 1797967800,
           "open": 349.84,
-          "high": 350.35,
-          "low": 349.74,
-          "close": 350.35
+          "high": 350.51,
+          "low": 348.62,
+          "close": 349.34
         }
       ],
       "kline_15m": [
@@ -99003,9 +99234,16 @@
         {
           "time": 1797967800,
           "open": 349.84,
-          "high": 350.35,
-          "low": 349.74,
-          "close": 350.35
+          "high": 350.51,
+          "low": 349.0,
+          "close": 349.1
+        },
+        {
+          "time": 1797968700,
+          "open": 349.09,
+          "high": 349.36,
+          "low": 348.62,
+          "close": 349.26
         }
       ],
       "kline_4h": [
@@ -99705,19 +99943,19 @@
         {
           "time": 1797967800,
           "open": 349.84,
-          "high": 350.35,
-          "low": 349.74,
-          "close": 350.35
+          "high": 350.51,
+          "low": 348.62,
+          "close": 349.34
         }
       ]
     },
     "LITE": {
       "summary": {
         "symbol": "LITE",
-        "price": 630.1,
-        "change": -58.68,
-        "change_pct": -8.52,
-        "dist_20ma": 44.75,
+        "price": 628.95,
+        "change": -59.83,
+        "change_pct": -8.69,
+        "dist_20ma": 43.66,
         "macro_bsl": 705.3,
         "macro_ssl": 430.24,
         "macro_eq": 567.77,
@@ -99727,8 +99965,8 @@
         "entry_top": 646.19,
         "sl": 655.88,
         "tp": 434.54,
-        "rrr": 7.6,
-        "smc_id": "SMC_LITE_630",
+        "rrr": 7.2,
+        "smc_id": "SMC_LITE_628",
         "confluence": false,
         "smc_text": "4H 需求區 (OB)",
         "smc_class": "border-green-500 text-green-400 bg-green-900/20",
@@ -100155,7 +100393,7 @@
           "open": 644.0,
           "high": 646.19,
           "low": 615.23,
-          "close": 630.1
+          "close": 628.95
         }
       ],
       "kline_1h": [
@@ -100995,9 +101233,9 @@
         {
           "time": 1797967800,
           "open": 629.02,
-          "high": 630.1,
-          "low": 628.83,
-          "close": 630.1
+          "high": 631.0,
+          "low": 628.42,
+          "close": 628.95
         }
       ],
       "kline_15m": [
@@ -101872,9 +102110,16 @@
         {
           "time": 1797967800,
           "open": 629.02,
-          "high": 630.1,
+          "high": 631.0,
           "low": 628.83,
-          "close": 630.1
+          "close": 630.09
+        },
+        {
+          "time": 1797968700,
+          "open": 629.85,
+          "high": 630.43,
+          "low": 628.42,
+          "close": 628.95
         }
       ],
       "kline_4h": [
@@ -102574,19 +102819,19 @@
         {
           "time": 1797967800,
           "open": 629.02,
-          "high": 630.1,
-          "low": 628.83,
-          "close": 630.1
+          "high": 631.0,
+          "low": 628.42,
+          "close": 628.95
         }
       ]
     },
     "AAOI": {
       "summary": {
         "symbol": "AAOI",
-        "price": 31.94,
-        "change": -2.46,
-        "change_pct": -7.15,
-        "dist_20ma": -5.17,
+        "price": 31.87,
+        "change": -2.53,
+        "change_pct": -7.35,
+        "dist_20ma": -5.24,
         "macro_bsl": 45.96,
         "macro_ssl": 30.06,
         "macro_eq": 38.01,
@@ -102596,7 +102841,7 @@
         "entry_top": 32.28,
         "sl": 30.17,
         "tp": 45.5,
-        "rrr": 7.7,
+        "rrr": 8.0,
         "smc_id": "SMC_AAOI_31",
         "confluence": true,
         "smc_text": "SS級 共振",
@@ -103024,7 +103269,7 @@
           "open": 32.14,
           "high": 32.28,
           "low": 30.63,
-          "close": 31.94
+          "close": 31.87
         }
       ],
       "kline_1h": [
@@ -103864,9 +104109,9 @@
         {
           "time": 1797967800,
           "open": 31.91,
-          "high": 31.94,
-          "low": 31.9,
-          "close": 31.94
+          "high": 32.03,
+          "low": 31.78,
+          "close": 31.87
         }
       ],
       "kline_15m": [
@@ -104741,9 +104986,16 @@
         {
           "time": 1797967800,
           "open": 31.91,
-          "high": 31.94,
-          "low": 31.9,
-          "close": 31.94
+          "high": 32.03,
+          "low": 31.86,
+          "close": 31.88
+        },
+        {
+          "time": 1797968700,
+          "open": 31.88,
+          "high": 31.9,
+          "low": 31.78,
+          "close": 31.87
         }
       ],
       "kline_4h": [
@@ -105443,9 +105695,9 @@
         {
           "time": 1797967800,
           "open": 31.91,
-          "high": 31.94,
-          "low": 31.9,
-          "close": 31.94
+          "high": 32.03,
+          "low": 31.78,
+          "close": 31.87
         }
       ]
     },
@@ -106733,7 +106985,7 @@
         {
           "time": 1797967800,
           "open": 3.89,
-          "high": 3.9,
+          "high": 3.91,
           "low": 3.89,
           "close": 3.9
         }
@@ -107610,8 +107862,15 @@
         {
           "time": 1797967800,
           "open": 3.89,
-          "high": 3.9,
+          "high": 3.91,
           "low": 3.89,
+          "close": 3.91
+        },
+        {
+          "time": 1797968700,
+          "open": 3.9,
+          "high": 3.91,
+          "low": 3.9,
           "close": 3.9
         }
       ],
@@ -108312,7 +108571,7 @@
         {
           "time": 1797967800,
           "open": 3.89,
-          "high": 3.9,
+          "high": 3.91,
           "low": 3.89,
           "close": 3.9
         }
@@ -108321,14 +108580,14 @@
     "PLTR": {
       "summary": {
         "symbol": "PLTR",
-        "price": 205.32,
-        "change": -1.72,
-        "change_pct": -0.83,
-        "dist_20ma": 22.88,
+        "price": 205.02,
+        "change": -2.02,
+        "change_pct": -0.98,
+        "dist_20ma": 22.6,
         "macro_bsl": 210.97,
         "macro_ssl": 151.51,
         "macro_eq": 181.24,
-        "pd_percent": 90,
+        "pd_percent": 89,
         "direction": "short",
         "entry_bot": 175.5,
         "entry_top": 182.41,
@@ -108762,7 +109021,7 @@
           "open": 203.96,
           "high": 206.24,
           "low": 202.0,
-          "close": 205.32
+          "close": 205.02
         }
       ],
       "kline_1h": [
@@ -109602,9 +109861,9 @@
         {
           "time": 1797967800,
           "open": 205.25,
-          "high": 205.32,
-          "low": 205.16,
-          "close": 205.32
+          "high": 205.64,
+          "low": 204.96,
+          "close": 205.02
         }
       ],
       "kline_15m": [
@@ -110479,9 +110738,16 @@
         {
           "time": 1797967800,
           "open": 205.25,
-          "high": 205.32,
-          "low": 205.16,
-          "close": 205.32
+          "high": 205.64,
+          "low": 205.08,
+          "close": 205.08
+        },
+        {
+          "time": 1797968700,
+          "open": 205.05,
+          "high": 205.19,
+          "low": 204.96,
+          "close": 205.0
         }
       ],
       "kline_4h": [
@@ -111181,19 +111447,19 @@
         {
           "time": 1797967800,
           "open": 205.25,
-          "high": 205.32,
-          "low": 205.16,
-          "close": 205.32
+          "high": 205.64,
+          "low": 204.96,
+          "close": 205.0
         }
       ]
     },
     "SNOW": {
       "summary": {
         "symbol": "SNOW",
-        "price": 292.89,
-        "change": -4.03,
-        "change_pct": -1.36,
-        "dist_20ma": 7.41,
+        "price": 292.64,
+        "change": -4.28,
+        "change_pct": -1.44,
+        "dist_20ma": 7.17,
         "macro_bsl": 310.24,
         "macro_ssl": 251.08,
         "macro_eq": 280.66,
@@ -111203,7 +111469,7 @@
         "entry_top": 295.66,
         "sl": 300.09,
         "tp": 253.59,
-        "rrr": 5.5,
+        "rrr": 5.2,
         "smc_id": "SMC_SNOW_292",
         "confluence": false,
         "smc_text": "4H 需求區 (OB)",
@@ -111631,7 +111897,7 @@
           "open": 293.5,
           "high": 295.66,
           "low": 290.27,
-          "close": 292.89
+          "close": 292.64
         }
       ],
       "kline_1h": [
@@ -112471,9 +112737,9 @@
         {
           "time": 1797967800,
           "open": 293.0,
-          "high": 293.0,
-          "low": 292.87,
-          "close": 292.89
+          "high": 293.21,
+          "low": 292.57,
+          "close": 292.64
         }
       ],
       "kline_15m": [
@@ -113348,9 +113614,16 @@
         {
           "time": 1797967800,
           "open": 293.0,
-          "high": 293.0,
-          "low": 292.87,
-          "close": 292.89
+          "high": 293.14,
+          "low": 292.57,
+          "close": 292.98
+        },
+        {
+          "time": 1797968700,
+          "open": 292.98,
+          "high": 293.21,
+          "low": 292.6,
+          "close": 292.64
         }
       ],
       "kline_4h": [
@@ -114050,19 +114323,19 @@
         {
           "time": 1797967800,
           "open": 293.0,
-          "high": 293.0,
-          "low": 292.87,
-          "close": 292.89
+          "high": 293.21,
+          "low": 292.57,
+          "close": 292.64
         }
       ]
     },
     "APP": {
       "summary": {
         "symbol": "APP",
-        "price": 494.95,
-        "change": -1.21,
-        "change_pct": -0.24,
-        "dist_20ma": 65.02,
+        "price": 495.19,
+        "change": -0.97,
+        "change_pct": -0.2,
+        "dist_20ma": 65.25,
         "macro_bsl": 503.66,
         "macro_ssl": 355.01,
         "macro_eq": 429.34,
@@ -114072,8 +114345,8 @@
         "entry_top": 503.66,
         "sl": 511.21,
         "tp": 358.56,
-        "rrr": 8.4,
-        "smc_id": "SMC_APP_494",
+        "rrr": 8.5,
+        "smc_id": "SMC_APP_495",
         "confluence": false,
         "smc_text": "4H 需求區 (OB)",
         "smc_class": "border-green-500 text-green-400 bg-green-900/20",
@@ -114500,7 +114773,7 @@
           "open": 499.0,
           "high": 503.66,
           "low": 489.8,
-          "close": 494.95
+          "close": 495.19
         }
       ],
       "kline_1h": [
@@ -115340,9 +115613,9 @@
         {
           "time": 1797967800,
           "open": 494.08,
-          "high": 494.95,
+          "high": 495.72,
           "low": 494.08,
-          "close": 494.95
+          "close": 495.19
         }
       ],
       "kline_15m": [
@@ -116217,9 +116490,16 @@
         {
           "time": 1797967800,
           "open": 494.08,
-          "high": 494.95,
+          "high": 495.72,
           "low": 494.08,
-          "close": 494.95
+          "close": 495.28
+        },
+        {
+          "time": 1797968700,
+          "open": 495.06,
+          "high": 495.49,
+          "low": 494.93,
+          "close": 495.19
         }
       ],
       "kline_4h": [
@@ -116919,19 +117199,19 @@
         {
           "time": 1797967800,
           "open": 494.08,
-          "high": 494.95,
+          "high": 495.72,
           "low": 494.08,
-          "close": 494.95
+          "close": 495.19
         }
       ]
     },
     "CRM": {
       "summary": {
         "symbol": "CRM",
-        "price": 154.18,
-        "change": -1.17,
-        "change_pct": -0.75,
-        "dist_20ma": -21.08,
+        "price": 154.34,
+        "change": -1.01,
+        "change_pct": -0.65,
+        "dist_20ma": -20.93,
         "macro_bsl": 199.83,
         "macro_ssl": 152.72,
         "macro_eq": 176.28,
@@ -116941,7 +117221,7 @@
         "entry_top": 156.44,
         "sl": 150.43,
         "tp": 197.83,
-        "rrr": 11.6,
+        "rrr": 11.1,
         "smc_id": "SMC_CRM_154",
         "confluence": true,
         "smc_text": "SS級 共振",
@@ -117369,7 +117649,7 @@
           "open": 155.46,
           "high": 156.44,
           "low": 152.72,
-          "close": 154.18
+          "close": 154.34
         }
       ],
       "kline_1h": [
@@ -118209,9 +118489,9 @@
         {
           "time": 1797967800,
           "open": 154.26,
-          "high": 154.26,
-          "low": 154.17,
-          "close": 154.18
+          "high": 154.51,
+          "low": 154.12,
+          "close": 154.34
         }
       ],
       "kline_15m": [
@@ -119086,9 +119366,16 @@
         {
           "time": 1797967800,
           "open": 154.26,
-          "high": 154.26,
-          "low": 154.17,
-          "close": 154.18
+          "high": 154.51,
+          "low": 154.12,
+          "close": 154.38
+        },
+        {
+          "time": 1797968700,
+          "open": 154.4,
+          "high": 154.43,
+          "low": 154.27,
+          "close": 154.32
         }
       ],
       "kline_4h": [
@@ -119788,19 +120075,19 @@
         {
           "time": 1797967800,
           "open": 154.26,
-          "high": 154.26,
-          "low": 154.17,
-          "close": 154.18
+          "high": 154.51,
+          "low": 154.12,
+          "close": 154.32
         }
       ]
     },
     "ADBE": {
       "summary": {
         "symbol": "ADBE",
-        "price": 204.4,
-        "change": 1.79,
-        "change_pct": 0.88,
-        "dist_20ma": -9.74,
+        "price": 204.56,
+        "change": 1.95,
+        "change_pct": 0.96,
+        "dist_20ma": -9.59,
         "macro_bsl": 237.0,
         "macro_ssl": 194.89,
         "macro_eq": 215.94,
@@ -119810,7 +120097,7 @@
         "entry_top": 207.5,
         "sl": 200.76,
         "tp": 234.63,
-        "rrr": 8.3,
+        "rrr": 7.9,
         "smc_id": "SMC_ADBE_204",
         "confluence": true,
         "smc_text": "SS級 共振",
@@ -120238,7 +120525,7 @@
           "open": 204.82,
           "high": 207.5,
           "low": 203.82,
-          "close": 204.4
+          "close": 204.56
         }
       ],
       "kline_1h": [
@@ -121078,9 +121365,9 @@
         {
           "time": 1797967800,
           "open": 204.45,
-          "high": 204.45,
-          "low": 204.39,
-          "close": 204.4
+          "high": 204.67,
+          "low": 204.33,
+          "close": 204.56
         }
       ],
       "kline_15m": [
@@ -121955,9 +122242,16 @@
         {
           "time": 1797967800,
           "open": 204.45,
-          "high": 204.45,
-          "low": 204.36,
-          "close": 204.36
+          "high": 204.67,
+          "low": 204.33,
+          "close": 204.54
+        },
+        {
+          "time": 1797968700,
+          "open": 204.53,
+          "high": 204.64,
+          "low": 204.42,
+          "close": 204.56
         }
       ],
       "kline_4h": [
@@ -122657,19 +122951,19 @@
         {
           "time": 1797967800,
           "open": 204.45,
-          "high": 204.45,
-          "low": 204.39,
-          "close": 204.4
+          "high": 204.67,
+          "low": 204.33,
+          "close": 204.56
         }
       ]
     },
     "NOW": {
       "summary": {
         "symbol": "NOW",
-        "price": 77.89,
-        "change": -0.7,
-        "change_pct": -0.89,
-        "dist_20ma": -5.89,
+        "price": 77.84,
+        "change": -0.75,
+        "change_pct": -0.95,
+        "dist_20ma": -5.94,
         "macro_bsl": 94.57,
         "macro_ssl": 74.24,
         "macro_eq": 84.41,
@@ -122679,7 +122973,7 @@
         "entry_top": 78.7,
         "sl": 76.35,
         "tp": 93.62,
-        "rrr": 10.2,
+        "rrr": 10.6,
         "smc_id": "SMC_NOW_77",
         "confluence": true,
         "smc_text": "SS級 共振",
@@ -123107,7 +123401,7 @@
           "open": 78.01,
           "high": 78.7,
           "low": 77.51,
-          "close": 77.89
+          "close": 77.84
         }
       ],
       "kline_1h": [
@@ -123947,9 +124241,9 @@
         {
           "time": 1797967800,
           "open": 77.89,
-          "high": 77.89,
-          "low": 77.86,
-          "close": 77.89
+          "high": 77.92,
+          "low": 77.81,
+          "close": 77.84
         }
       ],
       "kline_15m": [
@@ -124824,9 +125118,16 @@
         {
           "time": 1797967800,
           "open": 77.89,
-          "high": 77.89,
-          "low": 77.86,
-          "close": 77.89
+          "high": 77.92,
+          "low": 77.81,
+          "close": 77.83
+        },
+        {
+          "time": 1797968700,
+          "open": 77.83,
+          "high": 77.87,
+          "low": 77.82,
+          "close": 77.84
         }
       ],
       "kline_4h": [
@@ -125526,19 +125827,19 @@
         {
           "time": 1797967800,
           "open": 77.89,
-          "high": 77.89,
-          "low": 77.86,
-          "close": 77.89
+          "high": 77.92,
+          "low": 77.81,
+          "close": 77.84
         }
       ]
     },
     "CRWD": {
       "summary": {
         "symbol": "CRWD",
-        "price": 253.26,
-        "change": -2.86,
-        "change_pct": -1.12,
-        "dist_20ma": 13.33,
+        "price": 253.17,
+        "change": -2.95,
+        "change_pct": -1.15,
+        "dist_20ma": 13.24,
         "macro_bsl": 278.37,
         "macro_ssl": 194.7,
         "macro_eq": 236.53,
@@ -125548,7 +125849,7 @@
         "entry_top": 256.88,
         "sl": 260.73,
         "tp": 196.65,
-        "rrr": 7.6,
+        "rrr": 7.5,
         "smc_id": "SMC_CRWD_253",
         "confluence": false,
         "smc_text": "4H 需求區 (OB)",
@@ -125976,7 +126277,7 @@
           "open": 254.09,
           "high": 256.88,
           "low": 249.65,
-          "close": 253.26
+          "close": 253.17
         }
       ],
       "kline_1h": [
@@ -126816,9 +127117,9 @@
         {
           "time": 1797967800,
           "open": 253.27,
-          "high": 253.38,
-          "low": 253.22,
-          "close": 253.26
+          "high": 253.86,
+          "low": 253.17,
+          "close": 253.17
         }
       ],
       "kline_15m": [
@@ -127693,9 +127994,16 @@
         {
           "time": 1797967800,
           "open": 253.27,
-          "high": 253.38,
+          "high": 253.86,
           "low": 253.22,
-          "close": 253.26
+          "close": 253.45
+        },
+        {
+          "time": 1797968700,
+          "open": 253.3,
+          "high": 253.63,
+          "low": 253.17,
+          "close": 253.17
         }
       ],
       "kline_4h": [
@@ -128395,30 +128703,30 @@
         {
           "time": 1797967800,
           "open": 253.27,
-          "high": 253.38,
-          "low": 253.22,
-          "close": 253.26
+          "high": 253.86,
+          "low": 253.17,
+          "close": 253.17
         }
       ]
     },
     "PANW": {
       "summary": {
         "symbol": "PANW",
-        "price": 492.46,
-        "change": -0.8,
-        "change_pct": -0.16,
-        "dist_20ma": 55.67,
+        "price": 491.84,
+        "change": -1.42,
+        "change_pct": -0.29,
+        "dist_20ma": 55.08,
         "macro_bsl": 503.5,
         "macro_ssl": 337.23,
         "macro_eq": 420.37,
-        "pd_percent": 93,
+        "pd_percent": 92,
         "direction": "short",
         "entry_bot": 479.29,
         "entry_top": 501.66,
         "sl": 509.18,
         "tp": 340.6,
-        "rrr": 9.1,
-        "smc_id": "SMC_PANW_492",
+        "rrr": 8.7,
+        "smc_id": "SMC_PANW_491",
         "confluence": false,
         "smc_text": "4H 需求區 (OB)",
         "smc_class": "border-green-500 text-green-400 bg-green-900/20",
@@ -128845,7 +129153,7 @@
           "open": 490.11,
           "high": 496.43,
           "low": 483.59,
-          "close": 492.46
+          "close": 491.84
         }
       ],
       "kline_1h": [
@@ -129685,9 +129993,9 @@
         {
           "time": 1797967800,
           "open": 492.61,
-          "high": 492.75,
-          "low": 492.33,
-          "close": 492.46
+          "high": 493.25,
+          "low": 491.65,
+          "close": 491.84
         }
       ],
       "kline_15m": [
@@ -130562,9 +130870,16 @@
         {
           "time": 1797967800,
           "open": 492.61,
-          "high": 492.75,
-          "low": 492.33,
-          "close": 492.46
+          "high": 493.25,
+          "low": 491.94,
+          "close": 492.15
+        },
+        {
+          "time": 1797968700,
+          "open": 492.09,
+          "high": 492.56,
+          "low": 491.65,
+          "close": 491.84
         }
       ],
       "kline_4h": [
@@ -131264,29 +131579,29 @@
         {
           "time": 1797967800,
           "open": 492.61,
-          "high": 492.75,
-          "low": 492.33,
-          "close": 492.46
+          "high": 493.25,
+          "low": 491.65,
+          "close": 491.84
         }
       ]
     },
     "NFLX": {
       "summary": {
         "symbol": "NFLX",
-        "price": 63.28,
-        "change": 0.21,
-        "change_pct": 0.33,
-        "dist_20ma": 2.98,
+        "price": 63.34,
+        "change": 0.27,
+        "change_pct": 0.43,
+        "dist_20ma": 3.04,
         "macro_bsl": 64.24,
         "macro_ssl": 57.03,
         "macro_eq": 60.63,
-        "pd_percent": 86,
+        "pd_percent": 87,
         "direction": "short",
         "entry_bot": 62.91,
         "entry_top": 64.24,
         "sl": 65.2,
         "tp": 57.6,
-        "rrr": 3.0,
+        "rrr": 3.1,
         "smc_id": "SMC_NFLX_63",
         "confluence": false,
         "smc_text": "4H 需求區 (OB)",
@@ -131714,7 +132029,7 @@
           "open": 63.38,
           "high": 64.24,
           "low": 62.91,
-          "close": 63.28
+          "close": 63.34
         }
       ],
       "kline_1h": [
@@ -132554,9 +132869,9 @@
         {
           "time": 1797967800,
           "open": 63.28,
-          "high": 63.28,
+          "high": 63.37,
           "low": 63.26,
-          "close": 63.28
+          "close": 63.34
         }
       ],
       "kline_15m": [
@@ -133431,9 +133746,16 @@
         {
           "time": 1797967800,
           "open": 63.28,
-          "high": 63.28,
+          "high": 63.37,
           "low": 63.26,
-          "close": 63.28
+          "close": 63.33
+        },
+        {
+          "time": 1797968700,
+          "open": 63.33,
+          "high": 63.34,
+          "low": 63.3,
+          "close": 63.34
         }
       ],
       "kline_4h": [
@@ -134133,19 +134455,19 @@
         {
           "time": 1797967800,
           "open": 63.28,
-          "high": 63.28,
+          "high": 63.37,
           "low": 63.26,
-          "close": 63.28
+          "close": 63.34
         }
       ]
     },
     "UBER": {
       "summary": {
         "symbol": "UBER",
-        "price": 61.09,
-        "change": 0.67,
-        "change_pct": 1.11,
-        "dist_20ma": -1.44,
+        "price": 61.12,
+        "change": 0.7,
+        "change_pct": 1.16,
+        "dist_20ma": -1.41,
         "macro_bsl": 67.76,
         "macro_ssl": 56.13,
         "macro_eq": 61.95,
@@ -134155,7 +134477,7 @@
         "entry_top": 60.75,
         "sl": 56.68,
         "tp": 67.08,
-        "rrr": 1.4,
+        "rrr": 1.3,
         "smc_id": "SMC_UBER_61",
         "confluence": true,
         "smc_text": "SS級 共振",
@@ -134583,7 +134905,7 @@
           "open": 60.47,
           "high": 61.37,
           "low": 60.3,
-          "close": 61.09
+          "close": 61.12
         }
       ],
       "kline_1h": [
@@ -135422,10 +135744,10 @@
         },
         {
           "time": 1797967800,
-          "open": 61.14,
-          "high": 61.15,
-          "low": 61.09,
-          "close": 61.09
+          "open": 61.13,
+          "high": 61.18,
+          "low": 61.02,
+          "close": 61.12
         }
       ],
       "kline_15m": [
@@ -136299,10 +136621,17 @@
         },
         {
           "time": 1797967800,
-          "open": 61.14,
+          "open": 61.13,
+          "high": 61.18,
+          "low": 61.02,
+          "close": 61.15
+        },
+        {
+          "time": 1797968700,
+          "open": 61.15,
           "high": 61.15,
           "low": 61.09,
-          "close": 61.09
+          "close": 61.12
         }
       ],
       "kline_4h": [
@@ -137001,20 +137330,20 @@
         },
         {
           "time": 1797967800,
-          "open": 61.14,
-          "high": 61.15,
-          "low": 61.1,
-          "close": 61.1
+          "open": 61.13,
+          "high": 61.18,
+          "low": 61.02,
+          "close": 61.12
         }
       ]
     },
     "COIN": {
       "summary": {
         "symbol": "COIN",
-        "price": 93.97,
-        "change": -2.86,
-        "change_pct": -2.95,
-        "dist_20ma": -4.78,
+        "price": 94.04,
+        "change": -2.79,
+        "change_pct": -2.88,
+        "dist_20ma": -4.72,
         "macro_bsl": 113.62,
         "macro_ssl": 84.7,
         "macro_eq": 99.16,
@@ -137024,8 +137353,8 @@
         "entry_top": 97.31,
         "sl": 91.31,
         "tp": 112.48,
-        "rrr": 7.0,
-        "smc_id": "SMC_COIN_93",
+        "rrr": 6.8,
+        "smc_id": "SMC_COIN_94",
         "confluence": true,
         "smc_text": "SS級 共振",
         "smc_class": "border-yellow-300 text-yellow-300 bg-yellow-900/30",
@@ -137452,7 +137781,7 @@
           "open": 96.36,
           "high": 97.31,
           "low": 92.7,
-          "close": 93.97
+          "close": 94.04
         }
       ],
       "kline_1h": [
@@ -138292,9 +138621,9 @@
         {
           "time": 1797967800,
           "open": 93.87,
-          "high": 93.99,
+          "high": 94.26,
           "low": 93.87,
-          "close": 93.97
+          "close": 94.04
         }
       ],
       "kline_15m": [
@@ -139169,9 +139498,16 @@
         {
           "time": 1797967800,
           "open": 93.87,
-          "high": 93.99,
+          "high": 94.26,
           "low": 93.87,
-          "close": 93.97
+          "close": 94.01
+        },
+        {
+          "time": 1797968700,
+          "open": 94.04,
+          "high": 94.04,
+          "low": 93.88,
+          "close": 94.04
         }
       ],
       "kline_4h": [
@@ -139871,19 +140207,19 @@
         {
           "time": 1797967800,
           "open": 93.87,
-          "high": 93.99,
+          "high": 94.26,
           "low": 93.87,
-          "close": 93.97
+          "close": 94.04
         }
       ]
     },
     "MSTR": {
       "summary": {
         "symbol": "MSTR",
-        "price": 58.33,
-        "change": 0.35,
-        "change_pct": 0.6,
-        "dist_20ma": -9.23,
+        "price": 58.31,
+        "change": 0.33,
+        "change_pct": 0.57,
+        "dist_20ma": -9.25,
         "macro_bsl": 87.41,
         "macro_ssl": 51.65,
         "macro_eq": 69.53,
@@ -139893,7 +140229,7 @@
         "entry_top": 60.25,
         "sl": 56.66,
         "tp": 86.54,
-        "rrr": 16.9,
+        "rrr": 17.1,
         "smc_id": "SMC_MSTR_58",
         "confluence": true,
         "smc_text": "SS級 共振",
@@ -140321,7 +140657,7 @@
           "open": 58.13,
           "high": 60.55,
           "low": 57.11,
-          "close": 58.33
+          "close": 58.31
         }
       ],
       "kline_1h": [
@@ -141161,9 +141497,9 @@
         {
           "time": 1797967800,
           "open": 58.23,
-          "high": 58.33,
+          "high": 58.46,
           "low": 58.22,
-          "close": 58.33
+          "close": 58.31
         }
       ],
       "kline_15m": [
@@ -142038,9 +142374,16 @@
         {
           "time": 1797967800,
           "open": 58.23,
-          "high": 58.33,
+          "high": 58.46,
           "low": 58.22,
-          "close": 58.33
+          "close": 58.31
+        },
+        {
+          "time": 1797968700,
+          "open": 58.31,
+          "high": 58.37,
+          "low": 58.24,
+          "close": 58.31
         }
       ],
       "kline_4h": [
@@ -142740,19 +143083,19 @@
         {
           "time": 1797967800,
           "open": 58.23,
-          "high": 58.33,
+          "high": 58.46,
           "low": 58.22,
-          "close": 58.33
+          "close": 58.31
         }
       ]
     },
     "MARA": {
       "summary": {
         "symbol": "MARA",
-        "price": 4.44,
-        "change": -0.13,
-        "change_pct": -2.84,
-        "dist_20ma": -0.67,
+        "price": 4.43,
+        "change": -0.14,
+        "change_pct": -3.06,
+        "dist_20ma": -0.68,
         "macro_bsl": 6.56,
         "macro_ssl": 4.04,
         "macro_eq": 5.3,
@@ -143190,7 +143533,7 @@
           "open": 4.49,
           "high": 4.51,
           "low": 4.25,
-          "close": 4.44
+          "close": 4.43
         }
       ],
       "kline_1h": [
@@ -144030,9 +144373,9 @@
         {
           "time": 1797967800,
           "open": 4.43,
-          "high": 4.44,
-          "low": 4.43,
-          "close": 4.44
+          "high": 4.45,
+          "low": 4.42,
+          "close": 4.43
         }
       ],
       "kline_15m": [
@@ -144907,9 +145250,16 @@
         {
           "time": 1797967800,
           "open": 4.43,
+          "high": 4.45,
+          "low": 4.42,
+          "close": 4.43
+        },
+        {
+          "time": 1797968700,
+          "open": 4.43,
           "high": 4.44,
-          "low": 4.43,
-          "close": 4.44
+          "low": 4.42,
+          "close": 4.43
         }
       ],
       "kline_4h": [
@@ -145609,29 +145959,29 @@
         {
           "time": 1797967800,
           "open": 4.43,
-          "high": 4.44,
-          "low": 4.43,
-          "close": 4.44
+          "high": 4.45,
+          "low": 4.42,
+          "close": 4.43
         }
       ]
     },
     "RIOT": {
       "summary": {
         "symbol": "RIOT",
-        "price": 17.1,
-        "change": -0.45,
-        "change_pct": -2.56,
-        "dist_20ma": -0.74,
+        "price": 17.19,
+        "change": -0.36,
+        "change_pct": -2.05,
+        "dist_20ma": -0.65,
         "macro_bsl": 21.07,
         "macro_ssl": 14.89,
         "macro_eq": 17.98,
-        "pd_percent": 35,
+        "pd_percent": 37,
         "direction": "long",
         "entry_bot": 17.36,
         "entry_top": 18.32,
         "sl": 17.1,
         "tp": 20.86,
-        "rrr": 7.5,
+        "rrr": 7.3,
         "smc_id": "SMC_RIOT_17",
         "confluence": false,
         "smc_text": "日線 FVG",
@@ -146057,9 +146407,9 @@
         {
           "time": "2026-12-22",
           "open": 17.1,
-          "high": 17.19,
+          "high": 17.21,
           "low": 16.74,
-          "close": 17.1
+          "close": 17.19
         }
       ],
       "kline_1h": [
@@ -146899,9 +147249,9 @@
         {
           "time": 1797967800,
           "open": 17.1,
-          "high": 17.1,
-          "low": 17.09,
-          "close": 17.1
+          "high": 17.21,
+          "low": 17.07,
+          "close": 17.19
         }
       ],
       "kline_15m": [
@@ -147776,9 +148126,16 @@
         {
           "time": 1797967800,
           "open": 17.1,
-          "high": 17.1,
-          "low": 17.09,
-          "close": 17.1
+          "high": 17.21,
+          "low": 17.07,
+          "close": 17.2
+        },
+        {
+          "time": 1797968700,
+          "open": 17.2,
+          "high": 17.21,
+          "low": 17.17,
+          "close": 17.19
         }
       ],
       "kline_4h": [
@@ -148478,19 +148835,19 @@
         {
           "time": 1797967800,
           "open": 17.1,
-          "high": 17.1,
-          "low": 17.09,
-          "close": 17.1
+          "high": 17.21,
+          "low": 17.07,
+          "close": 17.19
         }
       ]
     },
     "HOOD": {
       "summary": {
         "symbol": "HOOD",
-        "price": 74.65,
-        "change": -0.4,
-        "change_pct": -0.53,
-        "dist_20ma": 4.65,
+        "price": 74.66,
+        "change": -0.39,
+        "change_pct": -0.52,
+        "dist_20ma": 4.66,
         "macro_bsl": 75.87,
         "macro_ssl": 61.26,
         "macro_eq": 68.56,
@@ -148928,7 +149285,7 @@
           "open": 74.14,
           "high": 74.95,
           "low": 73.36,
-          "close": 74.65
+          "close": 74.66
         }
       ],
       "kline_1h": [
@@ -149768,9 +150125,9 @@
         {
           "time": 1797967800,
           "open": 74.57,
-          "high": 74.65,
+          "high": 74.82,
           "low": 74.56,
-          "close": 74.65
+          "close": 74.66
         }
       ],
       "kline_15m": [
@@ -150645,9 +151002,16 @@
         {
           "time": 1797967800,
           "open": 74.57,
-          "high": 74.65,
+          "high": 74.82,
           "low": 74.56,
-          "close": 74.65
+          "close": 74.7
+        },
+        {
+          "time": 1797968700,
+          "open": 74.69,
+          "high": 74.77,
+          "low": 74.65,
+          "close": 74.66
         }
       ],
       "kline_4h": [
@@ -151347,23 +151711,23 @@
         {
           "time": 1797967800,
           "open": 74.57,
-          "high": 74.65,
+          "high": 74.82,
           "low": 74.56,
-          "close": 74.65
+          "close": 74.66
         }
       ]
     },
     "PYPL": {
       "summary": {
         "symbol": "PYPL",
-        "price": 55.12,
-        "change": -0.3,
-        "change_pct": -0.54,
-        "dist_20ma": -1.31,
+        "price": 55.21,
+        "change": -0.21,
+        "change_pct": -0.38,
+        "dist_20ma": -1.22,
         "macro_bsl": 60.5,
         "macro_ssl": 52.36,
         "macro_eq": 56.43,
-        "pd_percent": 33,
+        "pd_percent": 35,
         "direction": "long",
         "entry_bot": 53.01,
         "entry_top": 54.99,
@@ -151797,7 +152161,7 @@
           "open": 55.06,
           "high": 55.99,
           "low": 55.06,
-          "close": 55.12
+          "close": 55.21
         }
       ],
       "kline_1h": [
@@ -152637,9 +153001,9 @@
         {
           "time": 1797967800,
           "open": 55.12,
-          "high": 55.12,
-          "low": 55.11,
-          "close": 55.12
+          "high": 55.22,
+          "low": 55.1,
+          "close": 55.21
         }
       ],
       "kline_15m": [
@@ -153514,9 +153878,16 @@
         {
           "time": 1797967800,
           "open": 55.12,
-          "high": 55.12,
-          "low": 55.11,
-          "close": 55.12
+          "high": 55.21,
+          "low": 55.1,
+          "close": 55.19
+        },
+        {
+          "time": 1797968700,
+          "open": 55.2,
+          "high": 55.22,
+          "low": 55.2,
+          "close": 55.21
         }
       ],
       "kline_4h": [
@@ -154216,9 +154587,9 @@
         {
           "time": 1797967800,
           "open": 55.12,
-          "high": 55.12,
-          "low": 55.11,
-          "close": 55.12
+          "high": 55.22,
+          "low": 55.1,
+          "close": 55.21
         }
       ]
     },
@@ -155506,7 +155877,7 @@
         {
           "time": 1797967800,
           "open": 12.94,
-          "high": 12.95,
+          "high": 12.98,
           "low": 12.94,
           "close": 12.95
         }
@@ -156383,8 +156754,15 @@
         {
           "time": 1797967800,
           "open": 12.94,
-          "high": 12.95,
+          "high": 12.98,
           "low": 12.94,
+          "close": 12.97
+        },
+        {
+          "time": 1797968700,
+          "open": 12.97,
+          "high": 12.97,
+          "low": 12.95,
           "close": 12.95
         }
       ],
@@ -157085,7 +157463,7 @@
         {
           "time": 1797967800,
           "open": 12.94,
-          "high": 12.95,
+          "high": 12.98,
           "low": 12.94,
           "close": 12.95
         }
@@ -157094,10 +157472,10 @@
     "FUTU": {
       "summary": {
         "symbol": "FUTU",
-        "price": 90.98,
-        "change": -0.04,
-        "change_pct": -0.04,
-        "dist_20ma": 0.8,
+        "price": 90.94,
+        "change": -0.08,
+        "change_pct": -0.09,
+        "dist_20ma": 0.76,
         "macro_bsl": 94.95,
         "macro_ssl": 83.07,
         "macro_eq": 89.01,
@@ -157107,7 +157485,7 @@
         "entry_top": 92.56,
         "sl": 93.95,
         "tp": 83.9,
-        "rrr": 2.4,
+        "rrr": 2.3,
         "smc_id": "SMC_FUTU_90",
         "confluence": false,
         "smc_text": "4H 需求區 (OB)",
@@ -157535,7 +157913,7 @@
           "open": 89.28,
           "high": 91.76,
           "low": 89.28,
-          "close": 90.98
+          "close": 90.94
         }
       ],
       "kline_1h": [
@@ -158375,9 +158753,9 @@
         {
           "time": 1797967800,
           "open": 90.98,
-          "high": 90.98,
-          "low": 90.98,
-          "close": 90.98
+          "high": 91.03,
+          "low": 90.86,
+          "close": 90.94
         }
       ],
       "kline_15m": [
@@ -159252,9 +159630,16 @@
         {
           "time": 1797967800,
           "open": 90.98,
-          "high": 90.98,
-          "low": 90.98,
-          "close": 90.98
+          "high": 91.03,
+          "low": 90.86,
+          "close": 91.0
+        },
+        {
+          "time": 1797968700,
+          "open": 90.99,
+          "high": 90.99,
+          "low": 90.93,
+          "close": 90.94
         }
       ],
       "kline_4h": [
@@ -159954,19 +160339,19 @@
         {
           "time": 1797967800,
           "open": 90.98,
-          "high": 90.98,
-          "low": 90.98,
-          "close": 90.98
+          "high": 91.03,
+          "low": 90.86,
+          "close": 90.94
         }
       ]
     },
     "V": {
       "summary": {
         "symbol": "V",
-        "price": 436.78,
-        "change": 4.08,
+        "price": 436.76,
+        "change": 4.06,
         "change_pct": 0.94,
-        "dist_20ma": 8.0,
+        "dist_20ma": 7.98,
         "macro_bsl": 441.49,
         "macro_ssl": 407.4,
         "macro_eq": 424.44,
@@ -159976,7 +160361,7 @@
         "entry_top": 428.99,
         "sl": 435.42,
         "tp": 411.47,
-        "rrr": 18.6,
+        "rrr": 18.9,
         "smc_id": "SMC_V_436",
         "confluence": false,
         "smc_text": "日線 FVG",
@@ -160404,7 +160789,7 @@
           "open": 436.27,
           "high": 439.45,
           "low": 435.5,
-          "close": 436.78
+          "close": 436.76
         }
       ],
       "kline_1h": [
@@ -161239,14 +161624,14 @@
           "open": 438.19,
           "high": 438.6,
           "low": 436.58,
-          "close": 436.75
+          "close": 436.83
         },
         {
           "time": 1797967800,
-          "open": 436.76,
-          "high": 436.92,
+          "open": 436.87,
+          "high": 436.97,
           "low": 436.62,
-          "close": 436.78
+          "close": 436.76
         }
       ],
       "kline_15m": [
@@ -162116,14 +162501,21 @@
           "open": 437.34,
           "high": 437.34,
           "low": 436.58,
-          "close": 436.75
+          "close": 436.83
         },
         {
           "time": 1797967800,
-          "open": 436.76,
-          "high": 436.92,
+          "open": 436.87,
+          "high": 436.97,
           "low": 436.62,
-          "close": 436.78
+          "close": 436.92
+        },
+        {
+          "time": 1797968700,
+          "open": 436.92,
+          "high": 436.93,
+          "low": 436.76,
+          "close": 436.76
         }
       ],
       "kline_4h": [
@@ -162818,28 +163210,28 @@
           "open": 438.19,
           "high": 438.6,
           "low": 436.58,
-          "close": 436.75
+          "close": 436.83
         },
         {
           "time": 1797967800,
-          "open": 436.76,
-          "high": 436.92,
+          "open": 436.87,
+          "high": 436.97,
           "low": 436.62,
-          "close": 436.78
+          "close": 436.76
         }
       ]
     },
     "JPM": {
       "summary": {
         "symbol": "JPM",
-        "price": 307.32,
-        "change": 1.39,
-        "change_pct": 0.45,
-        "dist_20ma": -3.03,
+        "price": 307.46,
+        "change": 1.53,
+        "change_pct": 0.5,
+        "dist_20ma": -2.9,
         "macro_bsl": 329.91,
         "macro_ssl": 288.09,
         "macro_eq": 309.0,
-        "pd_percent": 45,
+        "pd_percent": 46,
         "direction": "long",
         "entry_bot": 289.28,
         "entry_top": 293.98,
@@ -163271,9 +163663,9 @@
         {
           "time": "2026-12-22",
           "open": 306.41,
-          "high": 307.37,
+          "high": 307.62,
           "low": 304.5,
-          "close": 307.32
+          "close": 307.46
         }
       ],
       "kline_1h": [
@@ -164113,9 +164505,9 @@
         {
           "time": 1797967800,
           "open": 307.15,
-          "high": 307.35,
+          "high": 307.62,
           "low": 307.15,
-          "close": 307.32
+          "close": 307.46
         }
       ],
       "kline_15m": [
@@ -164990,9 +165382,16 @@
         {
           "time": 1797967800,
           "open": 307.15,
-          "high": 307.35,
+          "high": 307.62,
           "low": 307.15,
-          "close": 307.29
+          "close": 307.48
+        },
+        {
+          "time": 1797968700,
+          "open": 307.48,
+          "high": 307.55,
+          "low": 307.43,
+          "close": 307.46
         }
       ],
       "kline_4h": [
@@ -165692,36 +166091,36 @@
         {
           "time": 1797967800,
           "open": 307.15,
-          "high": 307.35,
+          "high": 307.62,
           "low": 307.15,
-          "close": 307.32
+          "close": 307.46
         }
       ]
     },
     "GS": {
       "summary": {
         "symbol": "GS",
-        "price": 811.33,
-        "change": -9.37,
-        "change_pct": -1.14,
-        "dist_20ma": 1.03,
+        "price": 811.95,
+        "change": -8.75,
+        "change_pct": -1.07,
+        "dist_20ma": 1.62,
         "macro_bsl": 859.2,
         "macro_ssl": 768.19,
         "macro_eq": 813.7,
-        "pd_percent": 47,
+        "pd_percent": 48,
         "direction": "long",
-        "entry_bot": 803.68,
-        "entry_top": 814.49,
-        "sl": 791.62,
+        "entry_bot": 817.22,
+        "entry_top": 826.35,
+        "sl": 804.96,
         "tp": 850.61,
-        "rrr": 2.0,
+        "rrr": 5.5,
         "smc_id": "SMC_GS_811",
-        "confluence": true,
-        "smc_text": "SS級 共振",
-        "smc_class": "border-yellow-300 text-yellow-300 bg-yellow-900/30",
-        "trade_status": "🟢 可執行",
-        "status_color": "text-green-400 font-bold",
-        "inv_text": "區間 $803.68 - $814.49，嚴格防守 $791.62。"
+        "confluence": false,
+        "smc_text": "日線 FVG",
+        "smc_class": "border-blue-500 text-blue-400 bg-blue-900/20",
+        "trade_status": "🔴 觀察中",
+        "status_color": "text-gray-400",
+        "inv_text": "等待價格進入戰略區間。"
       },
       "kline": [
         {
@@ -166142,7 +166541,7 @@
           "open": 811.4,
           "high": 814.49,
           "low": 803.68,
-          "close": 811.33
+          "close": 811.95
         }
       ],
       "kline_1h": [
@@ -166982,9 +167381,9 @@
         {
           "time": 1797967800,
           "open": 810.55,
-          "high": 811.33,
+          "high": 812.14,
           "low": 810.55,
-          "close": 811.33
+          "close": 811.95
         }
       ],
       "kline_15m": [
@@ -167859,9 +168258,16 @@
         {
           "time": 1797967800,
           "open": 810.55,
-          "high": 811.33,
+          "high": 812.14,
           "low": 810.55,
-          "close": 811.33
+          "close": 812.14
+        },
+        {
+          "time": 1797968700,
+          "open": 811.9,
+          "high": 812.05,
+          "low": 811.88,
+          "close": 811.95
         }
       ],
       "kline_4h": [
@@ -168561,19 +168967,19 @@
         {
           "time": 1797967800,
           "open": 810.55,
-          "high": 811.33,
+          "high": 812.14,
           "low": 810.55,
-          "close": 811.33
+          "close": 811.95
         }
       ]
     },
     "BAC": {
       "summary": {
         "symbol": "BAC",
-        "price": 46.4,
-        "change": -0.5,
-        "change_pct": -1.07,
-        "dist_20ma": -0.27,
+        "price": 46.42,
+        "change": -0.48,
+        "change_pct": -1.02,
+        "dist_20ma": -0.25,
         "macro_bsl": 49.02,
         "macro_ssl": 43.55,
         "macro_eq": 46.28,
@@ -168583,7 +168989,7 @@
         "entry_top": 47.17,
         "sl": 47.88,
         "tp": 43.99,
-        "rrr": 1.6,
+        "rrr": 1.7,
         "smc_id": "SMC_BAC_46",
         "confluence": false,
         "smc_text": "4H 需求區 (OB)",
@@ -169011,7 +169417,7 @@
           "open": 46.96,
           "high": 47.17,
           "low": 46.25,
-          "close": 46.4
+          "close": 46.42
         }
       ],
       "kline_1h": [
@@ -169851,9 +170257,9 @@
         {
           "time": 1797967800,
           "open": 46.39,
-          "high": 46.4,
+          "high": 46.47,
           "low": 46.38,
-          "close": 46.4
+          "close": 46.42
         }
       ],
       "kline_15m": [
@@ -170728,9 +171134,16 @@
         {
           "time": 1797967800,
           "open": 46.39,
-          "high": 46.4,
+          "high": 46.47,
           "low": 46.38,
-          "close": 46.4
+          "close": 46.42
+        },
+        {
+          "time": 1797968700,
+          "open": 46.42,
+          "high": 46.44,
+          "low": 46.42,
+          "close": 46.42
         }
       ],
       "kline_4h": [
@@ -171430,30 +171843,30 @@
         {
           "time": 1797967800,
           "open": 46.39,
-          "high": 46.4,
+          "high": 46.47,
           "low": 46.38,
-          "close": 46.4
+          "close": 46.42
         }
       ]
     },
     "RKLB": {
       "summary": {
         "symbol": "RKLB",
-        "price": 57.13,
-        "change": -3.99,
-        "change_pct": -6.53,
-        "dist_20ma": 1.34,
+        "price": 56.91,
+        "change": -4.21,
+        "change_pct": -6.89,
+        "dist_20ma": 1.13,
         "macro_bsl": 65.17,
         "macro_ssl": 42.12,
         "macro_eq": 53.64,
-        "pd_percent": 65,
+        "pd_percent": 64,
         "direction": "short",
         "entry_bot": 56.06,
         "entry_top": 60.6,
         "sl": 61.51,
         "tp": 42.54,
-        "rrr": 3.3,
-        "smc_id": "SMC_RKLB_57",
+        "rrr": 3.1,
+        "smc_id": "SMC_RKLB_56",
         "confluence": false,
         "smc_text": "4H 需求區 (OB)",
         "smc_class": "border-green-500 text-green-400 bg-green-900/20",
@@ -171880,7 +172293,7 @@
           "open": 59.82,
           "high": 60.6,
           "low": 56.06,
-          "close": 57.13
+          "close": 56.91
         }
       ],
       "kline_1h": [
@@ -172720,9 +173133,9 @@
         {
           "time": 1797967800,
           "open": 57.03,
-          "high": 57.13,
-          "low": 56.98,
-          "close": 57.13
+          "high": 57.19,
+          "low": 56.87,
+          "close": 56.91
         }
       ],
       "kline_15m": [
@@ -173597,9 +174010,16 @@
         {
           "time": 1797967800,
           "open": 57.03,
-          "high": 57.13,
+          "high": 57.19,
           "low": 56.98,
-          "close": 57.13
+          "close": 57.04
+        },
+        {
+          "time": 1797968700,
+          "open": 57.04,
+          "high": 57.1,
+          "low": 56.87,
+          "close": 56.91
         }
       ],
       "kline_4h": [
@@ -174299,19 +174719,19 @@
         {
           "time": 1797967800,
           "open": 57.03,
-          "high": 57.13,
-          "low": 56.98,
-          "close": 57.13
+          "high": 57.19,
+          "low": 56.87,
+          "close": 56.91
         }
       ]
     },
     "XOM": {
       "summary": {
         "symbol": "XOM",
-        "price": 158.8,
-        "change": 2.9,
-        "change_pct": 1.86,
-        "dist_20ma": 1.18,
+        "price": 158.88,
+        "change": 2.98,
+        "change_pct": 1.91,
+        "dist_20ma": 1.25,
         "macro_bsl": 166.03,
         "macro_ssl": 145.68,
         "macro_eq": 155.86,
@@ -174749,7 +175169,7 @@
           "open": 158.69,
           "high": 159.54,
           "low": 157.79,
-          "close": 158.8
+          "close": 158.88
         }
       ],
       "kline_1h": [
@@ -175588,10 +176008,10 @@
         },
         {
           "time": 1797967800,
-          "open": 158.77,
-          "high": 158.8,
-          "low": 158.76,
-          "close": 158.8
+          "open": 158.78,
+          "high": 158.9,
+          "low": 158.72,
+          "close": 158.88
         }
       ],
       "kline_15m": [
@@ -176465,10 +176885,17 @@
         },
         {
           "time": 1797967800,
-          "open": 158.77,
-          "high": 158.8,
-          "low": 158.76,
-          "close": 158.8
+          "open": 158.78,
+          "high": 158.9,
+          "low": 158.72,
+          "close": 158.82
+        },
+        {
+          "time": 1797968700,
+          "open": 158.81,
+          "high": 158.88,
+          "low": 158.79,
+          "close": 158.88
         }
       ],
       "kline_4h": [
@@ -177167,20 +177594,20 @@
         },
         {
           "time": 1797967800,
-          "open": 158.77,
-          "high": 158.8,
-          "low": 158.76,
-          "close": 158.8
+          "open": 158.78,
+          "high": 158.9,
+          "low": 158.72,
+          "close": 158.88
         }
       ]
     },
     "BE": {
       "summary": {
         "symbol": "BE",
-        "price": 204.85,
-        "change": -5.87,
-        "change_pct": -2.79,
-        "dist_20ma": 10.76,
+        "price": 204.32,
+        "change": -6.4,
+        "change_pct": -3.04,
+        "dist_20ma": 10.26,
         "macro_bsl": 234.15,
         "macro_ssl": 136.88,
         "macro_eq": 185.51,
@@ -177190,7 +177617,7 @@
         "entry_top": 218.2,
         "sl": 221.47,
         "tp": 138.25,
-        "rrr": 4.0,
+        "rrr": 3.9,
         "smc_id": "SMC_BE_204",
         "confluence": false,
         "smc_text": "日線 FVG",
@@ -177616,9 +178043,9 @@
         {
           "time": "2026-12-22",
           "open": 201.42,
-          "high": 205.03,
+          "high": 205.12,
           "low": 197.44,
-          "close": 204.85
+          "close": 204.32
         }
       ],
       "kline_1h": [
@@ -178457,10 +178884,10 @@
         },
         {
           "time": 1797967800,
-          "open": 204.68,
-          "high": 204.86,
-          "low": 204.63,
-          "close": 204.85
+          "open": 204.69,
+          "high": 205.12,
+          "low": 204.05,
+          "close": 204.32
         }
       ],
       "kline_15m": [
@@ -179334,10 +179761,17 @@
         },
         {
           "time": 1797967800,
-          "open": 204.68,
-          "high": 204.86,
-          "low": 204.63,
-          "close": 204.85
+          "open": 204.69,
+          "high": 205.12,
+          "low": 204.5,
+          "close": 204.6
+        },
+        {
+          "time": 1797968700,
+          "open": 204.6,
+          "high": 204.68,
+          "low": 204.05,
+          "close": 204.32
         }
       ],
       "kline_4h": [
@@ -180036,20 +180470,20 @@
         },
         {
           "time": 1797967800,
-          "open": 204.68,
-          "high": 204.86,
-          "low": 204.63,
-          "close": 204.85
+          "open": 204.69,
+          "high": 205.12,
+          "low": 204.05,
+          "close": 204.32
         }
       ]
     },
     "VST": {
       "summary": {
         "symbol": "VST",
-        "price": 147.61,
-        "change": -1.29,
-        "change_pct": -0.87,
-        "dist_20ma": 15.96,
+        "price": 147.68,
+        "change": -1.22,
+        "change_pct": -0.82,
+        "dist_20ma": 16.03,
         "macro_bsl": 150.01,
         "macro_ssl": 115.51,
         "macro_eq": 132.76,
@@ -180059,7 +180493,7 @@
         "entry_top": 133.01,
         "sl": 135.01,
         "tp": 116.67,
-        "rrr": 2.5,
+        "rrr": 2.4,
         "smc_id": "SMC_VST_147",
         "confluence": false,
         "smc_text": "日線 FVG",
@@ -180487,7 +180921,7 @@
           "open": 147.28,
           "high": 148.66,
           "low": 145.8,
-          "close": 147.61
+          "close": 147.68
         }
       ],
       "kline_1h": [
@@ -181327,9 +181761,9 @@
         {
           "time": 1797967800,
           "open": 147.53,
-          "high": 147.61,
-          "low": 147.53,
-          "close": 147.61
+          "high": 147.79,
+          "low": 147.42,
+          "close": 147.68
         }
       ],
       "kline_15m": [
@@ -182198,15 +182632,22 @@
           "time": 1797966900,
           "open": 147.84,
           "high": 147.9,
-          "low": 147.56,
+          "low": 147.54,
           "close": 147.57
         },
         {
           "time": 1797967800,
           "open": 147.53,
-          "high": 147.61,
-          "low": 147.53,
-          "close": 147.61
+          "high": 147.73,
+          "low": 147.42,
+          "close": 147.73
+        },
+        {
+          "time": 1797968700,
+          "open": 147.77,
+          "high": 147.79,
+          "low": 147.66,
+          "close": 147.68
         }
       ],
       "kline_4h": [
@@ -182906,9 +183347,9 @@
         {
           "time": 1797967800,
           "open": 147.53,
-          "high": 147.61,
-          "low": 147.53,
-          "close": 147.61
+          "high": 147.79,
+          "low": 147.42,
+          "close": 147.68
         }
       ]
     },
@@ -184191,12 +184632,12 @@
           "open": 8.12,
           "high": 8.16,
           "low": 8.11,
-          "close": 8.14
+          "close": 8.15
         },
         {
           "time": 1797967800,
           "open": 8.14,
-          "high": 8.15,
+          "high": 8.16,
           "low": 8.14,
           "close": 8.15
         }
@@ -185068,13 +185509,20 @@
           "open": 8.15,
           "high": 8.16,
           "low": 8.14,
-          "close": 8.14
+          "close": 8.15
         },
         {
           "time": 1797967800,
           "open": 8.14,
-          "high": 8.15,
+          "high": 8.16,
           "low": 8.14,
+          "close": 8.15
+        },
+        {
+          "time": 1797968700,
+          "open": 8.15,
+          "high": 8.16,
+          "low": 8.15,
           "close": 8.15
         }
       ],
@@ -185770,12 +186218,12 @@
           "open": 8.12,
           "high": 8.16,
           "low": 8.11,
-          "close": 8.14
+          "close": 8.15
         },
         {
           "time": 1797967800,
           "open": 8.14,
-          "high": 8.15,
+          "high": 8.16,
           "low": 8.14,
           "close": 8.15
         }
@@ -185784,14 +186232,14 @@
     "ONDS": {
       "summary": {
         "symbol": "ONDS",
-        "price": 4.82,
-        "change": -0.33,
-        "change_pct": -6.41,
-        "dist_20ma": 0.64,
+        "price": 4.79,
+        "change": -0.36,
+        "change_pct": -6.99,
+        "dist_20ma": 0.61,
         "macro_bsl": 5.4,
         "macro_ssl": 3.48,
         "macro_eq": 4.44,
-        "pd_percent": 69,
+        "pd_percent": 68,
         "direction": "short",
         "entry_bot": 4.72,
         "entry_top": 5.12,
@@ -186225,7 +186673,7 @@
           "open": 5.01,
           "high": 5.12,
           "low": 4.72,
-          "close": 4.82
+          "close": 4.79
         }
       ],
       "kline_1h": [
@@ -187065,9 +187513,9 @@
         {
           "time": 1797967800,
           "open": 4.81,
-          "high": 4.82,
-          "low": 4.8,
-          "close": 4.82
+          "high": 4.83,
+          "low": 4.79,
+          "close": 4.79
         }
       ],
       "kline_15m": [
@@ -187942,9 +188390,16 @@
         {
           "time": 1797967800,
           "open": 4.81,
-          "high": 4.82,
+          "high": 4.83,
           "low": 4.8,
-          "close": 4.82
+          "close": 4.81
+        },
+        {
+          "time": 1797968700,
+          "open": 4.8,
+          "high": 4.82,
+          "low": 4.79,
+          "close": 4.79
         }
       ],
       "kline_4h": [
@@ -188644,29 +189099,29 @@
         {
           "time": 1797967800,
           "open": 4.81,
-          "high": 4.82,
-          "low": 4.8,
-          "close": 4.82
+          "high": 4.83,
+          "low": 4.79,
+          "close": 4.79
         }
       ]
     },
     "NBIS": {
       "summary": {
         "symbol": "NBIS",
-        "price": 93.55,
-        "change": -5.82,
-        "change_pct": -5.86,
-        "dist_20ma": -1.71,
+        "price": 93.27,
+        "change": -6.1,
+        "change_pct": -6.14,
+        "dist_20ma": -1.98,
         "macro_bsl": 116.93,
         "macro_ssl": 75.6,
         "macro_eq": 96.27,
-        "pd_percent": 43,
+        "pd_percent": 42,
         "direction": "long",
         "entry_bot": 91.68,
         "entry_top": 96.74,
         "sl": 90.3,
         "tp": 115.76,
-        "rrr": 6.8,
+        "rrr": 7.6,
         "smc_id": "SMC_NBIS_93",
         "confluence": true,
         "smc_text": "SS級 共振",
@@ -189094,7 +189549,7 @@
           "open": 95.63,
           "high": 96.74,
           "low": 91.68,
-          "close": 93.55
+          "close": 93.27
         }
       ],
       "kline_1h": [
@@ -189934,9 +190389,9 @@
         {
           "time": 1797967800,
           "open": 93.45,
-          "high": 93.6,
-          "low": 93.39,
-          "close": 93.58
+          "high": 93.8,
+          "low": 93.19,
+          "close": 93.27
         }
       ],
       "kline_15m": [
@@ -190811,9 +191266,16 @@
         {
           "time": 1797967800,
           "open": 93.45,
-          "high": 93.6,
-          "low": 93.39,
-          "close": 93.58
+          "high": 93.8,
+          "low": 93.29,
+          "close": 93.41
+        },
+        {
+          "time": 1797968700,
+          "open": 93.39,
+          "high": 93.5,
+          "low": 93.19,
+          "close": 93.27
         }
       ],
       "kline_4h": [
@@ -191513,29 +191975,29 @@
         {
           "time": 1797967800,
           "open": 93.45,
-          "high": 93.6,
-          "low": 93.39,
-          "close": 93.58
+          "high": 93.8,
+          "low": 93.19,
+          "close": 93.27
         }
       ]
     },
     "WMT": {
       "summary": {
         "symbol": "WMT",
-        "price": 122.12,
-        "change": 0.46,
-        "change_pct": 0.38,
-        "dist_20ma": -3.19,
+        "price": 122.29,
+        "change": 0.63,
+        "change_pct": 0.52,
+        "dist_20ma": -3.03,
         "macro_bsl": 132.92,
         "macro_ssl": 118.28,
         "macro_eq": 125.6,
-        "pd_percent": 26,
+        "pd_percent": 27,
         "direction": "long",
         "entry_bot": 121.72,
         "entry_top": 123.72,
         "sl": 119.89,
         "tp": 131.59,
-        "rrr": 4.2,
+        "rrr": 3.9,
         "smc_id": "SMC_WMT_122",
         "confluence": true,
         "smc_text": "SS級 共振",
@@ -191963,7 +192425,7 @@
           "open": 123.43,
           "high": 123.72,
           "low": 121.72,
-          "close": 122.12
+          "close": 122.29
         }
       ],
       "kline_1h": [
@@ -192803,9 +193265,9 @@
         {
           "time": 1797967800,
           "open": 122.11,
-          "high": 122.18,
-          "low": 122.11,
-          "close": 122.11
+          "high": 122.29,
+          "low": 122.08,
+          "close": 122.29
         }
       ],
       "kline_15m": [
@@ -193680,9 +194142,16 @@
         {
           "time": 1797967800,
           "open": 122.11,
-          "high": 122.18,
-          "low": 122.11,
-          "close": 122.12
+          "high": 122.26,
+          "low": 122.08,
+          "close": 122.23
+        },
+        {
+          "time": 1797968700,
+          "open": 122.24,
+          "high": 122.29,
+          "low": 122.24,
+          "close": 122.29
         }
       ],
       "kline_4h": [
@@ -194382,30 +194851,30 @@
         {
           "time": 1797967800,
           "open": 122.11,
-          "high": 122.18,
-          "low": 122.11,
-          "close": 122.12
+          "high": 122.29,
+          "low": 122.08,
+          "close": 122.29
         }
       ]
     },
     "COST": {
       "summary": {
         "symbol": "COST",
-        "price": 1042.27,
-        "change": 11.71,
-        "change_pct": 1.14,
-        "dist_20ma": -22.64,
+        "price": 1043.56,
+        "change": 13.0,
+        "change_pct": 1.26,
+        "dist_20ma": -21.41,
         "macro_bsl": 1118.45,
         "macro_ssl": 997.06,
         "macro_eq": 1057.76,
-        "pd_percent": 37,
+        "pd_percent": 38,
         "direction": "long",
         "entry_bot": 1038.97,
         "entry_top": 1049.51,
         "sl": 1023.39,
         "tp": 1107.27,
-        "rrr": 3.4,
-        "smc_id": "SMC_COST_1042",
+        "rrr": 3.2,
+        "smc_id": "SMC_COST_1043",
         "confluence": true,
         "smc_text": "SS級 共振",
         "smc_class": "border-yellow-300 text-yellow-300 bg-yellow-900/30",
@@ -194832,7 +195301,7 @@
           "open": 1045.09,
           "high": 1049.51,
           "low": 1038.97,
-          "close": 1042.27
+          "close": 1043.56
         }
       ],
       "kline_1h": [
@@ -195672,9 +196141,9 @@
         {
           "time": 1797967800,
           "open": 1042.65,
-          "high": 1042.65,
-          "low": 1042.03,
-          "close": 1042.27
+          "high": 1043.8,
+          "low": 1041.89,
+          "close": 1043.56
         }
       ],
       "kline_15m": [
@@ -196549,9 +197018,16 @@
         {
           "time": 1797967800,
           "open": 1042.65,
-          "high": 1042.65,
-          "low": 1042.03,
-          "close": 1042.27
+          "high": 1043.35,
+          "low": 1041.89,
+          "close": 1043.09
+        },
+        {
+          "time": 1797968700,
+          "open": 1043.1,
+          "high": 1043.8,
+          "low": 1043.1,
+          "close": 1043.56
         }
       ],
       "kline_4h": [
@@ -197251,29 +197727,29 @@
         {
           "time": 1797967800,
           "open": 1042.65,
-          "high": 1042.65,
-          "low": 1042.03,
-          "close": 1042.27
+          "high": 1043.8,
+          "low": 1041.89,
+          "close": 1043.56
         }
       ]
     },
     "PG": {
       "summary": {
         "symbol": "PG",
-        "price": 174.28,
-        "change": 1.22,
-        "change_pct": 0.7,
-        "dist_20ma": 0.43,
+        "price": 174.13,
+        "change": 1.07,
+        "change_pct": 0.62,
+        "dist_20ma": 0.29,
         "macro_bsl": 178.24,
         "macro_ssl": 169.69,
         "macro_eq": 173.97,
-        "pd_percent": 53,
+        "pd_percent": 51,
         "direction": "short",
         "entry_bot": 173.58,
         "entry_top": 175.0,
         "sl": 177.62,
         "tp": 171.39,
-        "rrr": 0.9,
+        "rrr": 0.8,
         "smc_id": "SMC_PG_174",
         "confluence": false,
         "smc_text": "4H 需求區 (OB)",
@@ -197701,7 +198177,7 @@
           "open": 174.88,
           "high": 175.0,
           "low": 173.58,
-          "close": 174.28
+          "close": 174.13
         }
       ],
       "kline_1h": [
@@ -198541,9 +199017,9 @@
         {
           "time": 1797967800,
           "open": 174.22,
-          "high": 174.29,
-          "low": 174.22,
-          "close": 174.28
+          "high": 174.3,
+          "low": 174.08,
+          "close": 174.13
         }
       ],
       "kline_15m": [
@@ -199411,16 +199887,23 @@
         {
           "time": 1797966900,
           "open": 174.39,
-          "high": 174.4,
+          "high": 174.41,
           "low": 174.21,
           "close": 174.21
         },
         {
           "time": 1797967800,
           "open": 174.22,
-          "high": 174.29,
-          "low": 174.22,
-          "close": 174.28
+          "high": 174.3,
+          "low": 174.08,
+          "close": 174.11
+        },
+        {
+          "time": 1797968700,
+          "open": 174.11,
+          "high": 174.14,
+          "low": 174.09,
+          "close": 174.13
         }
       ],
       "kline_4h": [
@@ -200120,19 +200603,19 @@
         {
           "time": 1797967800,
           "open": 174.22,
-          "high": 174.29,
-          "low": 174.22,
-          "close": 174.28
+          "high": 174.3,
+          "low": 174.08,
+          "close": 174.13
         }
       ]
     },
     "KO": {
       "summary": {
         "symbol": "KO",
-        "price": 93.17,
-        "change": 0.39,
-        "change_pct": 0.42,
-        "dist_20ma": -1.65,
+        "price": 93.18,
+        "change": 0.4,
+        "change_pct": 0.43,
+        "dist_20ma": -1.64,
         "macro_bsl": 98.23,
         "macro_ssl": 91.69,
         "macro_eq": 94.96,
@@ -200570,7 +201053,7 @@
           "open": 94.09,
           "high": 94.09,
           "low": 92.79,
-          "close": 93.17
+          "close": 93.18
         }
       ],
       "kline_1h": [
@@ -201410,8 +201893,8 @@
         {
           "time": 1797967800,
           "open": 93.17,
-          "high": 93.18,
-          "low": 93.15,
+          "high": 93.22,
+          "low": 93.1,
           "close": 93.18
         }
       ],
@@ -202287,8 +202770,15 @@
         {
           "time": 1797967800,
           "open": 93.17,
-          "high": 93.18,
-          "low": 93.15,
+          "high": 93.22,
+          "low": 93.1,
+          "close": 93.21
+        },
+        {
+          "time": 1797968700,
+          "open": 93.21,
+          "high": 93.21,
+          "low": 93.18,
           "close": 93.18
         }
       ],
@@ -202989,8 +203479,8 @@
         {
           "time": 1797967800,
           "open": 93.17,
-          "high": 93.18,
-          "low": 93.15,
+          "high": 93.22,
+          "low": 93.1,
           "close": 93.18
         }
       ]
@@ -202998,20 +203488,20 @@
     "PEP": {
       "summary": {
         "symbol": "PEP",
-        "price": 138.24,
-        "change": 1.41,
-        "change_pct": 1.03,
-        "dist_20ma": -0.04,
+        "price": 138.61,
+        "change": 1.78,
+        "change_pct": 1.3,
+        "dist_20ma": 0.31,
         "macro_bsl": 143.88,
         "macro_ssl": 132.44,
         "macro_eq": 138.16,
-        "pd_percent": 50,
+        "pd_percent": 53,
         "direction": "short",
         "entry_bot": 137.82,
         "entry_top": 139.25,
         "sl": 141.34,
         "tp": 133.76,
-        "rrr": 1.4,
+        "rrr": 1.8,
         "smc_id": "SMC_PEP_138",
         "confluence": false,
         "smc_text": "4H 需求區 (OB)",
@@ -203439,7 +203929,7 @@
           "open": 138.82,
           "high": 139.25,
           "low": 137.82,
-          "close": 138.24
+          "close": 138.61
         }
       ],
       "kline_1h": [
@@ -204279,9 +204769,9 @@
         {
           "time": 1797967800,
           "open": 138.27,
-          "high": 138.27,
-          "low": 138.21,
-          "close": 138.23
+          "high": 138.61,
+          "low": 138.2,
+          "close": 138.61
         }
       ],
       "kline_15m": [
@@ -205156,9 +205646,16 @@
         {
           "time": 1797967800,
           "open": 138.27,
-          "high": 138.27,
-          "low": 138.21,
-          "close": 138.23
+          "high": 138.54,
+          "low": 138.2,
+          "close": 138.53
+        },
+        {
+          "time": 1797968700,
+          "open": 138.53,
+          "high": 138.61,
+          "low": 138.53,
+          "close": 138.61
         }
       ],
       "kline_4h": [
@@ -205858,36 +206355,36 @@
         {
           "time": 1797967800,
           "open": 138.27,
-          "high": 138.27,
-          "low": 138.21,
-          "close": 138.23
+          "high": 138.61,
+          "low": 138.2,
+          "close": 138.61
         }
       ]
     },
     "DIS": {
       "summary": {
         "symbol": "DIS",
-        "price": 131.85,
-        "change": 1.12,
-        "change_pct": 0.86,
-        "dist_20ma": 2.81,
+        "price": 131.9,
+        "change": 1.17,
+        "change_pct": 0.89,
+        "dist_20ma": 2.86,
         "macro_bsl": 133.35,
         "macro_ssl": 118.29,
         "macro_eq": 125.82,
         "pd_percent": 90,
         "direction": "short",
-        "entry_bot": 131.31,
-        "entry_top": 132.45,
-        "sl": 134.44,
+        "entry_bot": 123.59,
+        "entry_top": 126.75,
+        "sl": 128.65,
         "tp": 119.47,
-        "rrr": 4.8,
+        "rrr": 3.8,
         "smc_id": "SMC_DIS_131",
         "confluence": false,
-        "smc_text": "4H 需求區 (OB)",
-        "smc_class": "border-green-500 text-green-400 bg-green-900/20",
-        "trade_status": "🟢 可執行",
-        "status_color": "text-green-400 font-bold",
-        "inv_text": "區間 $131.31 - $132.45，嚴格防守 $134.44。"
+        "smc_text": "日線 FVG",
+        "smc_class": "border-blue-500 text-blue-400 bg-blue-900/20",
+        "trade_status": "🔴 觀察中",
+        "status_color": "text-gray-400",
+        "inv_text": "等待價格進入戰略區間。"
       },
       "kline": [
         {
@@ -206308,7 +206805,7 @@
           "open": 131.89,
           "high": 132.45,
           "low": 131.31,
-          "close": 131.85
+          "close": 131.9
         }
       ],
       "kline_1h": [
@@ -207148,9 +207645,9 @@
         {
           "time": 1797967800,
           "open": 131.85,
-          "high": 131.88,
-          "low": 131.85,
-          "close": 131.85
+          "high": 131.96,
+          "low": 131.71,
+          "close": 131.9
         }
       ],
       "kline_15m": [
@@ -208025,9 +208522,16 @@
         {
           "time": 1797967800,
           "open": 131.85,
-          "high": 131.88,
-          "low": 131.85,
-          "close": 131.85
+          "high": 131.96,
+          "low": 131.71,
+          "close": 131.94
+        },
+        {
+          "time": 1797968700,
+          "open": 131.94,
+          "high": 131.95,
+          "low": 131.88,
+          "close": 131.9
         }
       ],
       "kline_4h": [
@@ -208727,9 +209231,9 @@
         {
           "time": 1797967800,
           "open": 131.85,
-          "high": 131.88,
-          "low": 131.85,
-          "close": 131.85
+          "high": 131.96,
+          "low": 131.71,
+          "close": 131.9
         }
       ]
     }
